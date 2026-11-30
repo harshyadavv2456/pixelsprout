@@ -1,0 +1,4 @@
+Catalog quality report - 1 issue(s) found
+============================================================
+
+DUPLICATE TITLE 'flowline': flowline, flowline-snowboarding

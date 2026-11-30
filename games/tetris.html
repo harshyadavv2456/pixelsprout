@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stackblocks — Pixelsprout</title>
+<meta name="description" content="Play Stackblocks, a free online block-stacking puzzle. Clear lines and beat your best score, no download needed.">
+<link rel="canonical" href="https://www.playpixelsprout.com/games/tetris.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Geist:wght@400..600&family=Geist+Mono:wght@400..500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&text=PIXELSPROUT&display=swap">
+<link rel="stylesheet" href="/styles.css?v=20260923">
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8466016918717424" crossorigin="anonymous"></script>
+<style>
+  canvas { background: #2B2118; border-radius: 8px; max-width: 60vw; }
+  #ttwrap { display:flex; gap:20px; align-items:flex-start; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Stackblocks", "description": "\u2190 \u2192 move \u00b7 \u2191 rotate \u00b7 \u2193 soft drop \u00b7 Space hard drop. Clear full rows to score.", "genre": "Arrow keys \u00b7 Space to hard drop", "url": "https://www.playpixelsprout.com/games/tetris.html", "applicationCategory": "Game", "operatingSystem": "Web Browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.playpixelsprout.com/"}, {"@type": "ListItem", "position": 2, "name": "Arrow keys \u00b7 Space to hard drop", "item": "https://www.playpixelsprout.com/games/tetris.html"}, {"@type": "ListItem", "position": 3, "name": "Stackblocks", "item": "https://www.playpixelsprout.com/games/tetris.html"}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VTNJRV4WG8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VTNJRV4WG8');
+</script>
+<script defer src="/pixelsprout-features.js?v=20260923"></script>
+<link rel="manifest" href="../manifest.json">
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('../service-worker.js').catch(() => {});
+  });
+}
+</script>
+<script defer src="/assets/ads.js?v=20260923"></script>
+</head>
+<body>
+<!--ps:top-->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar"><div class="topbar__inner"><button class="icon-btn menu-btn" type="button" data-menu-open aria-controls="rail" aria-expanded="false" aria-label="Open menu"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#menu"></use></svg></button><a class="wordmark" href="/" aria-label="Pixelsprout home"><img src="/assets/logo-icon.png" width="28" height="28" alt=""><span>PIXEL<b>SPROUT</b></span></a><button class="search-trigger" type="button" data-search-open aria-label="Search games"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#search"></use></svg><span>Search 5,037 games</span><kbd>/</kbd></button><div class="topbar__actions"><button class="icon-btn" type="button" data-open-panel="favorites" aria-label="Favorites"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#heart"></use></svg><span class="count-badge" data-count="favorites" hidden></span></button><button class="icon-btn" type="button" data-open-panel="recent" aria-label="Recently played"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#clock"></use></svg><span class="count-badge" data-count="recent" hidden></span></button></div></div></header>
+<div class="shell"><nav class="rail" id="rail" aria-label="Browse"><div class="rail__head"><strong>Browse</strong><button class="icon-btn" type="button" data-menu-close aria-label="Close menu"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#x"></use></svg></button></div><a class="rail__link" href="/" aria-label="Home" title="Home"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#home"></use></svg><span class="rail__text">Home</span></a><a class="rail__link" href="/all-games/" aria-label="All games A–Z" title="All games A–Z"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#list"></use></svg><span class="rail__text">All games A–Z</span></a><button class="rail__link" type="button" data-open-panel="favorites" aria-label="Favorites" title="Favorites"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#heart"></use></svg><span class="rail__text">Favorites</span><span class="rail__count" data-count="favorites"></span></button><button class="rail__link" type="button" data-open-panel="recent" aria-label="Recently played" title="Recently played"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#clock"></use></svg><span class="rail__text">Recently played</span><span class="rail__count" data-count="recent"></span></button><div class="rail__label">Genres</div><div class="rail__genres"><a class="rail__link" href="/puzzle/" aria-label="Puzzle" title="Puzzle"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-puzzle"></use></svg><span class="rail__text">Puzzle</span></a><a class="rail__link" href="/arcade/" aria-label="Arcade" title="Arcade"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-arcade"></use></svg><span class="rail__text">Arcade</span></a><a class="rail__link" href="/action/" aria-label="Action" title="Action"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-action"></use></svg><span class="rail__text">Action</span></a><a class="rail__link" href="/adventure/" aria-label="Adventure" title="Adventure"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-adventure"></use></svg><span class="rail__text">Adventure</span></a><a class="rail__link" href="/sports/" aria-label="Sports" title="Sports"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-sports"></use></svg><span class="rail__text">Sports</span></a><a class="rail__link" href="/racing/" aria-label="Racing" title="Racing"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-racing"></use></svg><span class="rail__text">Racing</span></a><a class="rail__link" href="/kids/" aria-label="Kids" title="Kids"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-kids"></use></svg><span class="rail__text">Kids</span></a><a class="rail__link" href="/casual/" aria-label="Casual" title="Casual"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-casual"></use></svg><span class="rail__text">Casual</span></a><a class="rail__link" href="/clicker/" aria-label="Clicker" title="Clicker"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-clicker"></use></svg><span class="rail__text">Clicker</span></a><a class="rail__link" href="/shooting/" aria-label="Shooting" title="Shooting"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-shooting"></use></svg><span class="rail__text">Shooting</span></a><a class="rail__link" href="/two-player/" aria-label="Two Player" title="Two Player"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-two"></use></svg><span class="rail__text">Two Player</span></a><a class="rail__link" href="/multiplayer/" aria-label="Multiplayer" title="Multiplayer"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-multi"></use></svg><span class="rail__text">Multiplayer</span></a><a class="rail__link" href="/hypercasual/" aria-label="Hypercasual" title="Hypercasual"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-hyper"></use></svg><span class="rail__text">Hypercasual</span></a><a class="rail__link" href="/girls/" aria-label="Girls" title="Girls"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-girls"></use></svg><span class="rail__text">Girls</span></a><a class="rail__link" href="/strategy/" aria-label="Strategy" title="Strategy"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-strategy"></use></svg><span class="rail__text">Strategy</span></a><a class="rail__link" href="/platformer/" aria-label="Platformer" title="Platformer"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#g-platformer"></use></svg><span class="rail__text">Platformer</span></a></div><a class="rail__link" href="/#all-genres" aria-label="All genres" title="All genres"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#grid"></use></svg><span class="rail__text">All genres</span></a><div class="rail__label">Originals</div><a class="rail__link" href="/cold-read/" aria-label="Cold Read" title="Cold Read"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#eye"></use></svg><span class="rail__text">Cold Read</span></a><a class="rail__link" href="/gift-file/" aria-label="Guess It Box" title="Guess It Box"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#gift"></use></svg><span class="rail__text">Guess It Box</span></a><div class="rail__label">Read</div><a class="rail__link" href="/guides/" aria-label="Game guides" title="Game guides"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#book"></use></svg><span class="rail__text">Game guides</span></a></nav><div class="scrim" data-scrim></div>
+<main id="main" class="main" tabindex="-1">
+<!--/ps:top-->
+<div class="game-shell" data-thumbnail="">
+  <div class="breadcrumb" style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);margin-bottom:8px;">
+    <a href="../index.html" style="color:var(--teal);text-decoration:none;">Home</a> / Arrow keys · Space to hard drop / Stackblocks
+  </div>
+  <a class="back-link" href="../index.html">← back to garden</a>
+  <h1 class="game-title">Stackblocks</h1>
+  <div class="game-meta">Arrow keys · Space to hard drop</div>
+
+  <div class="game-board-frame">
+    <div class="hud">
+      <div><span class="label">Score</span><span id="score">0</span></div>
+      <div><span class="label">Lines</span><span id="lines">0</span></div>
+      <div><span class="label">Best</span><span id="best">0</span></div>
+      <button class="action" id="restart">Restart</button>
+    </div>
+    <canvas id="game" width="220" height="440"></canvas>
+    <p class="how-to">← → move · ↑ rotate · ↓ soft drop · Space hard drop. Clear full rows to score.</p>
+  </div>
+</div>
+
+<script>
+const cvs = document.getElementById('game');
+const ctx = cvs.getContext('2d');
+const COLS=11, ROWS=22, SIZE=20;
+let board = Array.from({length:ROWS}, () => Array(COLS).fill(0));
+let score=0, lines=0, best=Number(localStorage.getItem('sprouttetrisbest')||0);
+document.getElementById('best').textContent = best;
+
+const SHAPES = {
+  I: [[1,1,1,1]], O: [[1,1],[1,1]], T: [[0,1,0],[1,1,1]],
+  S: [[0,1,1],[1,1,0]], Z: [[1,1,0],[0,1,1]], J: [[1,0,0],[1,1,1]], L: [[0,0,1],[1,1,1]]
+};
+const COLORS = { I:'#7FA876', O:'#C89B3C', T:'#9C4A2E', S:'#4C7A4A', Z:'#9C4A2E', J:'#C89B3C', L:'#7FA876' };
+
+function randPiece(){
+  const keys = Object.keys(SHAPES);
+  const k = keys[Math.floor(Math.random()*keys.length)];
+  return { shape: SHAPES[k].map(r=>r.slice()), color: COLORS[k], x: Math.floor(COLS/2)-1, y: 0 };
+}
+let current = randPiece(), dropTimer = 0, dropInterval = 600, gameOver = false;
+
+function rotate(shape){
+  const rows = shape.length, cols = shape[0].length;
+  const res = Array.from({length:cols}, () => Array(rows).fill(0));
+  for(let y=0;y<rows;y++) for(let x=0;x<cols;x++) res[x][rows-1-y] = shape[y][x];
+  return res;
+}
+function collide(shape,ox,oy){
+  for(let y=0;y<shape.length;y++) for(let x=0;x<shape[y].length;x++){
+    if(!shape[y][x]) continue;
+    const nx=ox+x, ny=oy+y;
+    if(nx<0||nx>=COLS||ny>=ROWS) return true;
+    if(ny>=0 && board[ny][nx]) return true;
+  }
+  return false;
+}
+function merge(){
+  current.shape.forEach((row,y)=>row.forEach((v,x)=>{
+    if(v){ const ny=current.y+y, nx=current.x+x; if(ny>=0) board[ny][nx]=current.color; }
+  }));
+}
+function clearLines(){
+  let cleared=0;
+  board = board.filter(row => { if(row.every(c=>c)){ cleared++; return false;} return true; });
+  while(board.length<ROWS) board.unshift(Array(COLS).fill(0));
+  if(cleared){ lines+=cleared; score += [0,100,300,500,800][cleared]; }
+}
+function spawn(){
+  current = randPiece();
+  if(collide(current.shape, current.x, current.y)) gameOver = true;
+}
+function hardDrop(){
+  while(!collide(current.shape, current.x, current.y+1)) current.y++;
+  lockPiece();
+}
+function lockPiece(){
+  merge(); clearLines(); spawn();
+  if(score>best){ best=score; localStorage.setItem('sprouttetrisbest',best); }
+}
+function restart(){ board = Array.from({length:ROWS}, () => Array(COLS).fill(0)); score=0; lines=0; gameOver=false; spawn(); }
+document.getElementById('restart').addEventListener('click', restart);
+
+document.addEventListener('keydown', e => {
+  if(gameOver){ if(e.code==='Space') restart(); return; }
+  if(e.code==='ArrowLeft' && !collide(current.shape,current.x-1,current.y)) current.x--;
+  else if(e.code==='ArrowRight' && !collide(current.shape,current.x+1,current.y)) current.x++;
+  else if(e.code==='ArrowDown' && !collide(current.shape,current.x,current.y+1)) current.y++;
+  else if(e.code==='ArrowUp'){ const r=rotate(current.shape); if(!collide(r,current.x,current.y)) current.shape=r; }
+  else if(e.code==='Space'){ e.preventDefault(); hardDrop(); }
+});
+
+function draw(){
+  ctx.fillStyle='#2B2118'; ctx.fillRect(0,0,cvs.width,cvs.height);
+  board.forEach((row,y)=>row.forEach((v,x)=>{ if(v){ ctx.fillStyle=v; ctx.fillRect(x*SIZE,y*SIZE,SIZE-1,SIZE-1); }}));
+  ctx.fillStyle = current.color;
+  current.shape.forEach((row,y)=>row.forEach((v,x)=>{ if(v){ const px=(current.x+x)*SIZE, py=(current.y+y)*SIZE; if(py>=0) ctx.fillRect(px,py,SIZE-1,SIZE-1); }}));
+  if(gameOver){
+    ctx.fillStyle='rgba(0,0,0,0.6)'; ctx.fillRect(0,0,cvs.width,cvs.height);
+    ctx.fillStyle='#E8DFC8'; ctx.font='bold 16px monospace'; ctx.textAlign='center';
+    ctx.fillText('Game over', cvs.width/2, cvs.height/2-8);
+    ctx.font='12px monospace'; ctx.fillText('Space to restart', cvs.width/2, cvs.height/2+14);
+  }
+  document.getElementById('score').textContent = score;
+  document.getElementById('lines').textContent = lines;
+  document.getElementById('best').textContent = best;
+}
+function loop(ts){
+  if(!gameOver){
+    if(!loop.last) loop.last = ts;
+    dropTimer += ts - loop.last; loop.last = ts;
+    if(dropTimer > dropInterval){
+      dropTimer = 0;
+      if(!collide(current.shape, current.x, current.y+1)) current.y++; else lockPiece();
+    }
+  } else { loop.last = ts; }
+  draw();
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+</script>
+<!--ps:bottom-->
+</main></div>
+<footer class="footer"><div class="footer__inner"><div class="footer__brand"><a class="wordmark" href="/" aria-label="Pixelsprout home"><img src="/assets/logo-icon.png" width="28" height="28" alt="" loading="lazy"><span>PIXEL<b>SPROUT</b></span></a><p>A free library of browser games, kept tidy by hand. Nothing to download, no account to make. Pick something and play.</p></div><nav aria-label="Popular genres"><h2>Genres</h2><ul><li><a href="/puzzle/">Puzzle games</a></li><li><a href="/arcade/">Arcade games</a></li><li><a href="/action/">Action games</a></li><li><a href="/adventure/">Adventure games</a></li><li><a href="/sports/">Sports games</a></li><li><a href="/racing/">Racing games</a></li><li><a href="/kids/">Kids games</a></li><li><a href="/strategy/">Strategy games</a></li></ul></nav><nav aria-label="Collections"><h2>Collections</h2><ul><li><a href="/games-like/best-puzzle-games/">Best puzzle games</a></li><li><a href="/games-like/best-racing-games/">Best racing games</a></li><li><a href="/games-like/best-multiplayer-games/">Best multiplayer games</a></li><li><a href="/games-like/best-games-for-kids/">Best games for kids</a></li><li><a href="/games-like/subway-surfers/">Games like Subway Surfers</a></li><li><a href="/games-like/minecraft/">Games like Minecraft</a></li><li><a href="/all-games/">All games A–Z</a></li><li><a href="/guides/">Game guides</a></li></ul></nav><nav aria-label="Pixelsprout"><h2>Pixelsprout</h2><ul><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li></ul></nav></div><div class="footer__base"><span>© 2026 Pixelsprout</span><span>Some games provided via GamePix and GameMonetize.</span></div></footer>
+<!--/ps:bottom-->
+</body>
+</html>

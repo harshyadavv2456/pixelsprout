@@ -1,0 +1,1127 @@
+{
+  "applied_hashes": {
+    "bubble-up-endless.json": "b2d1d6205c37376b108c715638539addeb60deedc182e77126dcf7f621d17b49",
+    "getting-over-it.json": "cb3436b3699f1ad2fbc32a1abf9503290bf4384c635b777d57d8da4dbe9a81a8",
+    "dot-link-puzzle-connect-the-dots.json": "3cc09923137d163198b3e5424b051dbd4452e612c33deddf7d7818847fab56db",
+    "baba-is-you.json": "847d8265994979af48335cec3255b1b5884c5ae65bdd9caeaea1221dd9dc06c1",
+    "2048-cube-run.json": "407d4d3663316b526ccebb44627753f210db1407779a597ee5e6d262581907da",
+    "2048.json": "0358c5d7f2e13b947d9201ac211c5bf1ebbfb27e6fb6cef27cab9271114d6d09",
+    "toilet-rush-draw-to-pee.json": "fdd6754ca1970f77f043383aa646ad6a6f9bdb774e072a49f7504e8c0b3581cc",
+    "moonbloom.json": "4e434c8a3e3866e9ceee6a558db29608e71a3bce5db6e0957f91f8d614d9958b",
+    "skateboard-challenge.json": "0f65a184dca98b2abed1dc720388acdcd5fc675e651a2d234142ffad2ac5f3a4",
+    "lumenstack.json": "31e2c835f5ba94526cb5c05f1187ba72bc46e4f41046e2cc43f8f086c844cb67",
+    "ninja-adventure.json": "2a8b94c50ee6005c481a617cf5dc2a18e0b1bccfe7fc0d02357e2f1d401cafa9",
+    "crazy-pizza.json": "a0c303100381200c02c36f07834da1bc2aa781bf7890f9807bafbc33ac71f9cf",
+    "test-tubes-water-sort.json": "fe535cb3e0c5c5f5cad81e5c0c18e6bcdf6ac5414e8e0be7584493d82f84e055",
+    "books-tower.json": "12a6b0d4370b6ec065812c839f7ac04525216fbd3fae342c374851ee732f0513",
+    "protect-my-dog.json": "e15c454e5311d8e8e269095732cdf69166e1a8e3c41b054e86032351e56afd04",
+    "star-hop-endless-galaxy.json": "6f8121efb4c316bbabf8b6ff9e68e206239303a9178b10e47ee907550eedc4e3",
+    "billiards.json": "96c279747b520d1eaae9ea35790fcc248072dd1f3f0e51daa63c1535c4633c19",
+    "spellwright.json": "b5d608a1ab82dbb3fbf91c467fd6b76f1b79fc62df88897d2355013c21970d37",
+    "angry-sharks.json": "e983a52ced8d89405d7fd80abee6057242d1a29f65ac818b49ad7c2216d3c945",
+    "astro-digger.json": "e34380eff120bb1585d694b34a248ee618f015d1d9a5f021f2bb5e85d7834ddf",
+    "awesome-duck.json": "41e05839803231ccbd820daa258835fbc5bc00f3d29ac754464a1a15bc2d7991",
+    "battalion-commander-2.json": "74d5243c2fa5a2dd05adebb8f344c5e104f3ae6668868f81d5910215261ab03e",
+    "stickman-that-one-level.json": "dcfddcd392287442ab7c8f9912a22c1ecc1de5f9e96e4b616d6666a2e3c24104",
+    "bear-adventure-online-game.json": "e1991fe0a46d225f2afdd4ae0d8fc370ca10f4742040f6c5660e5642301abe3a",
+    "bobb-s-world.json": "004a8b061041442ceb479972490f7b055870ee1f4228444858118d3739eb7a55"
+  },
+  "runs": [
+    {
+      "ran_at": "2026-11-06T13:36:35Z",
+      "published": [
+        {
+          "file": "astro-digger.json",
+          "slug": "astro-digger",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/astro-digger-beginner-guide/",
+            "https://playpixelsprout.com/guides/astro-digger-controls/",
+            "https://playpixelsprout.com/guides/astro-digger-faq/",
+            "https://playpixelsprout.com/guides/games-like-astro-digger/",
+            "https://playpixelsprout.com/guides/astro-digger-tips/"
+          ],
+          "noindex_held": [
+            "/guides/astro-digger-beginner-guide/",
+            "/guides/astro-digger-controls/",
+            "/guides/astro-digger-faq/",
+            "/guides/astro-digger-tips/",
+            "/guides/games-like-astro-digger/"
+          ]
+        },
+        {
+          "file": "bear-adventure-online-game.json",
+          "slug": "bear-adventure-online-game",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/bear-adventure-online-game-beginner-guide/",
+            "https://playpixelsprout.com/guides/bear-adventure-online-game-controls/",
+            "https://playpixelsprout.com/guides/bear-adventure-online-game-faq/",
+            "https://playpixelsprout.com/guides/games-like-bear-adventure-online-game/",
+            "https://playpixelsprout.com/guides/bear-adventure-online-game-tips/"
+          ],
+          "noindex_held": [
+            "/guides/bear-adventure-online-game-beginner-guide/",
+            "/guides/bear-adventure-online-game-controls/",
+            "/guides/bear-adventure-online-game-faq/",
+            "/guides/bear-adventure-online-game-tips/",
+            "/guides/games-like-bear-adventure-online-game/"
+          ]
+        },
+        {
+          "file": "bobb-s-world.json",
+          "slug": "bobb-s-world",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/bobb-s-world-beginner-guide/",
+            "https://playpixelsprout.com/guides/bobb-s-world-controls/",
+            "https://playpixelsprout.com/guides/bobb-s-world-faq/",
+            "https://playpixelsprout.com/guides/games-like-bobb-s-world/",
+            "https://playpixelsprout.com/guides/bobb-s-world-tips/"
+          ],
+          "noindex_held": [
+            "/guides/bobb-s-world-beginner-guide/",
+            "/guides/bobb-s-world-controls/",
+            "/guides/bobb-s-world-faq/",
+            "/guides/bobb-s-world-tips/",
+            "/guides/games-like-bobb-s-world/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-11-05T06:55:09Z",
+      "published": [
+        {
+          "file": "awesome-duck.json",
+          "slug": "awesome-duck",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/awesome-duck-beginner-guide/",
+            "https://playpixelsprout.com/guides/awesome-duck-controls/",
+            "https://playpixelsprout.com/guides/awesome-duck-faq/",
+            "https://playpixelsprout.com/guides/games-like-awesome-duck/",
+            "https://playpixelsprout.com/guides/awesome-duck-tips/"
+          ],
+          "noindex_held": [
+            "/guides/awesome-duck-beginner-guide/",
+            "/guides/awesome-duck-controls/",
+            "/guides/awesome-duck-faq/",
+            "/guides/awesome-duck-tips/",
+            "/guides/games-like-awesome-duck/"
+          ]
+        },
+        {
+          "file": "battalion-commander-2.json",
+          "slug": "battalion-commander-2",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/battalion-commander-2-beginner-guide/",
+            "https://playpixelsprout.com/guides/battalion-commander-2-controls/",
+            "https://playpixelsprout.com/guides/battalion-commander-2-faq/",
+            "https://playpixelsprout.com/guides/games-like-battalion-commander-2/",
+            "https://playpixelsprout.com/guides/battalion-commander-2-tips/"
+          ],
+          "noindex_held": [
+            "/guides/battalion-commander-2-beginner-guide/",
+            "/guides/battalion-commander-2-controls/",
+            "/guides/battalion-commander-2-faq/",
+            "/guides/battalion-commander-2-tips/",
+            "/guides/games-like-battalion-commander-2/"
+          ]
+        },
+        {
+          "file": "stickman-that-one-level.json",
+          "slug": "stickman-that-one-level",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/stickman-that-one-level-beginner-guide/",
+            "https://playpixelsprout.com/guides/stickman-that-one-level-controls/",
+            "https://playpixelsprout.com/guides/stickman-that-one-level-faq/",
+            "https://playpixelsprout.com/guides/games-like-stickman-that-one-level/",
+            "https://playpixelsprout.com/guides/stickman-that-one-level-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-11-03T13:27:15Z",
+      "published": [
+        {
+          "file": "angry-sharks.json",
+          "slug": "angry-sharks",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/angry-sharks-beginner-guide/",
+            "https://playpixelsprout.com/guides/angry-sharks-controls/",
+            "https://playpixelsprout.com/guides/angry-sharks-faq/",
+            "https://playpixelsprout.com/guides/games-like-angry-sharks/",
+            "https://playpixelsprout.com/guides/angry-sharks-tips/"
+          ],
+          "noindex_held": [
+            "/guides/angry-sharks-beginner-guide/",
+            "/guides/angry-sharks-controls/",
+            "/guides/angry-sharks-faq/",
+            "/guides/angry-sharks-tips/",
+            "/guides/games-like-angry-sharks/"
+          ]
+        },
+        {
+          "file": "astro-digger.json",
+          "slug": "astro-digger",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/astro-digger-beginner-guide/",
+            "https://playpixelsprout.com/guides/astro-digger-controls/",
+            "https://playpixelsprout.com/guides/astro-digger-faq/",
+            "https://playpixelsprout.com/guides/games-like-astro-digger/",
+            "https://playpixelsprout.com/guides/astro-digger-tips/"
+          ],
+          "noindex_held": [
+            "/guides/astro-digger-beginner-guide/",
+            "/guides/astro-digger-controls/",
+            "/guides/astro-digger-faq/",
+            "/guides/astro-digger-tips/",
+            "/guides/games-like-astro-digger/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-31T11:33:31Z",
+      "published": [
+        {
+          "file": "books-tower.json",
+          "slug": "books-tower",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/books-tower-beginner-guide/",
+            "https://playpixelsprout.com/guides/books-tower-controls/",
+            "https://playpixelsprout.com/guides/books-tower-faq/",
+            "https://playpixelsprout.com/guides/games-like-books-tower/",
+            "https://playpixelsprout.com/guides/books-tower-tips/"
+          ]
+        },
+        {
+          "file": "protect-my-dog.json",
+          "slug": "protect-my-dog",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/protect-my-dog-beginner-guide/",
+            "https://playpixelsprout.com/guides/protect-my-dog-controls/",
+            "https://playpixelsprout.com/guides/protect-my-dog-faq/",
+            "https://playpixelsprout.com/guides/games-like-protect-my-dog/",
+            "https://playpixelsprout.com/guides/protect-my-dog-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-30T11:58:35Z",
+      "published": [
+        {
+          "file": "billiards.json",
+          "slug": "billiards",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/billiards-beginner-guide/",
+            "https://playpixelsprout.com/guides/billiards-controls/",
+            "https://playpixelsprout.com/guides/billiards-faq/",
+            "https://playpixelsprout.com/guides/games-like-billiards/",
+            "https://playpixelsprout.com/guides/billiards-tips/"
+          ]
+        },
+        {
+          "file": "books-tower.json",
+          "slug": "books-tower",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/books-tower-beginner-guide/",
+            "https://playpixelsprout.com/guides/books-tower-controls/",
+            "https://playpixelsprout.com/guides/books-tower-faq/",
+            "https://playpixelsprout.com/guides/games-like-books-tower/",
+            "https://playpixelsprout.com/guides/books-tower-tips/"
+          ]
+        },
+        {
+          "file": "spellwright.json",
+          "slug": "spellwright",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/spellwright-beginner-guide/",
+            "https://playpixelsprout.com/guides/spellwright-controls/",
+            "https://playpixelsprout.com/guides/spellwright-faq/",
+            "https://playpixelsprout.com/guides/games-like-spellwright/",
+            "https://playpixelsprout.com/guides/spellwright-tips/"
+          ]
+        },
+        {
+          "file": "star-hop-endless-galaxy.json",
+          "slug": "star-hop-endless-galaxy",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-beginner-guide/",
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-controls/",
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-faq/",
+            "https://playpixelsprout.com/guides/games-like-star-hop-endless-galaxy/",
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-29T12:07:17Z",
+      "published": [
+        {
+          "file": "books-tower.json",
+          "slug": "books-tower",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/books-tower-beginner-guide/",
+            "https://playpixelsprout.com/guides/books-tower-controls/",
+            "https://playpixelsprout.com/guides/books-tower-faq/",
+            "https://playpixelsprout.com/guides/games-like-books-tower/",
+            "https://playpixelsprout.com/guides/books-tower-tips/"
+          ]
+        },
+        {
+          "file": "protect-my-dog.json",
+          "slug": "protect-my-dog",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/protect-my-dog-beginner-guide/",
+            "https://playpixelsprout.com/guides/protect-my-dog-controls/",
+            "https://playpixelsprout.com/guides/protect-my-dog-faq/",
+            "https://playpixelsprout.com/guides/games-like-protect-my-dog/",
+            "https://playpixelsprout.com/guides/protect-my-dog-tips/"
+          ]
+        },
+        {
+          "file": "star-hop-endless-galaxy.json",
+          "slug": "star-hop-endless-galaxy",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-beginner-guide/",
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-controls/",
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-faq/",
+            "https://playpixelsprout.com/guides/games-like-star-hop-endless-galaxy/",
+            "https://playpixelsprout.com/guides/star-hop-endless-galaxy-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-24T10:06:33Z",
+      "published": [
+        {
+          "file": "baba-is-you.json",
+          "slug": "baba-is-you",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/baba-is-you-beginner-guide/",
+            "https://playpixelsprout.com/guides/baba-is-you-controls/",
+            "https://playpixelsprout.com/guides/baba-is-you-faq/",
+            "https://playpixelsprout.com/guides/games-like-baba-is-you/",
+            "https://playpixelsprout.com/guides/baba-is-you-tips/"
+          ]
+        },
+        {
+          "file": "dot-link-puzzle-connect-the-dots.json",
+          "slug": "dot-link-puzzle-connect-the-dots",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-beginner-guide/",
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-controls/",
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-faq/",
+            "https://playpixelsprout.com/guides/games-like-dot-link-puzzle-connect-the-dots/",
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-tips/"
+          ]
+        },
+        {
+          "file": "getting-over-it.json",
+          "slug": "getting-over-it",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/getting-over-it-beginner-guide/",
+            "https://playpixelsprout.com/guides/getting-over-it-controls/",
+            "https://playpixelsprout.com/guides/getting-over-it-faq/",
+            "https://playpixelsprout.com/guides/games-like-getting-over-it/",
+            "https://playpixelsprout.com/guides/getting-over-it-tips/"
+          ]
+        },
+        {
+          "file": "test-tubes-water-sort.json",
+          "slug": "test-tubes-water-sort",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-beginner-guide/",
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-controls/",
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-faq/",
+            "https://playpixelsprout.com/guides/games-like-test-tubes-water-sort/",
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-23T10:52:27Z",
+      "published": [
+        {
+          "file": "2048-cube-run.json",
+          "slug": "2048-cube-run",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/2048-cube-run-beginner-guide/",
+            "https://playpixelsprout.com/guides/2048-cube-run-controls/",
+            "https://playpixelsprout.com/guides/2048-cube-run-faq/",
+            "https://playpixelsprout.com/guides/games-like-2048-cube-run/",
+            "https://playpixelsprout.com/guides/2048-cube-run-tips/"
+          ]
+        },
+        {
+          "file": "baba-is-you.json",
+          "slug": "baba-is-you",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/baba-is-you-beginner-guide/",
+            "https://playpixelsprout.com/guides/baba-is-you-controls/",
+            "https://playpixelsprout.com/guides/baba-is-you-faq/",
+            "https://playpixelsprout.com/guides/games-like-baba-is-you/",
+            "https://playpixelsprout.com/guides/baba-is-you-tips/"
+          ]
+        },
+        {
+          "file": "getting-over-it.json",
+          "slug": "getting-over-it",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/getting-over-it-beginner-guide/",
+            "https://playpixelsprout.com/guides/getting-over-it-controls/",
+            "https://playpixelsprout.com/guides/getting-over-it-faq/",
+            "https://playpixelsprout.com/guides/games-like-getting-over-it/"
+          ],
+          "rejected_pages": {
+            "tips": [
+              "tips.tips: 4 items, must be 5-10"
+            ]
+          }
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-22T10:58:49Z",
+      "published": [
+        {
+          "file": "bubble-up-endless.json",
+          "slug": "bubble-up-endless",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/bubble-up-endless-beginner-guide/",
+            "https://playpixelsprout.com/guides/bubble-up-endless-controls/",
+            "https://playpixelsprout.com/guides/bubble-up-endless-faq/",
+            "https://playpixelsprout.com/guides/games-like-bubble-up-endless/",
+            "https://playpixelsprout.com/guides/bubble-up-endless-tips/"
+          ]
+        },
+        {
+          "file": "getting-over-it.json",
+          "slug": "getting-over-it",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/getting-over-it-beginner-guide/",
+            "https://playpixelsprout.com/guides/getting-over-it-controls/",
+            "https://playpixelsprout.com/guides/getting-over-it-faq/",
+            "https://playpixelsprout.com/guides/games-like-getting-over-it/",
+            "https://playpixelsprout.com/guides/getting-over-it-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-17T04:21:06Z",
+      "published": [
+        {
+          "file": "crazy-pizza.json",
+          "slug": "crazy-pizza",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/crazy-pizza-beginner-guide/",
+            "https://playpixelsprout.com/guides/crazy-pizza-controls/",
+            "https://playpixelsprout.com/guides/crazy-pizza-faq/",
+            "https://playpixelsprout.com/guides/games-like-crazy-pizza/",
+            "https://playpixelsprout.com/guides/crazy-pizza-tips/"
+          ]
+        },
+        {
+          "file": "test-tubes-water-sort.json",
+          "slug": "test-tubes-water-sort",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-beginner-guide/",
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-controls/",
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-faq/",
+            "https://playpixelsprout.com/guides/games-like-test-tubes-water-sort/",
+            "https://playpixelsprout.com/guides/test-tubes-water-sort-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-16T06:21:36Z",
+      "published": [
+        {
+          "file": "lumenstack.json",
+          "slug": "lumenstack",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/lumenstack-beginner-guide/",
+            "https://playpixelsprout.com/guides/lumenstack-controls/",
+            "https://playpixelsprout.com/guides/lumenstack-faq/",
+            "https://playpixelsprout.com/guides/games-like-lumenstack/",
+            "https://playpixelsprout.com/guides/lumenstack-tips/"
+          ]
+        },
+        {
+          "file": "ninja-adventure.json",
+          "slug": "ninja-adventure",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/ninja-adventure-beginner-guide/",
+            "https://playpixelsprout.com/guides/ninja-adventure-controls/",
+            "https://playpixelsprout.com/guides/ninja-adventure-faq/",
+            "https://playpixelsprout.com/guides/games-like-ninja-adventure/",
+            "https://playpixelsprout.com/guides/ninja-adventure-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-16T03:38:23Z",
+      "published": [
+        {
+          "file": "skateboard-challenge.json",
+          "slug": "skateboard-challenge",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/skateboard-challenge-beginner-guide/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-controls/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-faq/",
+            "https://playpixelsprout.com/guides/games-like-skateboard-challenge/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-16T03:38:15Z",
+      "published": [
+        {
+          "file": "skateboard-challenge.json",
+          "slug": "skateboard-challenge",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/skateboard-challenge-beginner-guide/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-controls/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-faq/",
+            "https://playpixelsprout.com/guides/games-like-skateboard-challenge/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-16T03:38:07Z",
+      "published": [
+        {
+          "file": "moonbloom.json",
+          "slug": "moonbloom",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/moonbloom-beginner-guide/",
+            "https://playpixelsprout.com/guides/moonbloom-controls/",
+            "https://playpixelsprout.com/guides/moonbloom-faq/",
+            "https://playpixelsprout.com/guides/games-like-moonbloom/",
+            "https://playpixelsprout.com/guides/moonbloom-tips/"
+          ]
+        },
+        {
+          "file": "skateboard-challenge.json",
+          "slug": "skateboard-challenge",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/skateboard-challenge-beginner-guide/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-controls/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-faq/",
+            "https://playpixelsprout.com/guides/games-like-skateboard-challenge/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-15T04:14:03Z",
+      "published": [
+        {
+          "file": "moonbloom.json",
+          "slug": "moonbloom",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/moonbloom-beginner-guide/",
+            "https://playpixelsprout.com/guides/moonbloom-controls/",
+            "https://playpixelsprout.com/guides/moonbloom-faq/",
+            "https://playpixelsprout.com/guides/games-like-moonbloom/",
+            "https://playpixelsprout.com/guides/moonbloom-tips/"
+          ]
+        },
+        {
+          "file": "skateboard-challenge.json",
+          "slug": "skateboard-challenge",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/skateboard-challenge-beginner-guide/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-controls/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-faq/",
+            "https://playpixelsprout.com/guides/games-like-skateboard-challenge/",
+            "https://playpixelsprout.com/guides/skateboard-challenge-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:33:41Z",
+      "published": [
+        {
+          "file": "toilet-rush-draw-to-pee.json",
+          "slug": "toilet-rush-draw-to-pee",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-beginner-guide/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-controls/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-faq/",
+            "https://playpixelsprout.com/guides/games-like-toilet-rush-draw-to-pee/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:29:00Z",
+      "published": [
+        {
+          "file": "2048.json",
+          "slug": "2048",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/2048-beginner-guide/",
+            "https://playpixelsprout.com/guides/2048-controls/",
+            "https://playpixelsprout.com/guides/2048-faq/",
+            "https://playpixelsprout.com/guides/games-like-2048/",
+            "https://playpixelsprout.com/guides/2048-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:20:59Z",
+      "published": [
+        {
+          "file": "toilet-rush-draw-to-pee.json",
+          "slug": "toilet-rush-draw-to-pee",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-beginner-guide/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-controls/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-faq/",
+            "https://playpixelsprout.com/guides/games-like-toilet-rush-draw-to-pee/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:20:59Z",
+      "published": [
+        {
+          "file": "2048.json",
+          "slug": "2048",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/2048-beginner-guide/",
+            "https://playpixelsprout.com/guides/2048-controls/",
+            "https://playpixelsprout.com/guides/2048-faq/",
+            "https://playpixelsprout.com/guides/games-like-2048/",
+            "https://playpixelsprout.com/guides/2048-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:14:37Z",
+      "published": [
+        {
+          "file": "getting-over-it.json",
+          "slug": "getting-over-it",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/getting-over-it-beginner-guide/",
+            "https://playpixelsprout.com/guides/getting-over-it-controls/",
+            "https://playpixelsprout.com/guides/getting-over-it-faq/",
+            "https://playpixelsprout.com/guides/games-like-getting-over-it/",
+            "https://playpixelsprout.com/guides/getting-over-it-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:13:04Z",
+      "published": [
+        {
+          "file": "toilet-rush-draw-to-pee.json",
+          "slug": "toilet-rush-draw-to-pee",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-beginner-guide/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-controls/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-faq/",
+            "https://playpixelsprout.com/guides/games-like-toilet-rush-draw-to-pee/",
+            "https://playpixelsprout.com/guides/toilet-rush-draw-to-pee-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:12:38Z",
+      "published": [
+        {
+          "file": "2048.json",
+          "slug": "2048",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/2048-beginner-guide/",
+            "https://playpixelsprout.com/guides/2048-controls/",
+            "https://playpixelsprout.com/guides/2048-faq/",
+            "https://playpixelsprout.com/guides/games-like-2048/",
+            "https://playpixelsprout.com/guides/2048-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-03T04:11:06Z",
+      "published": [
+        {
+          "file": "getting-over-it.json",
+          "slug": "getting-over-it",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/getting-over-it-beginner-guide/",
+            "https://playpixelsprout.com/guides/getting-over-it-controls/",
+            "https://playpixelsprout.com/guides/getting-over-it-faq/",
+            "https://playpixelsprout.com/guides/games-like-getting-over-it/",
+            "https://playpixelsprout.com/guides/getting-over-it-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-01T11:07:58Z",
+      "published": [
+        {
+          "file": "2048-cube-run.json",
+          "slug": "2048-cube-run",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/2048-cube-run-beginner-guide/",
+            "https://playpixelsprout.com/guides/2048-cube-run-controls/",
+            "https://playpixelsprout.com/guides/2048-cube-run-faq/",
+            "https://playpixelsprout.com/guides/games-like-2048-cube-run/",
+            "https://playpixelsprout.com/guides/2048-cube-run-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-01T10:59:40Z",
+      "published": [
+        {
+          "file": "baba-is-you.json",
+          "slug": "baba-is-you",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/baba-is-you-beginner-guide/",
+            "https://playpixelsprout.com/guides/baba-is-you-controls/",
+            "https://playpixelsprout.com/guides/baba-is-you-faq/",
+            "https://playpixelsprout.com/guides/games-like-baba-is-you/",
+            "https://playpixelsprout.com/guides/baba-is-you-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-01T10:49:48Z",
+      "published": [
+        {
+          "file": "dot-link-puzzle-connect-the-dots.json",
+          "slug": "dot-link-puzzle-connect-the-dots",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-beginner-guide/",
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-controls/",
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-faq/",
+            "https://playpixelsprout.com/guides/games-like-dot-link-puzzle-connect-the-dots/",
+            "https://playpixelsprout.com/guides/dot-link-puzzle-connect-the-dots-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "ran_at": "2026-10-01T10:46:16Z",
+      "published": [
+        {
+          "file": "bubble-up-endless.json",
+          "slug": "bubble-up-endless",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/bubble-up-endless-beginner-guide/",
+            "https://playpixelsprout.com/guides/bubble-up-endless-controls/",
+            "https://playpixelsprout.com/guides/bubble-up-endless-faq/",
+            "https://playpixelsprout.com/guides/games-like-bubble-up-endless/",
+            "https://playpixelsprout.com/guides/bubble-up-endless-tips/"
+          ]
+        },
+        {
+          "file": "getting-over-it.json",
+          "slug": "getting-over-it",
+          "pages": [
+            "beginner-guide",
+            "controls",
+            "faq",
+            "similar",
+            "tips"
+          ],
+          "urls": [
+            "https://playpixelsprout.com/guides/getting-over-it-beginner-guide/",
+            "https://playpixelsprout.com/guides/getting-over-it-controls/",
+            "https://playpixelsprout.com/guides/getting-over-it-faq/",
+            "https://playpixelsprout.com/guides/games-like-getting-over-it/",
+            "https://playpixelsprout.com/guides/getting-over-it-tips/"
+          ]
+        }
+      ],
+      "rejected": []
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "games": [
+    {
+      "slug": "the-house-2",
+      "views": 244
+    },
+    {
+      "slug": "bubble-up-endless",
+      "views": 216
+    },
+    {
+      "slug": "getting-over-it",
+      "views": 172
+    },
+    {
+      "slug": "protect-my-dog",
+      "views": 164
+    },
+    {
+      "slug": "scary-doll",
+      "views": 138
+    },
+    {
+      "slug": "escape-from-work",
+      "views": 92
+    },
+    {
+      "slug": "books-tower",
+      "views": 85
+    },
+    {
+      "slug": "boo-scared-escape-from-backrooms",
+      "views": 81
+    },
+    {
+      "slug": "among-us",
+      "views": 67
+    },
+    {
+      "slug": "your-dream-room",
+      "views": 64
+    },
+    {
+      "slug": "poppy-playtime-chapter-4-safe-haven",
+      "views": 63
+    },
+    {
+      "slug": "granny-house-escape",
+      "views": 62
+    },
+    {
+      "slug": "brawl-stars",
+      "views": 59
+    },
+    {
+      "slug": "dot-link-puzzle-connect-the-dots",
+      "views": 49
+    },
+    {
+      "slug": "test-tubes-water-sort",
+      "views": 47
+    },
+    {
+      "slug": "2048-cube-run",
+      "views": 39
+    },
+    {
+      "slug": "1942-pacific-front",
+      "views": 37
+    },
+    {
+      "slug": "slope-racing-3d",
+      "views": 36
+    },
+    {
+      "slug": "passenger-airplane-flight-3d",
+      "views": 35
+    },
+    {
+      "slug": "falling-dummy",
+      "views": 34
+    }
+  ]
+}
