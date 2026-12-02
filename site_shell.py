@@ -15,7 +15,7 @@ import re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://www.playpixelsprout.com"
-ASSET_VERSION = "20261110a"
+ASSET_VERSION = "20261202a"
 
 ADSENSE_CLIENT = "ca-pub-8466016918717424"
 AD_SLOT_BANNER = "4936643192"

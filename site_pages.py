@@ -2083,6 +2083,15 @@ def _featured_pick(featured, by_slug, today=None):
     return pick, by_slug[pick["slug"]]
 
 
+def _home_shorts_shelf_html():
+    """Lazy Gameplay Shorts shelf (fixed-height placeholder, filled on scroll)."""
+    try:
+        import home_shorts
+        return home_shorts.render_from_json()
+    except Exception:
+        return ""
+
+
 def render_home(catalog, featured, popular_ranked, today=None):
     by_slug = {g["slug"]: g for g in catalog}
     groups = _group_by_primary(catalog)
@@ -2248,7 +2257,8 @@ def render_home(catalog, featured, popular_ranked, today=None):
 {picks_html}
 {_home_guides_html()}
 {_faq_section_html(HOME_FAQ, heading_id="home-faq-title")}
-<div class="home-foot"><a class="btn btn--ghost" href="/all-games/">{S.icon('list', 'i i--sm')}All games A–Z</a><a class="btn btn--ghost" href="/guides/">{S.icon('book', 'i i--sm')}Game guides</a></div>"""
+<div class="home-foot"><a class="btn btn--ghost" href="/all-games/">{S.icon('list', 'i i--sm')}All games A–Z</a><a class="btn btn--ghost" href="/guides/">{S.icon('book', 'i i--sm')}Game guides</a></div>
+{_home_shorts_shelf_html()}"""
     return S.page(head, main, body_attrs='class="home-page" data-page="home"', active="/", total_games=total)
 
 
