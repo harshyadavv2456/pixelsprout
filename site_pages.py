@@ -12,6 +12,7 @@ import os
 import re
 import sys
 
+import home_lazy
 import site_shell as S
 import sprout_build
 from site_shell import esc, text
@@ -2083,6 +2084,16 @@ def _featured_pick(featured, by_slug, today=None):
     return pick, by_slug[pick["slug"]]
 
 
+def _home_collection_links():
+    """Collection hubs the redesign layer lists lower on the page (from home.json)."""
+    try:
+        with open(os.path.join(S.ROOT, "assets/redesign/home.json"), encoding="utf-8") as f:
+            cols = json.load(f).get("collections") or []
+        return [(f"/{c['slug']}/", c["name"]) for c in cols if c.get("slug") and c.get("name")]
+    except (OSError, ValueError, TypeError, KeyError):
+        return []
+
+
 def _home_shorts_shelf_html():
     """Lazy Gameplay Shorts shelf (fixed-height placeholder, filled on scroll)."""
     try:
@@ -2108,6 +2119,7 @@ def render_home(catalog, featured, popular_ranked, today=None):
     hero_html = ""
     # LCP with redesign is the GTA collage's first tile; preload + SSR it (don't wait on JS).
     preload = None
+    preload_tiles = []
     ssr_collage_html = ""
     try:
         with open(os.path.join(S.ROOT, "assets/redesign/home.json"), encoding="utf-8") as _hf:
@@ -2117,10 +2129,11 @@ def render_home(catalog, featured, popular_ranked, today=None):
             if isinstance(preload, str) and preload.startswith("/") and not preload.startswith("//"):
                 preload = f"{DOMAIN}{preload}"
         if len(_col) >= 3:
+            preload_tiles = [g.get("i") for g in (_col[0], _col[2]) if str(g.get("i") or "").startswith("/")]
             tiles = []
             for i, g in enumerate(_col[:5]):
                 src = g.get("i") or "/assets/logo-icon.webp"
-                attrs = ' fetchpriority="high"' if i == 0 else ' loading="lazy"'
+                attrs = ' fetchpriority="high" loading="eager"' if i in (0, 2) else ' loading="lazy"'
                 tiles.append(
                     f'<a class="rd-collage__c rd-collage__c{i}" href="/games/{esc(g.get("s",""))}.html">'
                     f'<img src="{esc(src)}" alt="{esc(g.get("t") or "")}" width="400" height="250" '
@@ -2141,7 +2154,10 @@ def render_home(catalog, featured, popular_ranked, today=None):
         preload = None
         ssr_collage_html = ""
     if hero_game:
-        used.add(hero_game["slug"])
+        # The classic featured hero is not rendered when the SSR collage is used,
+        # so do not reserve its slug or it disappears from Popular now (and from the HTML).
+        if not ssr_collage_html:
+            used.add(hero_game["slug"])
         art = S.thumb_of(hero_game, size=480)
         genre_url = S.category_url(hero_game.get("category", ""))
         genre_label = S.pretty_genre(hero_game.get("category", ""))
@@ -2239,6 +2255,17 @@ def render_home(catalog, featured, popular_ranked, today=None):
     journey_html, favourites_shelf, picks_html = sprout_build.home_fragments()
     popular_shelf = S.shelf("Popular now", popular_cards, section_id="popular-now")
 
+    # Below the fold: built after load / on scroll (home_lazy). Only the hero, the
+    # intro and the Popular row are server-rendered as DOM; the rest ships as
+    # assets/home-below.html plus a plain crawlable link list in the page.
+    below_fold = (
+        ''.join(shelves)
+        + f'''<section class="shelf" id="all-genres" aria-labelledby="all-genres-title">
+<div class="shelf__head"><h2 class="shelf__title" id="all-genres-title">Browse all genres</h2><span class="shelf__count">{len(genre_pages)} genres</span></div>
+<div class="genre-grid">{genre_tiles}</div>
+</section>'''
+    )
+
     main = f"""{ssr_collage_html}<div class="home-intro">
 <h1>Play Free Browser Games Online — No Download</h1>
 <p>Play free browser games online on Pixelsprout with no download and no account. {total:,} HTML5 games across {len(genre_pages)} genres load in your tab — puzzle, arcade, action, horror, multiplayer and more. Built for mouse and keyboard; touch screens have not been tested for every title.</p>
@@ -2249,17 +2276,14 @@ def render_home(catalog, featured, popular_ranked, today=None):
 {continue_shelf}
 {favourites_shelf}
 {popular_shelf}
-{''.join(shelves)}
-<section class="shelf" id="all-genres" aria-labelledby="all-genres-title">
-<div class="shelf__head"><h2 class="shelf__title" id="all-genres-title">Browse all genres</h2><span class="shelf__count">{len(genre_pages)} genres</span></div>
-<div class="genre-grid">{genre_tiles}</div>
-</section>
+{home_lazy.wrap(below_fold, extra_links=_home_collection_links())}
 {picks_html}
 {_home_guides_html()}
 {_faq_section_html(HOME_FAQ, heading_id="home-faq-title")}
 <div class="home-foot"><a class="btn btn--ghost" href="/all-games/">{S.icon('list', 'i i--sm')}All games A–Z</a><a class="btn btn--ghost" href="/guides/">{S.icon('book', 'i i--sm')}Game guides</a></div>
 {_home_shorts_shelf_html()}"""
-    return S.page(head, main, body_attrs='class="home-page" data-page="home"', active="/", total_games=total)
+    doc = S.page(head, main, body_attrs='class="home-page" data-page="home"', active="/", total_games=total)
+    return home_lazy.perf_head(doc, preload_tiles)
 
 
 def render_all_games(catalog):
@@ -2461,6 +2485,7 @@ def build_home(catalog, write=True):
         os.path.join(S.ROOT, "index.html"): render_home(catalog, featured, popular),
         os.path.join(S.ROOT, "all-games", "index.html"): render_all_games(catalog),
     }
+    pages[os.path.join(S.ROOT, *home_lazy.FRAGMENT_PATH.split("/"))] = home_lazy.last_fragment()
     pages.update(sprout_build.build_pages(catalog, write=False))
     if write:
         sprout_build.write_game_map(catalog)

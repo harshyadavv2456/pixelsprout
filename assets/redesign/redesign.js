@@ -117,7 +117,9 @@
       var ssrHero = document.querySelector('.rd-hero--ssr');
       if (ssrHero) {
         if (hx.stats || hx.ja) ssrHero.insertAdjacentHTML('beforeend', hx.stats + hx.ja);
-        wrap.innerHTML = hx.gotd + picksHTML(h.week, 'Games of the week', 'gow-title') + picksHTML(h.picks, 'Top picks') + tr + cols;
+        /* DOM diet: only Game of the day + Games of the week are built up front; Top picks, trending and
+           Collections (~600 nodes) are built when their placeholder scrolls near (fixed-height, below the fold). */
+        wrap.innerHTML = hx.gotd + picksHTML(h.week, 'Games of the week', 'gow-title') + '<div class="rd-more" data-rd-more></div>';
         var slot = document.getElementById('rd-home-slot'); if (slot) { slot.style.minHeight = ''; slot.replaceWith(wrap); } else { ssrHero.insertAdjacentElement('afterend', wrap); }
       } else {
         var existingCol = document.querySelector('.rd-collage--ssr'); var col = ''; if (existingCol) { col = existingCol.outerHTML; existingCol.remove(); } else if ((h.collage || []).length >= 3) { col = '<div class="rd-collage" aria-label="City action games">' + h.collage.slice(0, 5).map(function (g, i) { return '<a class="rd-collage__c rd-collage__c' + i + '" href="/games/' + esc(g.s) + '.html"><img src="' + esc(g.i) + '" alt="' + esc(g.t) + '" width="400" height="250" decoding="async"' + (i ? ' loading="lazy"' : ' fetchpriority="high"') + '></a>'; }).join('') + '</div>'; }
@@ -125,6 +127,17 @@
         wrap.innerHTML = hero + hx.gotd + picksHTML(h.week, 'Games of the week', 'gow-title') + picksHTML(h.picks, 'Top picks') + tr + cols;
         main.insertBefore(wrap, main.firstChild);
       }
+      var more = wrap.querySelector('[data-rd-more]');
+      if (more) {
+        var fillMore = function () {
+          if (!more.parentNode || more.__filled) return; more.__filled = true;
+          more.insertAdjacentHTML('beforebegin', picksHTML(h.picks, 'Top picks') + tr + cols); more.remove();
+          wireTrending();
+        };
+        if ('IntersectionObserver' in window) { var rio = new IntersectionObserver(function (en, o) { if (en[0].isIntersecting) { o.disconnect(); fillMore(); } }, { rootMargin: '600px 0px' }); rio.observe(more); }
+        else window.addEventListener('load', fillMore);
+      } else wireTrending();
+      function wireTrending() {
       var grid = wrap.querySelector('[data-rd-grid]');
       var cur = 'trending', phoneOnly = false;
       var show = function (k) { cur = k; var l = (h[k] || []).filter(function (g) { return !phoneOnly || g.m !== 0; }); grid.innerHTML = l.slice(0, 6).map(card).join('') || '<p class="rd-empty">No phone-friendly games in this list yet.</p>'; };
@@ -134,6 +147,7 @@
       /* Phone-friendly: g.m from build-redesign-data.py (0 = keyboard-only controls in the game description). */
       wrap.querySelector('[data-rd-phone]').addEventListener('change', function () { phoneOnly = this.checked; try { localStorage.setItem('rdPhone', phoneOnly ? '1' : ''); } catch (e) {} show(cur); });
       try { if (localStorage.getItem('rdPhone')) { wrap.querySelector('[data-rd-phone]').checked = true; phoneOnly = true; show(cur); } } catch (e) {}
+      }
     }).catch(function () {});
   }
 

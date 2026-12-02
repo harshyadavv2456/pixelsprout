@@ -128,6 +128,9 @@
     slots.forEach(function (slot) { io.observe(slot); });
   }
 
+  /* Slots can arrive after load (homepage below-the-fold content is built on scroll); activate() is idempotent. */
+  window.psAdsScan = init;
+
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
   } else {

@@ -374,10 +374,12 @@
 
   function initShelves() {
     $$('.shelf').forEach(function (shelf) {
+      if (shelf.__psShelf) return; /* idempotent: homepage shelves are added after load ('ps:content') */
       var track = $('[data-shelf-track]', shelf);
       var prev = $('[data-shelf-prev]', shelf);
       var next = $('[data-shelf-next]', shelf);
       if (!track || !prev || !next) return;
+      shelf.__psShelf = true;
       function update() {
         var max = track.scrollWidth - track.clientWidth - 2;
         prev.disabled = track.scrollLeft <= 2;
@@ -641,6 +643,7 @@
     updateCounts();
     initMenu();
     initShelves();
+    document.addEventListener('ps:content', initShelves);
     initHome();
     initGamePage();
     initCatalog();
@@ -673,11 +676,32 @@
   else init();
 })();
 
+/* Homepage only: the three layers below build content under the fold, so they start once the first paint
+   (the LCP hero) is done instead of competing with it: after load, on idle, or at once on first interaction.
+   Other pages load them immediately. The scripts themselves are unchanged. */
+function psAfterPaint(fn) {
+  if (!document.body || document.body.getAttribute('data-page') !== 'home') return fn();
+  var done = false, evs = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
+  function run() {
+    if (done) return; done = true;
+    evs.forEach(function (e) { removeEventListener(e, run, true); });
+    fn();
+  }
+  evs.forEach(function (e) { addEventListener(e, run, { capture: true, passive: true }); });
+  function idle() { if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 2500 }); else setTimeout(run, 1200); }
+  if (document.readyState === 'complete') setTimeout(idle, 800);
+  else addEventListener('load', function () { setTimeout(idle, 800); });
+}
+
 /* Redesign layer (branch: redesign): Surprise me, homepage modules, game-page Play next / FAQ / trust line. */
-(function () { var s = document.createElement('script'); s.src = '/assets/redesign/redesign.js?v=20261017b'; s.defer = true; document.head.appendChild(s); })();
-
 /* Sprout XP, quests, weekly league, favourites sync and Pixelsprout Picks. */
-(function () { var s = document.createElement('script'); s.src = '/assets/sprout/sprout.js?v=20261116b'; s.defer = true; document.head.appendChild(s); })();
-
 /* Engagement layer: run history, gentle difficulty, continue offers, streaks, best scores, recommendations. */
-(function () { var s = document.createElement('script'); s.src = '/assets/engagement/engagement.js?v=20261116b'; s.defer = true; document.head.appendChild(s); })();
+psAfterPaint(function () {
+  var load = function () {
+    ['/assets/redesign/redesign.js?v=20261017b', '/assets/sprout/sprout.js?v=20261116b', '/assets/engagement/engagement.js?v=20261116b'].forEach(function (src) {
+      var s = document.createElement('script'); s.src = src; s.defer = true; document.head.appendChild(s);
+    });
+  };
+  /* homepage: the stylesheets are requested after first paint too; build the lower content once they apply */
+  if (window.psCss) window.psCss(load); else load();
+});
