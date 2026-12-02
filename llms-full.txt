@@ -123,7 +123,7 @@ More than 5,000 free browser games, no download.
 - Brawlers Arena Battle Stars | Arena / battle | Survive arena waves, pick weapons and upgrade gear. | https://www.playpixelsprout.com/games/brawlers-arena-battle-stars.html
 - Brawl Stars (unofficial) | Multiplayer .io arena | Third-party .io arena game titled "Brawl Stars"; NOT Supercell's Brawl Stars. Pick a hero, eat food to evolve, battle. | https://www.playpixelsprout.com/games/brawl-stars.html
 - Granny House Escape | Horror / escape | Sneak through a creepy house, find keys and escape the granny. | https://www.playpixelsprout.com/games/granny-house-escape.html
-- Scary Doll | Horror / stealth | Stealth escape from a house haunted by a porcelain doll. | https://www.playpixelsprout.com/games/scary-doll.html
+- Scary Doll | Horror / stealth | Stealth escape: grab the key, open the door, hide from the child. | https://www.playpixelsprout.com/games/scary-doll.html
 - The House 2 | Horror / point-and-click | Explore a haunted house and click for clues to a family's dark past. | https://www.playpixelsprout.com/games/the-house-2.html
 - Escape From Work | Horror-lite / escape | Escape an office maze while avoiding the boss and cameras. | https://www.playpixelsprout.com/games/escape-from-work.html
 - Handless Millionaire | Action / reflex | Grab cash from under a guillotine that speeds up each round. | https://www.playpixelsprout.com/games/handless-millionaire.html

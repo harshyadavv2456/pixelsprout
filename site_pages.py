@@ -425,13 +425,13 @@ ANSWER_FIRST = {
     "scary-doll": {
         "h1": "Play Scary Doll Free Online — No Download",
         "title_tag": "Play Scary Doll Free Online (No Download) | Pixelsprout",
-        "meta_desc": "Play Scary Doll free online in your browser on Pixelsprout. Stealth horror in a house with a porcelain doll. No download.",
-        "lead": "Play Scary Doll free online in your browser on Pixelsprout — no download and no sign-up. It is a stealth horror game: you are in a decaying house with a porcelain doll, so you explore rooms quietly, solve puzzles and try to escape without making too much noise. Use the on-screen controls in the game frame (mouse and keyboard). Built for mouse and keyboard; touch play has not been tested on this page.",
+        "meta_desc": "Play Scary Doll free online in your browser on Pixelsprout. Stealth horror: find the key, open the door and hide from the child. No download.",
+        "lead": "Play Scary Doll free online in your browser on Pixelsprout — no download and no sign-up. It is a stealth horror game: the on-screen objective in Level 1 is to grab the key and open the door while you hide from the child, so you move room by room quietly and try to escape without being caught. Use the on-screen controls in the game frame (mouse and keyboard). Built for mouse and keyboard; touch play has not been tested on this page.",
         "faq": [
             ("Can I play Scary Doll free online with no download?",
              "Yes. The game loads in this browser tab. Nothing to install and no account required."),
             ("What is Scary Doll?",
-             "A stealth horror escape: move quietly through a house, solve puzzles and avoid a porcelain doll that comes after you if you make too much noise."),
+             "A stealth horror escape: in Level 1 the game tells you to grab the key, open the door and hide from the child while you move quietly through the house."),
             ("How do you play?",
              "Explore room by room with the mouse and keyboard, following the on-screen prompts. Stay quiet and look for a way out."),
             ("What similar games can I play next?",
