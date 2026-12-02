@@ -100,7 +100,7 @@
     var main = document.querySelector('#main, main'); if (!main) return;
     return home().then(function (h) {
       origSet = {}; h.originals.forEach(function (g) { origSet[g.s] = 1; });
-      var hero = '<section class="rd-hero"><p class="label">Free · No download · Plays on phone</p>' +
+      var hero = '<section class="rd-hero"><p class="label">Free · No download · No account</p>' +
         '<p class="rd-hero__title h1">Pick a game.<br><span class="accent-text">Start playing.</span></p>' +
         '<div class="rd-hero__cta"><button class="btn-lime" type="button" data-surprise>🎲 Surprise me</button>' +
         '<a class="btn-ghost" href="/all-games/">Browse all games</a><a class="btn-ghost" href="/originals/">Pixelsprout Originals</a></div></section>';

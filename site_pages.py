@@ -320,9 +320,13 @@ ANSWER_FIRST = {
              "Use your mouse and keyboard following the in-game prompts after it loads."),
             ("What similar games can I play next?",
              "Try Girl Game Organizing Fun, Big Supermarket Simulator and Amanda's Perfect Date — free browser games on Pixelsprout."),
+            ("Can I play Your Dream Room on my phone?",
+             "This page is built for mouse and keyboard on desktop. Touch play has not been tested on this page."),
+            ("Is there a guide for Your Dream Room?",
+             "Yes. Pixelsprout has a tips page, a controls page, a beginner's guide and a games-like list for Your Dream Room, linked under the game."),
         ],
         "similar": ["girl-game-organizing-fun", "big-supermarket-simulator", "amandas-perfect-date"],
-        "date_modified": "2026-11-10",
+        "date_modified": "2026-12-02",
     },
     "amandas-perfect-date": {
         "h1": "Play Amanda's Perfect Date Free Online — No Download",
@@ -374,9 +378,13 @@ ANSWER_FIRST = {
              "Complete tasks if you are a crewmate, or blend in if you are the impostor. Use the on-screen buttons and the discussion and voting screens as they appear."),
             ("What similar games can I play next?",
              "Try Eggdog Among Us, The Dead Among Us and Red Impostor Guys — all free in the browser on Pixelsprout."),
+            ("Can I play Among Us on my phone?",
+             "This page is built for mouse and keyboard on desktop. Touch play has not been tested on this page."),
+            ("Is there a guide for this Among Us game?",
+             "Yes. Pixelsprout has a tips page, a controls page and a beginner's guide for this game, plus a list of games like Among Us you can play free online."),
         ],
         "similar": ["eggdog-among-us", "the-dead-among-us", "red-impostor-guys"],
-        "date_modified": "2026-11-11",
+        "date_modified": "2026-12-02",
     },
     "fireboy-and-watergirl-online": {
         "h1": "Play Fireboy and Watergirl Free Online — No Download",
@@ -940,6 +948,10 @@ ANSWER_FIRST = {
 LANDING_PAGES = {
     "books-tower": {"related": ["tower-blocks-deluxe-3d", "stack-block-up", "buildtower"]},
     "protect-my-dog": {"related": ["save-the-doge", "draw-save-puzzle", "stickman-rescue-draw-2-save"]},
+    # 2 Dec 2026: ChatGPT landing pages get the same eager embed + Play now button.
+    # (related=[]: the page JS already adds a "Play next" row, so no second static one.)
+    "your-dream-room": {"related": []},
+    "among-us": {"related": []},
 }
 
 
@@ -1787,6 +1799,10 @@ HOME_FAQ = [
      "We have not tested every game on every model, and we do not help bypass school or work filters."),
     ("Does it work on phones?", "Games are built for mouse and keyboard on desktop and have not been tested on touch screens."),
     ("How many games are on Pixelsprout?", "More than 5,000 free browser games across puzzle, arcade, action, racing, sports, horror, multiplayer and many other genres."),
+    ("Where can I play free horror games in my browser?",
+     "Open the horror hub for free horror games that load in your browser tab with no download. Some have jump scares, so they suit teens and adults."),
+    ("Is the Among Us game on Pixelsprout the official one?",
+     "No. The Among Us page hosts an unofficial browser game from a third-party publisher. It is not made by or affiliated with InnerSloth."),
 ]
 HOME_GENRE_LIST = [("Puzzle games", "/puzzle/"), ("Arcade games", "/arcade/"), ("Action games", "/action/"), ("Racing games", "/racing/"),
                    ("Sports games", "/sports/"), ("Horror games", "/horror/"), ("Multiplayer games", "/multiplayer/"),
@@ -1830,6 +1846,28 @@ CATEGORY_INTRO_HTML = {
     ),
 }
 
+# 2 Dec 2026: Horror hub play-now row and played notes (verified Studio notes only: studio-notes/2026-11-18.md,
+# guides-copy/the-house-2-start-guide.md). Do not add claims that are not in those notes.
+CATEGORY_PLAY_NOW = {
+    "Horror": ('<p class="category-play-now"><a class="btn btn--primary" href="/games/scary-doll.html">Play Scary Doll</a> '
+               '<a class="btn btn--ghost" href="/games/granny-house-escape.html">Play Granny House Escape</a> '
+               '<a class="btn btn--ghost" href="/games/the-house-2.html">Play The House 2</a></p>\n'),
+}
+CATEGORY_PLAYED_HTML = {
+    "Horror": (
+        '<section class="block played-notes" aria-labelledby="played-notes-title"><h2 class="block__title" id="played-notes-title">What we found when we played</h2>'
+        '<p>These notes come from our own play sessions on 18 Nov 2026 (and 12 Nov for The House 2). We only describe what we saw, so some games are covered only up to the point we reached.</p>'
+        '<ul>'
+        '<li><a href="/games/scary-doll.html">Scary Doll</a>: after OK PLAY NOW, PLAY and a level screen (only level 1 was unlocked), the objective read "GRAB THIS KEY AND OPEN THIS DOOR, HIDE FROM CHILD". Move with WASD or the bottom-left joystick. The HUD has a compass with a red dot for the child. Getting caught ended the run with GAME OVER.</li>'
+        '<li><a href="/games/granny-house-escape.html">Granny House Escape</a>: choose Mouse &amp; Keyboard, then Start Game. WASD moves and you turn by click-dragging the mouse (plain mouse movement did nothing). It opens in a very dark bedroom, with a door showing a lit Exit sign beyond the doorway. There was no on-screen objective, and we did not reach the exit.</li>'
+        '<li><a href="/games/the-house-2.html">The House 2</a>: a slow point-and-click game. Our first clicks on the boarded front door did nothing, then it opened a few seconds later. We only got as far as the Living Room, so see our <a href="/guides/the-house-2-walkthrough/">The House 2 walkthrough</a> for the start.</li>'
+        '<li><a href="/games/escape-from-work.html">Escape From Work</a>: WASD and mouse look in a dark supermarket aisle. We saw no tutorial or objective in 4.5 minutes. Short mouse moves while holding W worked better than big swings, which slam you into shelves.</li>'
+        '<li><a href="/games/boo-scared-escape-from-backrooms.html">Boo Scared? Escape from Backrooms</a>: first-person, W/S/A and mouse look, with E to interact and a stamina bar. We got stuck in the closed room and found no exit, so we cannot describe a chase or an escape route.</li>'
+        '</ul>'
+        '<p>For setup help, see our <a href="/guides/free-horror-games-browser-no-download/">guide to free browser horror games</a>.</p></section>\n'
+    ),
+}
+
 # Per-category FAQ replacing the default 4 questions ({count} is filled in). Visible FAQ and JSON-LD share this copy.
 CATEGORY_FAQ = {
     "Horror": [
@@ -1847,6 +1885,12 @@ CATEGORY_FAQ = {
          "They are built for mouse and keyboard on desktop and have not been tested on touch screens, so some may not work on phones."),
         ("How many horror games are listed here?",
          "This page lists {count} free horror games you can open in your browser."),
+        ("Which horror games have you actually played?",
+         "We played Scary Doll, Granny House Escape, Escape From Work and Boo Scared? Escape from Backrooms on 18 Nov 2026, and The House 2 on 12 Nov 2026 (up to the Living Room). The notes are in the section above."),
+        ("Do these horror games have a tutorial?",
+         "It varies. In our play, Escape From Work showed no tutorial or objective in 4.5 minutes, Granny House Escape had no on-screen objective, and Scary Doll opened with an on-screen objective about a key and a door."),
+        ("What are the controls in these horror games?",
+         "In the games we played: Scary Doll uses WASD or an on-screen joystick, Granny House Escape uses WASD and click-drag to turn, Escape From Work uses WASD and mouse look, and Boo Scared? uses W, A, S, mouse look and E to interact. The House 2 is mouse-only."),
     ],
 }
 
@@ -1965,7 +2009,7 @@ def render_category_page(category, games, all_categories, total_games=None, newn
         jsonld_list.insert(0, json.dumps({
             "@context": "https://schema.org", "@type": "CollectionPage",
             "name": "Horror games on Pixelsprout", "url": canonical_url,
-            "dateModified": "2026-11-10", "description": description,
+            "dateModified": "2026-12-02", "description": description,
         }))
     head = S.head(esc(title), esc(description), canonical=canonical_url, meta_extra=og,
                   jsonld=jsonld_list,
@@ -1991,8 +2035,8 @@ def render_category_page(category, games, all_categories, total_games=None, newn
 <p class="eyebrow"><span class="dot" style="--dot:{S.genre_color(category)}"></span> Genre</p>
 <h1 class="page-title">{esc("Play Horror Games Free Online — No Download" if category == "Horror" else f"{label} games")}</h1>
 <p class="page-lede">{esc("Play free horror games online in your browser on Pixelsprout — no download and no account. Short stealth escapes, creepy point-and-click mysteries and horror shooters load in the tab. Built for mouse and keyboard; touch play has not been tested for every title." if category == "Horror" else category_intro(category, count))}</p>
-{('<p class="last-updated">Last updated: 10 Nov 2026</p>' if category == "Horror" else '')}
-{_category_guide_link(category)}</header>
+{('<p class="last-updated">Last updated: 2 Dec 2026</p>' if category == "Horror" else '')}
+{_category_guide_link(category)}{CATEGORY_PLAY_NOW.get(category, "")}</header>
 {CATEGORY_INTRO_HTML.get(category, "")}<div class="catalog-bar" data-catalog-bar>
 <label class="field"><span class="visually-hidden">Filter {esc(label)} games</span>{S.icon('search')}<input type="search" data-catalog-filter placeholder="Filter {count} {esc(label.lower())} games" autocomplete="off"></label>
 <div class="segmented" role="group" aria-label="Sort games">
@@ -2006,7 +2050,7 @@ def render_category_page(category, games, all_categories, total_games=None, newn
 <p class="empty-state" data-catalog-empty hidden>No {esc(label.lower())} games match that. Try a shorter word, or <button class="btn btn--quiet" type="button" data-search-open>search every game</button>.</p>
 <div class="load-more"{" hidden" if count <= page_size else ""}><button class="btn btn--ghost" type="button" data-load-more>Show more games</button></div>
 {f'<div class="block">{S.ad_native(category=category)}</div>' if S.ad_native_allowed(category) else ''}
-{_faq_section_html(faq_pairs)}
+{CATEGORY_PLAYED_HTML.get(category, "")}{_faq_section_html(faq_pairs)}
 <section class="related-genres" aria-labelledby="more-genres"><h2 class="section-title" id="more-genres">More genres</h2><div class="chips">{related_html}</div></section>
 <div class="block">{S.ad_leader(mobile="rect")}</div>"""
     return S.page(head, main, body_attrs='class="category-page" data-page="category"', active=f"/{slug}/", total_games=total_games)
@@ -2077,7 +2121,7 @@ def render_home(catalog, featured, popular_ranked, today=None):
                 '<section class="rd-hero rd-hero--ssr">'
                 '<div class="rd-collage rd-collage--ssr" aria-label="City action games">'
                 + "".join(tiles) + '</div>'
-                '<p class="label">Free · No download · Plays on phone</p>'
+                '<p class="label">Free · No download · No account</p>'
                 '<p class="rd-hero__title h1">Pick a game.<br><span class="accent-text">Start playing.</span></p>'
                 '<div class="rd-hero__cta"><button class="btn-lime" type="button" data-surprise>🎲 Surprise me</button>'
                 '<a class="btn-ghost" href="/all-games/">Browse all games</a>'
@@ -2166,7 +2210,7 @@ def render_home(catalog, featured, popular_ranked, today=None):
     })
     website_ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "@id": f"{DOMAIN}/#website", "name": "Pixelsprout",
                              "alternateName": "Play Pixelsprout", "url": f"{DOMAIN}/", "description": "Pixelsprout is a free browser-game portal with 5,000+ HTML5 games — no download and no account needed.", "publisher": {"@id": f"{DOMAIN}/#org"}, "inLanguage": "en",
-                             "dateModified": "2026-11-10"})
+                             "dateModified": "2026-12-02"})
     organization_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "@id": f"{DOMAIN}/#org", "name": "Pixelsprout",
                                   "url": f"{DOMAIN}/", "logo": f"{DOMAIN}/apple-touch-icon.png",
                                   "description": "Pixelsprout is a free browser-game portal with 5,000+ HTML5 games — no download and no account needed.",
@@ -2189,7 +2233,8 @@ def render_home(catalog, featured, popular_ranked, today=None):
     main = f"""{ssr_collage_html}<div class="home-intro">
 <h1>Play Free Browser Games Online — No Download</h1>
 <p>Play free browser games online on Pixelsprout with no download and no account. {total:,} HTML5 games across {len(genre_pages)} genres load in your tab — puzzle, arcade, action, horror, multiplayer and more. Built for mouse and keyboard; touch screens have not been tested for every title.</p>
-<p class="last-updated">Last updated: 10 Nov 2026</p>
+<p class="home-start">Popular starting points: <a href="/horror/">Free horror games</a> · <a href="/games/among-us.html">Among Us (unofficial)</a> · <a href="/games/your-dream-room.html">Your Dream Room</a> · <a href="/guides/free-kids-games-online-no-download/">Free kids games guide</a></p>
+<p class="last-updated">Last updated: 2 Dec 2026</p>
 </div>
 {journey_html}
 {continue_shelf}
