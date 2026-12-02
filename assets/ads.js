@@ -1,31 +1,30 @@
 /*
- * Sandboxed Adsterra slot loader.
- * Every Adsterra script (native + banners) runs strictly inside a sandboxed
- * iframe WITHOUT allow-top-navigation or allow-top-navigation-by-user-activation,
- * so no ad creative can ever redirect or hijack the top-level page.
+ * Adsterra slot loader.
+ * Banner units share one global (window.atOptions), so they are loaded
+ * strictly one at a time: set atOptions, inject invoke.js into the slot,
+ * wait until its iframe appears (or a timeout), then move to the next.
+ * Slots load when they come within 200px of the viewport.
  */
 (function () {
   'use strict';
 
   var BANNER_HOST = 'https://www.highperformanceformat.com/';
+  var FILL_TIMEOUT = 4000;
   var EMPTY_AFTER = 12000;
-  var SANDBOX = 'allow-scripts allow-same-origin allow-popups';
 
-  function buildSandboxedFrame(html, w, h) {
-    var f = document.createElement('iframe');
-    f.setAttribute('sandbox', SANDBOX);
-    f.setAttribute('referrerpolicy', 'no-referrer-when-downgrade');
-    f.setAttribute('loading', 'lazy');
-    f.setAttribute('scrolling', 'no');
-    f.setAttribute('frameborder', '0');
-    f.setAttribute('title', 'Advertisement');
-    f.style.cssText = 'border:0;display:block;margin:0 auto;overflow:hidden;background:transparent;' +
-      (w ? 'width:' + w + 'px;max-width:100%;' : 'width:100%;') +
-      (h ? 'height:' + h + 'px;' : 'min-height:250px;height:260px;');
-    f.srcdoc = '<!doctype html><html><head><meta charset="utf-8"><base target="_blank">' +
-      '<style>html,body{margin:0;padding:0;overflow:hidden;background:transparent;display:flex;justify-content:center;align-items:flex-start;}</style>' +
-      '</head><body>' + html + '</body></html>';
-    return f;
+  var queue = [];
+  var busy = false;
+
+  function hasIframe(el) {
+    return !!el.querySelector('iframe');
+  }
+
+  function markEmptyLater(slot, host) {
+    setTimeout(function () {
+      if (!host.children.length || (!hasIframe(host) && !host.querySelector('a, img, div'))) {
+        slot.classList.add('is-empty');
+      }
+    }, EMPTY_AFTER);
   }
 
   function pickSize(slot) {
@@ -41,27 +40,62 @@
     return null;
   }
 
-  function loadBanner(slot) {
+  function loadBanner(slot, done) {
     var size = pickSize(slot);
-    if (!size || !size.key || !/^[a-f0-9]{16,64}$/i.test(size.key)) {
+    if (!size || !size.key) {
       slot.classList.add('is-skipped');
+      done();
       return;
     }
     var host = slot.querySelector('.ad__slot') || slot;
-    var html = '<script>window.atOptions={key:"' + size.key + '",format:"iframe",height:' + size.h + ',width:' + size.w + ',params:{}};<\/script>' +
-      '<script src="' + BANNER_HOST + size.key + '/invoke.js"><\/script>';
-    host.appendChild(buildSandboxedFrame(html, size.w, size.h));
+    var finished = false;
+    var observer;
+    function finish() {
+      if (finished) return;
+      finished = true;
+      if (observer) observer.disconnect();
+      done();
+    }
+
+    window.atOptions = { key: size.key, format: 'iframe', height: size.h, width: size.w, params: {} };
+    if ('MutationObserver' in window) {
+      observer = new MutationObserver(function () {
+        if (hasIframe(host)) setTimeout(finish, 150);
+      });
+      observer.observe(host, { childList: true, subtree: true });
+    }
+    var s = document.createElement('script');
+    s.src = BANNER_HOST + size.key + '/invoke.js';
+    s.onerror = finish;
+    host.appendChild(s);
+    setTimeout(finish, FILL_TIMEOUT);
+    markEmptyLater(slot, host);
+  }
+
+  function pump() {
+    if (busy || !queue.length) return;
+    busy = true;
+    var slot = queue.shift();
+    loadBanner(slot, function () {
+      busy = false;
+      pump();
+    });
   }
 
   function loadNative(slot) {
     var src = slot.getAttribute('data-src');
-    if (!src || !/^https:\/\/[a-z0-9.-]+\.effectivecpmnetwork\.com\/[a-f0-9]+\/invoke\.js$/i.test(src)) return;
+    if (!src) return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.setAttribute('data-cfasync', 'false');
+    s.src = src;
+    slot.insertBefore(s, slot.firstChild);
     var container = slot.querySelector('div[id^="container-"]');
-    var cid = container ? container.id : 'container-c3f3d41bbefde3a25a4d5d341b5582d1';
-    var html = '<script async data-cfasync="false" src="' + src + '"><\/script><div id="' + cid + '"></div>';
-    var host = container || slot;
-    host.innerHTML = '';
-    host.appendChild(buildSandboxedFrame(html, 0, 260));
+    if (container) {
+      setTimeout(function () {
+        if (!container.children.length) slot.classList.add('is-empty');
+      }, EMPTY_AFTER);
+    }
   }
 
   function activate(slot) {
@@ -71,7 +105,8 @@
     if (kind === 'native') {
       loadNative(slot);
     } else if (kind === 'banner') {
-      loadBanner(slot);
+      queue.push(slot);
+      pump();
     }
   }
 

@@ -2,27 +2,27 @@
   "games": [
     {
       "slug": "the-house-2",
-      "views": 244
+      "views": 256
     },
     {
       "slug": "bubble-up-endless",
-      "views": 216
+      "views": 218
     },
     {
       "slug": "getting-over-it",
-      "views": 172
+      "views": 177
     },
     {
       "slug": "protect-my-dog",
-      "views": 164
+      "views": 167
     },
     {
       "slug": "scary-doll",
-      "views": 138
+      "views": 143
     },
     {
       "slug": "escape-from-work",
-      "views": 92
+      "views": 95
     },
     {
       "slug": "books-tower",
@@ -30,27 +30,27 @@
     },
     {
       "slug": "boo-scared-escape-from-backrooms",
-      "views": 81
+      "views": 82
     },
     {
       "slug": "among-us",
-      "views": 67
+      "views": 69
+    },
+    {
+      "slug": "poppy-playtime-chapter-4-safe-haven",
+      "views": 66
     },
     {
       "slug": "your-dream-room",
       "views": 64
     },
     {
-      "slug": "poppy-playtime-chapter-4-safe-haven",
+      "slug": "brawl-stars",
       "views": 63
     },
     {
       "slug": "granny-house-escape",
       "views": 62
-    },
-    {
-      "slug": "brawl-stars",
-      "views": 59
     },
     {
       "slug": "dot-link-puzzle-connect-the-dots",
@@ -65,6 +65,10 @@
       "views": 39
     },
     {
+      "slug": "passenger-airplane-flight-3d",
+      "views": 37
+    },
+    {
       "slug": "1942-pacific-front",
       "views": 37
     },
@@ -73,12 +77,8 @@
       "views": 36
     },
     {
-      "slug": "passenger-airplane-flight-3d",
-      "views": 35
-    },
-    {
-      "slug": "falling-dummy",
-      "views": 34
+      "slug": "billiards",
+      "views": 36
     }
   ]
 }
