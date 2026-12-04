@@ -15,7 +15,7 @@ import re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://www.playpixelsprout.com"
-ASSET_VERSION = "20261202b"
+ASSET_VERSION = "20261204a"
 
 ADSENSE_CLIENT = "ca-pub-8466016918717424"
 AD_SLOT_BANNER = "4936643192"
@@ -34,6 +34,12 @@ FONTS_HREF = (
     "&display=swap"
 )
 WORDMARK_FONT_HREF = "https://fonts.googleapis.com/css2?family=Press+Start+2P&text=PIXELSPROUT&display=swap"
+# The two hrefs above are only kept so old pages' Google Fonts links can still be recognised and stripped.
+# Live pages use the self-hosted woff2 files under /assets/fonts/ (font-display: swap). FONTS_CSS_HREF holds
+# every @font-face except Space Grotesk, which lives at the top of /styles.css (and the latin face is also
+# in fonts-latin.css so the homepage can inline it). Preload only the hero/heading face (Space Grotesk).
+FONTS_CSS_HREF = "/assets/fonts/fonts.css"
+FONT_PRELOADS = ("/assets/fonts/space-grotesk-latin.woff2",)
 
 GAMES_INDEX = os.path.join(ROOT, "games-index.json")
 FALLBACK_THUMB = "/assets/logo-icon.png"
@@ -458,18 +464,14 @@ def head(title_html, description_attr, *, canonical=None, meta_extra="", jsonld=
         '<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">',
         '<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">',
         '<link rel="manifest" href="/manifest.json">',
-        '<link rel="preconnect" href="https://fonts.googleapis.com">',
-        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-        # Non-blocking webfonts (keeps LCP from waiting on Google Fonts CSS).
+        # Self-hosted webfonts (no fonts.googleapis.com / fonts.gstatic.com requests).
+        *[f'<link rel="preload" as="font" type="font/woff2" href="{u}" crossorigin>' for u in FONT_PRELOADS],
+        # Non-blocking, as before: font-display: swap, so text paints at once in the fallback face.
         (
-            f'<link rel="preload" as="style" href="{FONTS_HREF}" '
+            f'<link rel="preload" as="style" href="{FONTS_CSS_HREF}?v={ASSET_VERSION}" '
             "onload=\"this.onload=null;this.rel='stylesheet'\">"
         ),
-        (
-            f'<link rel="preload" as="style" href="{WORDMARK_FONT_HREF}" '
-            "onload=\"this.onload=null;this.rel='stylesheet'\">"
-        ),
-        f'<noscript><link rel="stylesheet" href="{FONTS_HREF}"><link rel="stylesheet" href="{WORDMARK_FONT_HREF}"></noscript>',
+        f'<noscript><link rel="stylesheet" href="{FONTS_CSS_HREF}?v={ASSET_VERSION}"></noscript>',
         f'<link rel="stylesheet" href="/styles.css?v={ASSET_VERSION}">',
     ]
 

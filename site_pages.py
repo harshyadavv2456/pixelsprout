@@ -1737,11 +1737,14 @@ def wrap_legacy_page(doc, total_games=None, active=None):
     doc = _OLD_FONT_LINK.sub("", doc)
     doc = fix_jsonld_urls(doc)
     doc = re.sub(r'<link rel="preconnect" href="https://fonts\.(?:googleapis|gstatic)\.com"(?: crossorigin)?>\n?', "", doc)
+    for _u in S.FONT_PRELOADS:
+        doc = re.sub(r'<link rel="preload" as="font"[^>]*href="' + re.escape(_u) + r'"[^>]*>\n?', "", doc)
+    doc = re.sub(r'<link rel="preload" as="style" href="' + re.escape(S.FONTS_CSS_HREF) + r'[^"]*"[^>]*>\n?', "", doc)
+    doc = re.sub(r'<noscript><link rel="stylesheet" href="' + re.escape(S.FONTS_CSS_HREF) + r'[^"]*"></noscript>\n?', "", doc)
     fonts = (
-        '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
-        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-        f'<link rel="stylesheet" href="{S.FONTS_HREF}">\n'
-        f'<link rel="stylesheet" href="{S.WORDMARK_FONT_HREF}">\n'
+        "\n".join(f'<link rel="preload" as="font" type="font/woff2" href="{u}" crossorigin>' for u in S.FONT_PRELOADS) + "\n"
+        f'<link rel="preload" as="style" href="{S.FONTS_CSS_HREF}?v={S.ASSET_VERSION}" onload="this.onload=null;this.rel=\'stylesheet\'">\n'
+        f'<noscript><link rel="stylesheet" href="{S.FONTS_CSS_HREF}?v={S.ASSET_VERSION}"></noscript>\n'
         f'<link rel="stylesheet" href="/styles.css?v={S.ASSET_VERSION}">'
     )
     doc, n = _OLD_STYLES_LINK.subn(lambda m: fonts, doc, count=1)

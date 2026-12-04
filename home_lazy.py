@@ -63,17 +63,36 @@ def crit_css():
         return f.read()
 
 
+# Self-hosted fonts on the homepage: the latin @font-face rules are inlined with the critical CSS (no extra
+# request, no Google Fonts connection), the other subsets load with the deferred stylesheets, and only the
+# hero/heading face (Space Grotesk) is preloaded, after the LCP images.
+FONTS_DIR = os.path.join("assets", "fonts")
+HOME_FONT_PRELOADS = ("/assets/fonts/space-grotesk-latin.woff2",)
+
+
+def font_faces_latin():
+    with open(os.path.join(ROOT, FONTS_DIR, "fonts-latin.css"), encoding="utf-8") as f:
+        return f.read()
+
+
 def perf_head(doc, preload_images):
     """Inline critical CSS, defer the two stylesheets, preload the LCP tiles."""
+    # head() emits the shared-shell font links; the homepage replaces them with the inlined latin faces.
+    doc = re.sub(r'<link rel="preload" as="font"[^>]*>\n?', "", doc)
+    doc = re.sub(r'<link rel="preload" as="style" href="/assets/fonts/fonts\.css[^"]*"[^>]*>\n?', "", doc)
+    doc = re.sub(r'<noscript><link rel="stylesheet" href="/assets/fonts/fonts\.css[^"]*"></noscript>\n?', "", doc)
     m = re.search(r'<link rel="stylesheet" href="(/styles\.css\?v=[^"]*)">\n(?:<link rel="preload" as="image"[^>]*>\n)?', doc)
     s = re.search(r'<link rel="stylesheet" href="(/assets/sprout/sprout\.css\?v=[^"]*)">\n', doc)
     if not m or not s:
         return doc
+    ver = re.search(r"\?v=([^\"&]*)", m.group(1)).group(1)
+    ext = f"/assets/fonts/fonts-ext.css?v={ver}"
     block = (
-        f"\n<!-- {CRIT_MARK} -->\n<style>\n{crit_css()}</style>\n<!-- /{CRIT_MARK} -->\n"
-        f"<script>{CSS_LOADER_JS.replace('__CSS__', json.dumps([m.group(1), s.group(1)]))}</script>\n"
-        f'<noscript><link rel="stylesheet" href="{m.group(1)}"><link rel="stylesheet" href="{s.group(1)}"></noscript>\n'
+        f"\n<!-- {CRIT_MARK} -->\n<style>\n{crit_css()}{font_faces_latin()}</style>\n<!-- /{CRIT_MARK} -->\n"
+        f"<script>{CSS_LOADER_JS.replace('__CSS__', json.dumps([m.group(1), s.group(1), ext]))}</script>\n"
+        f'<noscript><link rel="stylesheet" href="{m.group(1)}"><link rel="stylesheet" href="{s.group(1)}"><link rel="stylesheet" href="{ext}"></noscript>\n'
         + "".join(f'<link rel="preload" as="image" href="{u}" fetchpriority="high">\n' for u in preload_images)
+        + "".join(f'<link rel="preload" as="font" type="font/woff2" href="{u}" crossorigin>\n' for u in HOME_FONT_PRELOADS)
     )
     doc = doc.replace(s.group(0), "\n", 1)
     return doc.replace(m.group(0), block, 1)
