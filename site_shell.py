@@ -492,6 +492,7 @@ def head(title_html, description_attr, *, canonical=None, meta_extra="", jsonld=
         '<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>',
         '<script defer src="/_vercel/insights/script.js"></script>',
         f'<script defer src="/pixelsprout-features.js?v={ASSET_VERSION}"></script>',
+        f'<script defer src="/assets/game-frame-tap.js?v={ASSET_VERSION}"></script>',
         SW_SNIPPET,
     ]
     if head_extra:

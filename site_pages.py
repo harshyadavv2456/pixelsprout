@@ -1751,6 +1751,12 @@ def wrap_legacy_page(doc, total_games=None, active=None):
         doc = doc.replace("</head>", f'<script defer src="/assets/ads.js?v={S.ASSET_VERSION}"></script>\n</head>', 1)
     doc = re.sub(r'<script defer src="(?:\.\./|/)pixelsprout-features\.js(?:\?v=[^"]*)?"></script>',
                  f'<script defer src="/pixelsprout-features.js?v={S.ASSET_VERSION}"></script>', doc)
+    doc = re.sub(r'\n?<script defer src="/assets/game-frame-tap\.js(?:\?v=[^"]*)?"></script>', '', doc)
+    doc = doc.replace(
+        f'<script defer src="/pixelsprout-features.js?v={S.ASSET_VERSION}"></script>',
+        f'<script defer src="/pixelsprout-features.js?v={S.ASSET_VERSION}"></script>\n<script defer src="/assets/game-frame-tap.js?v={S.ASSET_VERSION}"></script>',
+        1,
+    )
 
     top = (
         "<!--ps:top-->\n" + S.topbar(total_games) + "\n"
