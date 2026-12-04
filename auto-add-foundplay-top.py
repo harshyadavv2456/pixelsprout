@@ -24,6 +24,7 @@ import urllib.request
 
 import site_pages
 import site_shell
+import sitemap_sanitize
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 GAMES_DIR = os.path.join(ROOT, "games")
@@ -154,7 +155,7 @@ def update_games_index(slug, title, category, thumb_path, linkout):
 def add_to_sitemap(slug):
     sm = open(SITEMAP_FILE, encoding="utf-8").read()
     loc = f"{DOMAIN}/games/{slug}.html"
-    if f"<loc>{loc}</loc>" in sm:
+    if f"<loc>{loc}</loc>" in sm or not sitemap_sanitize.is_sitemap_ok(loc):
         return
     sm = sm.replace("</urlset>", f"  <url><loc>{loc}</loc><priority>0.7</priority></url>\n</urlset>", 1)
     with open(SITEMAP_FILE, "w", encoding="utf-8") as f:

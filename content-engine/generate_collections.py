@@ -52,7 +52,10 @@ def update_sitemap(new_urls):
     for url in new_urls:
         if f"<loc>https://www.playpixelsprout.com{url}</loc>" in content:
             existing.add(url)
-    to_add = [u for u in new_urls if u not in existing]
+    sys.path.insert(0, REPO_ROOT)
+    import sitemap_sanitize
+    to_add = [u for u in new_urls if u not in existing
+              and sitemap_sanitize.is_sitemap_ok(f"https://www.playpixelsprout.com{u}")]
     if not to_add:
         return
     entries = "\n".join(f"  <url><loc>https://www.playpixelsprout.com{u}</loc><priority>0.6</priority></url>" for u in to_add)

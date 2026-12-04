@@ -177,6 +177,7 @@ os.makedirs(os.path.join(R, "new-games"), exist_ok=True)
 open(os.path.join(R, "new-games", "index.html"), "w", encoding="utf-8", newline="\n").write(
     _S.page(_head, _main, body_attrs='class="category-page" data-page="new-games"', total_games=len(idx)))
 _sm = os.path.join(R, "sitemap.xml"); _t = open(_sm, encoding="utf-8").read()
-if "/new-games/<" not in _t:
+import sitemap_sanitize as _SM
+if "/new-games/<" not in _t and _SM.is_sitemap_ok("https://www.playpixelsprout.com/new-games/"):
     open(_sm, "w", encoding="utf-8").write(_t.replace("</urlset>", "  <url><loc>https://www.playpixelsprout.com/new-games/</loc><priority>0.8</priority></url>\n</urlset>"))
 print("new in 7 days:", home["new7"], "| recent (30d):", len(recent))

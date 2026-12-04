@@ -11,6 +11,8 @@ import glob
 import os
 import re
 
+import sitemap_sanitize
+
 DOMAIN = "https://www.playpixelsprout.com"
 SKIP = {"games", "assets", ".github", "api", "content-engine", "legacy-scripts", "node_modules", "qa", "qa-screenshots"}
 
@@ -28,7 +30,7 @@ slugs = [s for s in slugs if s not in SKIP]
 
 added = 0
 for slug in slugs:
-    if f"{DOMAIN}/{slug}/</loc>" not in sitemap:
+    if f"{DOMAIN}/{slug}/</loc>" not in sitemap and sitemap_sanitize.is_sitemap_ok(f"{DOMAIN}/{slug}/"):
         url = f"  <url><loc>{DOMAIN}/{slug}/</loc><priority>0.6</priority></url>\n"
         sitemap = sitemap.replace("</urlset>", url + "</urlset>")
         added += 1
@@ -51,3 +53,8 @@ with open("sitemap.xml", "w", encoding="utf-8") as f:
     f.write(sitemap)
 
 print(f"Added {added} page folders to sitemap.xml, repaired {repaired} malformed entries, removed {dupes} duplicates")
+
+# Final pass (runs daily after every other writer): drop redirecting, noindex and
+# non-self-canonical URLs so sitemap.xml only lists 200, indexable, self-canonical pages.
+r = sitemap_sanitize.sanitize()
+print(f"sitemap_sanitize: kept {r['kept']}, removed {sum(v for k, v in r.items() if k != 'kept')}")

@@ -2,7 +2,7 @@
 import sys, re, json, html, os
 repo, draft = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
 sys.path.insert(0, repo); os.chdir(repo)
-import markdown, site_shell as S
+import markdown, site_shell as S, sitemap_sanitize
 raw = open(draft, encoding='utf-8').read()
 fm, body = raw.split('---', 2)[1:]
 meta = dict(re.findall(r'^(\w+):\s*"(.*)"\s*$', fm, re.M))
@@ -29,7 +29,7 @@ os.makedirs(f'guides/{slug}', exist_ok=True)
 open(f'guides/{slug}/index.html','w',encoding='utf-8',newline='\n').write(S.page(head, main, active='guides'))
 def edit(p, f):
     s = open(p, encoding='utf-8').read(); n = f(s); open(p,'w',encoding='utf-8',newline='\n').write(n); return n != s
-if f'<loc>{url}</loc>' not in open('sitemap.xml').read():
+if f'<loc>{url}</loc>' not in open('sitemap.xml').read() and sitemap_sanitize.is_sitemap_ok(url):
     edit('sitemap.xml', lambda s: s.replace('</urlset>', f'  <url><loc>{url}</loc><lastmod>{date}</lastmod><priority>0.7</priority></url>\n</urlset>'))
 link = f'<li><a href="/guides/{slug}/">{e(title)}</a></li>'
 if f'href="/guides/{slug}/"' not in open('guides/index.html').read():

@@ -38,6 +38,8 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 import fallback_content as fb  # noqa: E402
 import noindex_guides  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import sitemap_sanitize  # noqa: E402
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAMES_INDEX_PATH = os.path.join(REPO_ROOT, "games-index.json")
@@ -178,7 +180,8 @@ def run(dry_run=False, forced_noindex=None):
     new_sitemap = "\n".join(kept_lines) + ("\n" if sitemap.endswith("\n") else "")
 
     # Add real guide pages that are missing (e.g. upgraded since they were removed).
-    missing = sorted(u for u in real_urls if f"<loc>{SITE}{u}</loc>" not in new_sitemap)
+    missing = sorted(u for u in real_urls if f"<loc>{SITE}{u}</loc>" not in new_sitemap
+                     and sitemap_sanitize.is_sitemap_ok(f"{SITE}{u}"))
     if missing:
         entries = "\n".join(f"  <url><loc>{SITE}{u}</loc><priority>0.5</priority></url>" for u in missing)
         new_sitemap = new_sitemap.replace("</urlset>", entries + "\n</urlset>")
@@ -186,6 +189,11 @@ def run(dry_run=False, forced_noindex=None):
     if not args.dry_run and new_sitemap != sitemap:
         with open(SITEMAP_PATH, "w", encoding="utf-8", newline="\n") as f:
             f.write(new_sitemap)
+    if not args.dry_run:
+        # Final pass: no redirecting, noindex or non-self-canonical URL survives in sitemap.xml.
+        sitemap_sanitize.sanitize(SITEMAP_PATH)
+        with open(SITEMAP_PATH, encoding="utf-8") as f:
+            new_sitemap = f.read()
 
     total = len(template_urls) + len(real_urls)
     print(f"Guide pages checked: {total}")

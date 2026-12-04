@@ -26,6 +26,7 @@ import urllib.request
 
 import site_pages
 import site_shell
+import sitemap_sanitize
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape
 
@@ -181,6 +182,8 @@ def update_games_index(game):
 
 
 def add_to_sitemap(game):
+    if not sitemap_sanitize.is_sitemap_ok(f"{DOMAIN}/games/{game['slug']}.html"):
+        return  # redirecting / noindex / non-self-canonical URLs never go in the sitemap
     with open(SITEMAP_FILE, encoding="utf-8") as f:
         sitemap = f.read()
     new_url = f'  <url><loc>{DOMAIN}/games/{game["slug"]}.html</loc><priority>0.7</priority></url>\n'
