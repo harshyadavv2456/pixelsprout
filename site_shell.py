@@ -410,6 +410,29 @@ SW_SNIPPET = (
 )
 
 
+def canonical_url(url_or_path):
+    """The ONE sitewide canonical rule (4 Dec 2026).
+
+    Every canonical, sitemap <loc> and og:url must use the exact URL form the
+    site serves with a 200: https + www host (the apex 308s to www), no query
+    string or fragment, folders with a trailing slash (never /index.html, never
+    the slashless form), and flat pages with their .html (vercel.json has no
+    cleanUrls, so /games/x without .html is a 404).
+    """
+    s = (url_or_path or "").strip()
+    m = re.match(r"^(?:https?:)?//[^/?#]*", s, re.I)
+    path = s[m.end():] if m else s
+    path = re.split(r"[?#]", path, 1)[0] or "/"
+    if not path.startswith("/"):
+        path = "/" + path
+    path = re.sub(r"/{2,}", "/", path)
+    if path.endswith("/index.html"):
+        path = path[: -len("index.html")]
+    elif not path.endswith("/") and "." not in path.rsplit("/", 1)[-1]:
+        path += "/"
+    return DOMAIN + path
+
+
 def head(title_html, description_attr, *, canonical=None, meta_extra="", jsonld=(),
          preload_image=None, head_extra=""):
     """title_html / description_attr must already be HTML-escaped."""
@@ -425,7 +448,7 @@ def head(title_html, description_attr, *, canonical=None, meta_extra="", jsonld=
     if description_attr is not None:
         lines.append(f'<meta name="description" content="{description_attr}">')
     if canonical:
-        lines.append(f'<link rel="canonical" href="{canonical}">')
+        lines.append(f'<link rel="canonical" href="{canonical_url(canonical)}">')
     if meta_extra:
         lines.append(meta_extra.strip())
     lines += [
