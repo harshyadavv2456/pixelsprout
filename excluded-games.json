@@ -10,6 +10,11 @@
       "slug": "flappy-bird-classic",
       "reason": "GamePix embed throws ReferenceError: GameScore is not defined and the game never starts.",
       "added": "2026-11-09"
+    },
+    {
+      "slug": "jigsaw-puzzle",
+      "reason": "GamePix player API returns 403 \"Jigsaw Puzzle is gone!\" and the embed loads a different game (TenTrix). Page 301s to /games/jigsaw-collections.html (vercel.json).",
+      "added": "2026-12-05"
     }
   ]
 }
