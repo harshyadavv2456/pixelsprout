@@ -5,7 +5,8 @@
     { "source": "/guides/games-like-getting-over-it/index.html", "destination": "/guides/games-like-getting-over-it-online-free/", "statusCode": 301 },
     { "source": "/ice-cream-fever", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
     { "source": "/ice-cream-fever/", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
-    { "source": "/games/ice-cream-fever.html", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 }
+    { "source": "/games/ice-cream-fever.html", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
+    { "source": "/games/jigsaw-puzzle.html", "destination": "/games/jigsaw-collections.html", "statusCode": 301 }
   ],
   "rewrites": [
     {
