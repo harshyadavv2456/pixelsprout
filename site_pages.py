@@ -1901,6 +1901,9 @@ CATEGORY_FAQ = {
     ],
 }
 
+import genre_copy  # hand-written genre hub copy (2026-12-06)
+genre_copy.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
+
 
 def _category_guide_link(category):
     if category not in CATEGORY_GUIDE_LINK:
@@ -2012,11 +2015,11 @@ def render_category_page(category, games, all_categories, total_games=None, newn
         f'<meta property="og:image" content="{DOMAIN}/assets/og-banner.jpg">',
     ])
     jsonld_list = [breadcrumb_schema, itemlist_schema, faq_schema]
-    if category == "Horror":
+    if category == "Horror" or category in genre_copy.GENRE_INTRO:
         jsonld_list.insert(0, json.dumps({
             "@context": "https://schema.org", "@type": "CollectionPage",
-            "name": "Horror games on Pixelsprout", "url": canonical_url,
-            "dateModified": "2026-12-02", "description": description,
+            "name": f"{label} games on Pixelsprout", "url": canonical_url,
+            "dateModified": "2026-12-02" if category == "Horror" else genre_copy.UPDATED, "description": description,
         }))
     head = S.head(esc(title), esc(description), canonical=canonical_url, meta_extra=og,
                   jsonld=jsonld_list,
@@ -2042,7 +2045,7 @@ def render_category_page(category, games, all_categories, total_games=None, newn
 <p class="eyebrow"><span class="dot" style="--dot:{S.genre_color(category)}"></span> Genre</p>
 <h1 class="page-title">{esc("Play Horror Games Free Online — No Download" if category == "Horror" else f"{label} games")}</h1>
 <p class="page-lede">{esc("Play free horror games online in your browser on Pixelsprout — no download and no account. Short stealth escapes, creepy point-and-click mysteries and horror shooters load in the tab. Built for mouse and keyboard; touch play has not been tested for every title." if category == "Horror" else category_intro(category, count))}</p>
-{('<p class="last-updated">Last updated: 2 Dec 2026</p>' if category == "Horror" else '')}
+{('<p class="last-updated">Last updated: 2 Dec 2026</p>' if category == "Horror" else '<p class="last-updated">Last updated: 6 Dec 2026</p>' if category in genre_copy.GENRE_INTRO else '')}
 {_category_guide_link(category)}{CATEGORY_PLAY_NOW.get(category, "")}</header>
 {CATEGORY_INTRO_HTML.get(category, "")}<div class="catalog-bar" data-catalog-bar>
 <label class="field"><span class="visually-hidden">Filter {esc(label)} games</span>{S.icon('search')}<input type="search" data-catalog-filter placeholder="Filter {count} {esc(label.lower())} games" autocomplete="off"></label>
