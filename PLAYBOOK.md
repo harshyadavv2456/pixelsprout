@@ -22,5 +22,13 @@ Any on-site improvement that grows qualified traffic: new content hubs and guide
 - Process: push to main only after `python3 -I check-seo-health.py` exits 0 and sitemap parses; small, revertable commits (subject prefix 'SEO daily:', 'Blog daily:' or 'Growth:'); `git pull --rebase origin main` before pushing; never force-push; if blocked, report plainly.
 - Privacy: never write the analytics URL/key or personal data into repo, commits or site.
 - Network: the sandbox allowlist limits hosts; if a needed host is blocked, record it under Owner needs in STATE.md rather than working around it.
-## Things only the owner can do (surface these in the final message, ranked by impact)
-Google Search Console page-indexing review, Bing Webmaster, off-site presence (Reddit, YouTube, game lists, press), play notes for games, ad network decisions, domain/hosting changes.
+## Data policy (owner instruction, 2026-12-06)
+The analytics dashboard report is the ONLY data source. Never ask the owner for Search Console exports, indexing reports or any other third-party data, and do not tell them to go use other tools. Work with what the report contains. When data you need is missing, add it to `Dashboard requests` in STATE.md (ranked by value, with the exact field/table wanted); the owner will add fields over time and the report will grow. Re-check the report each run for newly added sections and use them.
+
+## Targets (owner ambition: 2-3x weekly growth in visits and gameplays, very engaged users, "super big" by mid-2027)
+- Track weekly: sessions, users, pageviews, gameplay events (when the dashboard provides them), engaged sessions, avg engagement time, D1/D7 retention, share of sessions from outside India/China, AI-assistant sessions, organic search sessions, ad clicks/revenue per session.
+- Be honest about the math: 2x per week compounded is about 4,000x in 12 weeks and cannot be sustained; 7d sessions were 1,098 with +27% vs the prior week at baseline. Treat 2-3x as the stretch ambition, do not fake it, and never break the guardrails to chase it (no spam, no near-duplicate page floods, no fake traffic, no engagement baiting that harms users; those would get the site demoted or the ad account banned and would reduce growth).
+- Maximize the growth RATE and its compounding: find the one or two levers that currently move the numbers, push them harder, and report the weekly multiple (this week / last week) for each metric in every final message and in metrics.csv.
+- Concentration risk: ~69% of sessions come from one AI assistant (ChatGPT). Diversify deliberately: make pages quotable and fast for all assistants and search engines, grow direct/returning visitors (retention, 'play next' modules, collections, new-game freshness), and make every landing page lead into more gameplay (engagement, related games, session depth).
+- Engagement is the metric that makes growth stick: raise pages per session, plays per session and D1 retention with on-site improvements (related games, 'play next', collections, faster load, clearer controls) in addition to traffic work.
+

@@ -19,13 +19,22 @@
 - Google organic: not working yet (cause unknown; check indexing).
 
 ## Open questions
-1. Why does Google show ~0 clicks: indexing ('crawled not indexed'), thin templated pages, or new-site trust? Owner to share Search Console Page indexing report.
+1. Why does Google show ~0 clicks: indexing, thin templated pages, or new-site trust? Infer from the report (impressions by page, which pages get any) and from on-site tests; do not ask the owner for external reports.
 2. Which hub topics beyond horror does ChatGPT cite? Test /soccer/, /cooking/, /puzzle/ style hubs.
 3. Do Perplexity/Gemini/Claude/Copilot send anything once pages are quotable and Bing-indexed (they lean on Bing)?
 4. How to raise D1 retention and ad revenue per session.
 
-## Owner needs
-- Search Console: Page indexing report and sitemap status (www property). Bing Webmaster sitemap submission.
+## Dashboard requests (add to the dashboard report over time; ranked)
+1. Gameplay events: game starts/plays per game, play sessions per user, play duration (the 'Game actions' column in the post pipeline is 0, so gameplays are not measured yet).
+2. Search Console per-page data: clicks/impressions/position by landing page (not only top queries), and indexed vs not-indexed URL counts if available.
+3. Per-landing-page sessions by channel (organic vs AI vs direct) for all pages, not only top 20.
+4. Page speed / Core Web Vitals field data by template (game page, guide page, hub).
+5. Returning-user rate and sessions per user; D1/D7 retention per landing page type.
+6. Ad revenue per page type and per session; ad viewability.
+7. AI-assistant referrals split by assistant with the cited landing pages (already present for ChatGPT; keep for others).
+8. Bing/Copilot visibility data if obtainable.
+
+## Owner needs (non-data; the owner decides)
 - Network allowlist: sources needed for research may be blocked; unrestricted network would help daily blog research.
 - Off-site: Reddit/YouTube/game-list mentions drive AI citations.
 - Play notes (`played: true`) for games to unlock more factual content.
