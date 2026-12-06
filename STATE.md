@@ -39,7 +39,11 @@
 - Off-site: Reddit/YouTube/game-list mentions drive AI citations.
 - Play notes (`played: true`) for games to unlock more factual content.
 
+## Done log
+- 2026-12-06 ff46fc25: 2 evergreen guides (Flash games, point-and-click). be8fa680: curated copy for 12 genre hubs (EXP-001). 
+
 ## Backlog (ranked, highest expected impact first)
+0. Roll the curated-hub method out to remaining genres (see PLAYBOOK genre expansion list); then per-genre 'best of'/explainer guides.
 1. Strengthen the pages ChatGPT already cites (/horror/, /soccer/, top guides): answer-first intros, freshness, internal links, ItemList schema. [not started]
 2. Build more hub pages in the same format for the next-best demand clusters, driven by analytics. [not started]
 3. Thin-content: upgrade or consolidate ~3.5k thin indexable pages starting with those with impressions/traffic. [not started]
