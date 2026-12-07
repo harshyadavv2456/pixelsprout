@@ -696,9 +696,10 @@ function psAfterPaint(fn) {
 /* Redesign layer (branch: redesign): Surprise me, homepage modules, game-page Play next / FAQ / trust line. */
 /* Sprout XP, quests, weekly league, favourites sync and Pixelsprout Picks. */
 /* Engagement layer: run history, gentle difficulty, continue offers, streaks, best scores, recommendations. */
+/* Sprout buddy: the animated pixel mascot on every page (assets/buddy/buddy.js, see BUDDY.md). */
 psAfterPaint(function () {
   var load = function () {
-    ['/assets/redesign/redesign.js?v=20261017b', '/assets/sprout/sprout.js?v=20261116b', '/assets/engagement/engagement.js?v=20261116b'].forEach(function (src) {
+    ['/assets/redesign/redesign.js?v=20261017b', '/assets/sprout/sprout.js?v=20261207a', '/assets/engagement/engagement.js?v=20261116b', '/assets/buddy/buddy.js?v=20261207a'].forEach(function (src) {
       var s = document.createElement('script'); s.src = src; s.defer = true; document.head.appendChild(s);
     });
   };

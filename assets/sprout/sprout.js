@@ -340,6 +340,11 @@
       ga('badge_unlocked', { badge_name: res.level_up.to, badge_level: res.level_up.level });
       notify('<p class="sp-toast__title"><span aria-hidden="true">🏅</span> Level up!</p><p class="sp-toast__sub">You are now a <strong>' + esc(res.level_up.to) + '</strong>.</p>', { kind: 'level', ms: 7000 });
     }
+    // Lets the Sprout buddy (assets/buddy/buddy.js) celebrate. XP context only, no IDs.
+    try {
+      var gained = (res.awards || []).reduce(function (t, a) { return t + (a.xp > 0 ? a.xp : 0); }, 0);
+      if (gained || res.level_up) document.dispatchEvent(new CustomEvent('pixelsprout:xp', { detail: { xp: gained, levelUp: res.level_up ? res.level_up.to : '' } }));
+    } catch (e) { /* old browsers */ }
   }
 
   // -------------------------------------------------- favourites + recent --
