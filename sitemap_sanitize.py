@@ -6,6 +6,7 @@ sitemap.xml may only list URLs that
     no query, folder slash, .html kept) - apex/http/slashless/index.html forms redirect
     or duplicate,
   * are not a redirect source in vercel.json,
+  * are not a game page listed in excluded-games.json,
   * map to a real file in the repo (so they serve a 200),
   * have no <meta name="robots" ... noindex>, and
   * carry a canonical tag pointing at exactly that URL.
@@ -29,7 +30,7 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.abspath(__file__))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
-from site_shell import canonical_url  # noqa: E402
+from site_shell import canonical_url, load_excluded_slugs  # noqa: E402
 
 SITEMAP_PATH = os.path.join(ROOT, "sitemap.xml")
 VERCEL_PATH = os.path.join(ROOT, "vercel.json")
@@ -72,6 +73,9 @@ def check_url(url):
         return "not canonical form"
     if url in _redirect_sources():
         return "redirect (vercel.json)"
+    m = re.match(r"https://www\.playpixelsprout\.com/games/([^/]+)\.html$", url)
+    if m and m.group(1) in load_excluded_slugs():
+        return "excluded game (excluded-games.json)"
     f = url_to_file(url)
     if not f:
         return "no file (404)"

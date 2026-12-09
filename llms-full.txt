@@ -76,7 +76,6 @@ More than 5,000 free browser games, no download.
 - Canjump | Arcade | One-button jumping game over increasingly tough obstacles. | https://www.playpixelsprout.com/games/canjump.html
 - Going Up | Arcade | Tap-to-fly a bird through obstacles, collecting coins and skins. | https://www.playpixelsprout.com/games/going-up.html
 - Robot Escape | Arcade / platformer | Guide a robot through a pixel-art escape course that needs precise moves. | https://www.playpixelsprout.com/games/robot-escape.html
-- Geometry Dash Game | Arcade | Tap-to-jump obstacle levels that test timing and reflexes. | https://www.playpixelsprout.com/games/geometry-dash-game.html
 - Drive Mad 2 | Racing | 3D driving on bizarre obstacle tracks with nitro boosts. | https://www.playpixelsprout.com/games/drive-mad-2.html
 - Drifting Mania | Driving | Score points by drifting cleanly around technical tracks. | https://www.playpixelsprout.com/games/drifting-mania.html
 - The Long Drive | Driving | Open-world driving game: pass through checkpoints against the clock. | https://www.playpixelsprout.com/games/the-long-drive.html
@@ -121,7 +120,6 @@ More than 5,000 free browser games, no download.
 - Guardz IO | Multiplayer .io | Medieval knight .io game: rank up from Page to King's Champion. | https://www.playpixelsprout.com/games/guardz-io.html
 - Archers.io | Multiplayer .io | Start as one archer, recruit allies and battle rival teams. | https://www.playpixelsprout.com/games/archers-io.html
 - Brawlers Arena Battle Stars | Arena / battle | Survive arena waves, pick weapons and upgrade gear. | https://www.playpixelsprout.com/games/brawlers-arena-battle-stars.html
-- Brawl Stars (unofficial) | Multiplayer .io arena | Third-party .io arena game titled "Brawl Stars"; NOT Supercell's Brawl Stars. Pick a hero, eat food to evolve, battle. | https://www.playpixelsprout.com/games/brawl-stars.html
 - Granny House Escape | Horror / escape | Sneak through a creepy house, find keys and escape the granny. | https://www.playpixelsprout.com/games/granny-house-escape.html
 - Scary Doll | Horror / stealth | Stealth escape: grab the key, open the door, hide from the child. | https://www.playpixelsprout.com/games/scary-doll.html
 - The House 2 | Horror / point-and-click | Explore a haunted house and click for clues to a family's dark past. | https://www.playpixelsprout.com/games/the-house-2.html

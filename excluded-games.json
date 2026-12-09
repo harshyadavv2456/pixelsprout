@@ -15,6 +15,511 @@
       "slug": "jigsaw-puzzle",
       "reason": "GamePix player API returns 403 \"Jigsaw Puzzle is gone!\" and the embed loads a different game (TenTrix). Page 301s to /games/jigsaw-collections.html (vercel.json).",
       "added": "2026-12-05"
+    },
+    {
+      "slug": "2048-fnaf",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "adventure-bot",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "barbee-doll-puzzles",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "barbie-match-master",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "barbiecore",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "barbiemania",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "barry-prison-run-gta",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "basketball-swooshes",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "blackpink-black-friday-fever",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "brain-iq-test-mincraft-quiz",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "brawl-stars",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "brick-blaze",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "bts-signature-fashion-style",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "catch-huggy-wuggy",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "chocolate-tetris-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "climbing-pomni",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "crazy-little-eights",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "dop-rainbow-friends",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "dune-2",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "eggdog-among-us",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "falling-blocks-tetris-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "five-nights-funny-face",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "fnaf-freddy-sliding-puzzle",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "freddy-in-five-nights-terrors",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "frozen-princess-christmas-celebration",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "garten-of-banban-3-drag-and-drop-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "garten-of-banban-obby",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "garten-of-banban-puzzle-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "geometry-dash-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "gorilla-tag-drag-and-drop-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "grand-theft-stunt",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "grass-land",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "gta-car-rush",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "hero-tower-wars",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "home-pin-1",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "home-pin-2",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "hotfoot-baseball",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "huggy-wuggy-escape",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "huggy-wuggy-guess-the-right-door",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "huggy-wuggy-quiz",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "huggy-wuggy-run",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "huggy-wuggy-squidgame-3d",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "jelly-rock-saga",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "kpop-studio-music-beats",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "kurome-avatar-maker",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "labubu-geometry-dash",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "labubu-shooter",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "lol-surprise-fresh-spring-look",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "lol-surprise-insta-party-divas",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "lol-surprise-preppy-fashion",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "mincraft-ballance-challenge",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "mincraft-cube-puzzle",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "mincraft-zombie-survival",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-at-squid-game-2",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-blockman-go",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-chicken-jockey",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-drift-simulator",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-money-stack",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-skibidi-hidden-toilet",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-sportcar-finder",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "minecraft-thief-auto",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "monkeymarket",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "new-noob-mommy-long",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "nifty-hoopers",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "nooblox-rainbow-friends",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "nubik-and-5-nights-with-herobrine",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "penalty-kick-wiz",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "penalty-shooters-3",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "piano-music-tiles-deluxe",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "pomni-coloring-book",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "pomni-math-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "poppy-playtime-chapter-3-jigsaw-puzzle",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "poppy-playtime-chapter-4-safe-haven",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "princess-girls-spring-blossoms",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "quiz-squid-round",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "rainbow-friends-among-survival-adventures",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "rainbow-friends-chapter-2",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "rainbow-friends-coloring-book",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "rescue-hero",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "roblox-flip",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "roblox-halloween-costume-party",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "roblox-run-3d",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "run-rainbow-friends",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "skibidi-toilet-squid-game-red-light",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squid-game-2-tap-sprunki",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squid-game-3-playground",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squid-game-3d-survival-squad",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squid-game-craft-runner",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squid-game-in-dalgona-panic",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squid-game-survival-challenge",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squid-race",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "squidgames-3d",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "steve-and-alex-vs-fnaf",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "street-fighter-online-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "tank-node-4-vs-4-battle",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "tic-tac-grid",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "toca-life-memory-card-match",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "tralalero-tralala-red-light-squid-game",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "transformers-battle-for-the-city",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "tung-tung-sahur-gta-miami",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
+    },
+    {
+      "slug": "tung-tung-sahur-in-geometry-dash",
+      "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
     }
   ]
 }
