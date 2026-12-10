@@ -520,6 +520,11 @@
       "slug": "tung-tung-sahur-in-geometry-dash",
       "reason": "GamePix player API reports status 'archived' (game no longer live; re-checked 9 Dec 2026). Page noindex, off all lists and the sitemap.",
       "added": "2026-12-09"
+    },
+    {
+      "slug": "dop-fun-delete-one-part",
+      "reason": "Game asset host h5.udrig.com no longer resolves (NXDOMAIN, 10 Dec 2026), so the GamePix embed never finishes loading. Page noindex, off all lists and the sitemap.",
+      "added": "2026-12-09"
     }
   ]
 }

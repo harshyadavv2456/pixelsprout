@@ -161,6 +161,26 @@ def run(dry_run=False, forced_noindex=None):
                 if not args.dry_run:
                     with open(path, "w", encoding="utf-8", newline="\n") as f:
                         f.write(new_page)
+    # Guides about excluded (dead) games: noindex,follow and out of the sitemap, so they cannot come back
+    # (10 Dec 2026). Exact guide names only: <slug>-{tips,controls,faq,beginner-guide} and games-like-<slug>.
+    # Brawl Stars / Poppy Ch.4 guides stay as they are (ChatGPT traffic; see unavailable_pages.py).
+    guide_keep_games = {"brawl-stars", "poppy-playtime-chapter-4-safe-haven", "roblox-obbi-only-up"}
+    dead_guide_urls = set()
+    for slug in sorted(excluded - guide_keep_games):
+        for name in [f"{slug}-{x}" for x in ("tips", "controls", "faq", "beginner-guide")] + [f"games-like-{slug}"]:
+            gpath = os.path.join(REPO_ROOT, "guides", name, "index.html")
+            if not os.path.exists(gpath):
+                continue
+            dead_guide_urls.add(f"/guides/{name}/")
+            with open(gpath, encoding="utf-8") as f:
+                page = f.read()
+            new_page, changed = set_noindex(page, True)
+            if changed:
+                html_changed += 1
+                if not args.dry_run:
+                    with open(gpath, "w", encoding="utf-8", newline="\n") as f:
+                        f.write(new_page)
+    real_urls = {u for u in real_urls if u not in dead_guide_urls}
     excluded_locs = re.compile(
         r"<loc>" + re.escape(SITE) + r"/(?:games/(?:" + "|".join(map(re.escape, excluded)) + r")\.html"
         r"|guides/(?:" + "|".join(map(re.escape, excluded)) + r")-[^<]*)</loc>") if excluded else None
@@ -172,6 +192,10 @@ def run(dry_run=False, forced_noindex=None):
     kept_lines = []
     for line in sitemap.splitlines():
         if excluded_locs and excluded_locs.search(line):
+            excluded_removed += 1
+            continue
+        md = re.search(r"<loc>" + re.escape(SITE) + r"(/guides/[^<]+)</loc>", line)
+        if md and md.group(1) in dead_guide_urls:
             excluded_removed += 1
             continue
         m = re.search(r"<loc>" + re.escape(SITE) + r"(/guides/[^<]+)</loc>", line)

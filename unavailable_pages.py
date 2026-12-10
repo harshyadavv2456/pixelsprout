@@ -52,6 +52,25 @@ PAGES = {
         ],
         "hub": ("/horror/", "All horror games"),
     },
+    "friday-night-funkin": {
+        "name": "Friday Night Funkin'",
+        "title": "Friday Night Funkin' Browser Game: Can't Load Here, Play These Rhythm Games Instead | Pixelsprout",
+        "desc": "The official Friday Night Funkin' browser build can't load on this page. Play these free rhythm and music games on Pixelsprout instead, no download.",
+        "h1": "Friday Night Funkin': can't load here, play these rhythm games instead",
+        "lead": "Friday Night Funkin' is made by The Funkin' Crew (ninjamuffin99) and is free on itch.io. Its official browser build only runs on itch.io pages: when we embed it here, it sends the visitor to an itch.io anti-hotlink page instead of the game. We have not found another embeddable source we are allowed to use, so we are not hosting a copy. These free rhythm and music games on Pixelsprout open in the tab with no download.",
+        "picks": ["fnf-house", "friday-night-funkin-pixelcrate", "fnf-music-clash", "jump-in-rhythm-to-the-hit-cat-disco",
+                  "duet-cats-halloween-cat-music", "robot-band", "sprunki-horror"],
+        "guide": None,
+        "faq": [
+            ("Can you play Friday Night Funkin' in a browser for free?",
+             "Yes, on its creators' itch.io page, where the official browser build runs. It does not load when embedded on other sites, including this page, so Pixelsprout cannot show it here."),
+            ("What games are like Friday Night Funkin'?",
+             "Try FNF - House, Friday Night Funkin PixelCrate, FNF Music Clash or Jump in Rhythm to the Hit! Cat Disco. They are separate rhythm and music games, free on Pixelsprout with no download. The Music page lists more."),
+            ("What kind of game is Friday Night Funkin'?",
+             "Friday Night Funkin' is a music game where you hit arrows in time with the song. Find more in the Music section."),
+        ],
+        "hub": ("/music/", "All music games"),
+    },
 }
 
 
@@ -84,7 +103,7 @@ def build(slug, cfg):
     t = re.sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "FAQPage".*?</script>',
                lambda m: '<script type="application/ld+json">' + _faq_ld(cfg["faq"]) + "</script>", t, flags=re.S)
     hub_href, hub_label = cfg["hub"]
-    g_href, g_label = cfg["guide"]
+    g_href, g_label = cfg["guide"] or cfg["hub"]
     panel = (
         '<section class="unavailable block" aria-labelledby="unavail-title">'
         f'<h1 class="block__title" id="unavail-title">{e(cfg["h1"])}</h1>'
