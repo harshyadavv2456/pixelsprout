@@ -231,17 +231,6 @@
       "faq": "/guides/no-problamas-faq/"
     }
   },
-  "squid-game-survival-challenge": {
-    "generated_at": "2026-08-04T09:21:03Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/squid-game-survival-challenge-tips/",
-      "controls": "/guides/squid-game-survival-challenge-controls/",
-      "beginner-guide": "/guides/squid-game-survival-challenge-beginner-guide/",
-      "similar": "/guides/games-like-squid-game-survival-challenge/",
-      "faq": "/guides/squid-game-survival-challenge-faq/"
-    }
-  },
   "blocky-squirrel": {
     "generated_at": "2026-08-04T09:21:21Z",
     "any_fallback": false,
@@ -738,17 +727,6 @@
       "faq": "/guides/rolling-going-balls-faq/"
     }
   },
-  "piano-music-tiles-deluxe": {
-    "generated_at": "2026-08-05T09:20:18Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/piano-music-tiles-deluxe-tips/",
-      "controls": "/guides/piano-music-tiles-deluxe-controls/",
-      "beginner-guide": "/guides/piano-music-tiles-deluxe-beginner-guide/",
-      "similar": "/guides/games-like-piano-music-tiles-deluxe/",
-      "faq": "/guides/piano-music-tiles-deluxe-faq/"
-    }
-  },
   "neon-guitar": {
     "generated_at": "2026-08-05T09:20:32Z",
     "any_fallback": false,
@@ -1046,17 +1024,6 @@
       "faq": "/guides/mr-wick-one-bullet-faq/"
     }
   },
-  "geometry-dash-game": {
-    "generated_at": "2026-08-06T09:22:22Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/geometry-dash-game-tips/",
-      "controls": "/guides/geometry-dash-game-controls/",
-      "beginner-guide": "/guides/geometry-dash-game-beginner-guide/",
-      "similar": "/guides/games-like-geometry-dash-game/",
-      "faq": "/guides/geometry-dash-game-faq/"
-    }
-  },
   "pulse-arcade": {
     "generated_at": "2026-08-06T09:22:36Z",
     "any_fallback": false,
@@ -1198,17 +1165,6 @@
       "beginner-guide": "/guides/mysolar-beginner-guide/",
       "similar": "/guides/games-like-mysolar/",
       "faq": "/guides/mysolar-faq/"
-    }
-  },
-  "street-fighter-online-game": {
-    "generated_at": "2026-08-07T07:49:51Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/street-fighter-online-game-tips/",
-      "controls": "/guides/street-fighter-online-game-controls/",
-      "beginner-guide": "/guides/street-fighter-online-game-beginner-guide/",
-      "similar": "/guides/games-like-street-fighter-online-game/",
-      "faq": "/guides/street-fighter-online-game-faq/"
     }
   },
   "gun-simulator": {
@@ -1517,17 +1473,6 @@
       "beginner-guide": "/guides/dash-heroes-labyrinth-beginner-guide/",
       "similar": "/guides/games-like-dash-heroes-labyrinth/",
       "faq": "/guides/dash-heroes-labyrinth-faq/"
-    }
-  },
-  "gorilla-tag-drag-and-drop-game": {
-    "generated_at": "2026-08-07T07:56:28Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/gorilla-tag-drag-and-drop-game-tips/",
-      "controls": "/guides/gorilla-tag-drag-and-drop-game-controls/",
-      "beginner-guide": "/guides/gorilla-tag-drag-and-drop-game-beginner-guide/",
-      "similar": "/guides/games-like-gorilla-tag-drag-and-drop-game/",
-      "faq": "/guides/gorilla-tag-drag-and-drop-game-faq/"
     }
   },
   "triangle-trip": {
@@ -2683,17 +2628,6 @@
       "beginner-guide": "/guides/chasinghunters-beginner-guide/",
       "similar": "/guides/games-like-chasinghunters/",
       "faq": "/guides/chasinghunters-faq/"
-    }
-  },
-  "brick-blaze": {
-    "generated_at": "2026-08-03T05:57:19Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/brick-blaze-tips/",
-      "controls": "/guides/brick-blaze-controls/",
-      "beginner-guide": "/guides/brick-blaze-beginner-guide/",
-      "similar": "/guides/games-like-brick-blaze/",
-      "faq": "/guides/brick-blaze-faq/"
     }
   },
   "saguaro": {
@@ -4321,17 +4255,6 @@
       "faq": "/guides/jewel-bubbles-3-faq/"
     }
   },
-  "jelly-rock-saga": {
-    "generated_at": "2026-10-01T11:26:24Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/jelly-rock-saga-tips/",
-      "controls": "/guides/jelly-rock-saga-controls/",
-      "beginner-guide": "/guides/jelly-rock-saga-beginner-guide/",
-      "similar": "/guides/games-like-jelly-rock-saga/",
-      "faq": "/guides/jelly-rock-saga-faq/"
-    }
-  },
   "jewels-of-oz": {
     "generated_at": "2026-10-01T11:26:37Z",
     "any_fallback": false,
@@ -5017,17 +4940,6 @@
       "beginner-guide": "/guides/memory-emoji-beginner-guide/",
       "similar": "/guides/games-like-memory-emoji/",
       "faq": "/guides/memory-emoji-faq/"
-    }
-  },
-  "toca-life-memory-card-match": {
-    "generated_at": "2026-10-02T11:51:59Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/toca-life-memory-card-match-tips/",
-      "controls": "/guides/toca-life-memory-card-match-controls/",
-      "beginner-guide": "/guides/toca-life-memory-card-match-beginner-guide/",
-      "similar": "/guides/games-like-toca-life-memory-card-match/",
-      "faq": "/guides/toca-life-memory-card-match-faq/"
     }
   },
   "memory-cards": {
@@ -5852,17 +5764,6 @@
       "faq": "/guides/lovie-chics-black-friday-shopping-faq/"
     }
   },
-  "pomni-math-game": {
-    "generated_at": "2026-10-04T11:45:48Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/pomni-math-game-tips/",
-      "controls": "/guides/pomni-math-game-controls/",
-      "beginner-guide": "/guides/pomni-math-game-beginner-guide/",
-      "similar": "/guides/games-like-pomni-math-game/",
-      "faq": "/guides/pomni-math-game-faq/"
-    }
-  },
   "spring-haute-couture-season-1": {
     "generated_at": "2026-10-04T11:46:04Z",
     "any_fallback": false,
@@ -5872,17 +5773,6 @@
       "beginner-guide": "/guides/spring-haute-couture-season-1-beginner-guide/",
       "similar": "/guides/games-like-spring-haute-couture-season-1/",
       "faq": "/guides/spring-haute-couture-season-1-faq/"
-    }
-  },
-  "barbie-match-master": {
-    "generated_at": "2026-10-04T11:46:11Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/barbie-match-master-tips/",
-      "controls": "/guides/barbie-match-master-controls/",
-      "beginner-guide": "/guides/barbie-match-master-beginner-guide/",
-      "similar": "/guides/games-like-barbie-match-master/",
-      "faq": "/guides/barbie-match-master-faq/"
     }
   },
   "animal-explorer-puzzle": {
@@ -5949,17 +5839,6 @@
       "beginner-guide": "/guides/doc-honeyberry-puppy-surgery-beginner-guide/",
       "similar": "/guides/games-like-doc-honeyberry-puppy-surgery/",
       "faq": "/guides/doc-honeyberry-puppy-surgery-faq/"
-    }
-  },
-  "dop-rainbow-friends": {
-    "generated_at": "2026-10-04T11:47:35Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/dop-rainbow-friends-tips/",
-      "controls": "/guides/dop-rainbow-friends-controls/",
-      "beginner-guide": "/guides/dop-rainbow-friends-beginner-guide/",
-      "similar": "/guides/games-like-dop-rainbow-friends/",
-      "faq": "/guides/dop-rainbow-friends-faq/"
     }
   },
   "cannon-ball-pop-it-fidget": {
@@ -6182,17 +6061,6 @@
       "faq": "/guides/kids-cute-pairs-faq/"
     }
   },
-  "barbiemania": {
-    "generated_at": "2026-10-05T13:24:01Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/barbiemania-tips/",
-      "controls": "/guides/barbiemania-controls/",
-      "beginner-guide": "/guides/barbiemania-beginner-guide/",
-      "similar": "/guides/games-like-barbiemania/",
-      "faq": "/guides/barbiemania-faq/"
-    }
-  },
   "squid-dentist-game": {
     "generated_at": "2026-10-05T13:24:09Z",
     "any_fallback": false,
@@ -6301,17 +6169,6 @@
       "beginner-guide": "/guides/tora-boy-adventure-beginner-guide/",
       "similar": "/guides/games-like-tora-boy-adventure/",
       "faq": "/guides/tora-boy-adventure-faq/"
-    }
-  },
-  "pomni-coloring-book": {
-    "generated_at": "2026-10-05T13:26:34Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/pomni-coloring-book-tips/",
-      "controls": "/guides/pomni-coloring-book-controls/",
-      "beginner-guide": "/guides/pomni-coloring-book-beginner-guide/",
-      "similar": "/guides/games-like-pomni-coloring-book/",
-      "faq": "/guides/pomni-coloring-book-faq/"
     }
   },
   "nastya-cute-blogger": {
@@ -6545,17 +6402,6 @@
       "faq": "/guides/bffs-pinafore-fashion-faq/"
     }
   },
-  "bts-signature-fashion-style": {
-    "generated_at": "2026-10-06T12:38:30Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/bts-signature-fashion-style-tips/",
-      "controls": "/guides/bts-signature-fashion-style-controls/",
-      "beginner-guide": "/guides/bts-signature-fashion-style-beginner-guide/",
-      "similar": "/guides/games-like-bts-signature-fashion-style/",
-      "faq": "/guides/bts-signature-fashion-style-faq/"
-    }
-  },
   "my-perfect-halloween-costume": {
     "generated_at": "2026-10-06T12:38:42Z",
     "any_fallback": false,
@@ -6620,17 +6466,6 @@
       "beginner-guide": "/guides/alphabet-writing-for-kids-beginner-guide/",
       "similar": "/guides/games-like-alphabet-writing-for-kids/",
       "faq": "/guides/alphabet-writing-for-kids-faq/"
-    }
-  },
-  "barbiecore": {
-    "generated_at": "2026-10-06T12:40:02Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/barbiecore-tips/",
-      "controls": "/guides/barbiecore-controls/",
-      "beginner-guide": "/guides/barbiecore-beginner-guide/",
-      "similar": "/guides/games-like-barbiecore/",
-      "faq": "/guides/barbiecore-faq/"
     }
   },
   "hipsters-vs-rockers": {
@@ -6985,17 +6820,6 @@
       "faq": "/guides/funny-pet-haircut-faq/"
     }
   },
-  "rainbow-friends-coloring-book": {
-    "generated_at": "2026-10-07T12:31:21Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/rainbow-friends-coloring-book-tips/",
-      "controls": "/guides/rainbow-friends-coloring-book-controls/",
-      "beginner-guide": "/guides/rainbow-friends-coloring-book-beginner-guide/",
-      "similar": "/guides/games-like-rainbow-friends-coloring-book/",
-      "faq": "/guides/rainbow-friends-coloring-book-faq/"
-    }
-  },
   "kids-flurry-educational-puzzle-game": {
     "generated_at": "2026-10-07T12:31:36Z",
     "any_fallback": false,
@@ -7249,17 +7073,6 @@
       "faq": "/guides/baby-bear-faq/"
     }
   },
-  "frozen-princess-christmas-celebration": {
-    "generated_at": "2026-10-07T12:36:45Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/frozen-princess-christmas-celebration-tips/",
-      "controls": "/guides/frozen-princess-christmas-celebration-controls/",
-      "beginner-guide": "/guides/frozen-princess-christmas-celebration-beginner-guide/",
-      "similar": "/guides/games-like-frozen-princess-christmas-celebration/",
-      "faq": "/guides/frozen-princess-christmas-celebration-faq/"
-    }
-  },
   "cute-little-dragon-creator": {
     "generated_at": "2026-10-07T12:36:59Z",
     "any_fallback": false,
@@ -7370,17 +7183,6 @@
       "faq": "/guides/head-puzzle-shooter-faq/"
     }
   },
-  "princess-girls-spring-blossoms": {
-    "generated_at": "2026-10-08T12:40:04Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/princess-girls-spring-blossoms-tips/",
-      "controls": "/guides/princess-girls-spring-blossoms-controls/",
-      "beginner-guide": "/guides/princess-girls-spring-blossoms-beginner-guide/",
-      "similar": "/guides/games-like-princess-girls-spring-blossoms/",
-      "faq": "/guides/princess-girls-spring-blossoms-faq/"
-    }
-  },
   "funny-food-duel": {
     "generated_at": "2026-10-08T12:40:31Z",
     "any_fallback": false,
@@ -7390,17 +7192,6 @@
       "beginner-guide": "/guides/funny-food-duel-beginner-guide/",
       "similar": "/guides/games-like-funny-food-duel/",
       "faq": "/guides/funny-food-duel-faq/"
-    }
-  },
-  "lol-surprise-preppy-fashion": {
-    "generated_at": "2026-10-08T12:40:50Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/lol-surprise-preppy-fashion-tips/",
-      "controls": "/guides/lol-surprise-preppy-fashion-controls/",
-      "beginner-guide": "/guides/lol-surprise-preppy-fashion-beginner-guide/",
-      "similar": "/guides/games-like-lol-surprise-preppy-fashion/",
-      "faq": "/guides/lol-surprise-preppy-fashion-faq/"
     }
   },
   "little-cute-summer-fairies-puzzle": {
@@ -7491,28 +7282,6 @@
       "faq": "/guides/robot-police-iron-panther-faq/"
     }
   },
-  "lol-surprise-fresh-spring-look": {
-    "generated_at": "2026-10-08T12:42:37Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/lol-surprise-fresh-spring-look-tips/",
-      "controls": "/guides/lol-surprise-fresh-spring-look-controls/",
-      "beginner-guide": "/guides/lol-surprise-fresh-spring-look-beginner-guide/",
-      "similar": "/guides/games-like-lol-surprise-fresh-spring-look/",
-      "faq": "/guides/lol-surprise-fresh-spring-look-faq/"
-    }
-  },
-  "lol-surprise-insta-party-divas": {
-    "generated_at": "2026-10-08T12:42:52Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/lol-surprise-insta-party-divas-tips/",
-      "controls": "/guides/lol-surprise-insta-party-divas-controls/",
-      "beginner-guide": "/guides/lol-surprise-insta-party-divas-beginner-guide/",
-      "similar": "/guides/games-like-lol-surprise-insta-party-divas/",
-      "faq": "/guides/lol-surprise-insta-party-divas-faq/"
-    }
-  },
   "yummy-toast": {
     "generated_at": "2026-10-08T12:43:06Z",
     "any_fallback": false,
@@ -7544,17 +7313,6 @@
       "beginner-guide": "/guides/kobadoo-emojis-beginner-guide/",
       "similar": "/guides/games-like-kobadoo-emojis/",
       "faq": "/guides/kobadoo-emojis-faq/"
-    }
-  },
-  "five-nights-funny-face": {
-    "generated_at": "2026-10-08T12:43:42Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/five-nights-funny-face-tips/",
-      "controls": "/guides/five-nights-funny-face-controls/",
-      "beginner-guide": "/guides/five-nights-funny-face-beginner-guide/",
-      "similar": "/guides/games-like-five-nights-funny-face/",
-      "faq": "/guides/five-nights-funny-face-faq/"
     }
   },
   "dogat": {
@@ -8761,17 +8519,6 @@
       "faq": "/guides/super-nitro-racing-2-faq/"
     }
   },
-  "nifty-hoopers": {
-    "generated_at": "2026-10-11T11:59:54Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/nifty-hoopers-tips/",
-      "controls": "/guides/nifty-hoopers-controls/",
-      "beginner-guide": "/guides/nifty-hoopers-beginner-guide/",
-      "similar": "/guides/games-like-nifty-hoopers/",
-      "faq": "/guides/nifty-hoopers-faq/"
-    }
-  },
   "basketball-challenge-online-game": {
     "generated_at": "2026-10-11T12:00:09Z",
     "any_fallback": false,
@@ -8957,17 +8704,6 @@
       "beginner-guide": "/guides/harness-racing-beginner-guide/",
       "similar": "/guides/games-like-harness-racing/",
       "faq": "/guides/harness-racing-faq/"
-    }
-  },
-  "basketball-swooshes": {
-    "generated_at": "2026-10-11T12:03:50Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/basketball-swooshes-tips/",
-      "controls": "/guides/basketball-swooshes-controls/",
-      "beginner-guide": "/guides/basketball-swooshes-beginner-guide/",
-      "similar": "/guides/games-like-basketball-swooshes/",
-      "faq": "/guides/basketball-swooshes-faq/"
     }
   },
   "baseball-super": {
@@ -9927,17 +9663,6 @@
       "faq": "/guides/grand-prix-hero-faq/"
     }
   },
-  "penalty-shooters-3": {
-    "generated_at": "2026-10-13T13:29:27Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/penalty-shooters-3-tips/",
-      "controls": "/guides/penalty-shooters-3-controls/",
-      "beginner-guide": "/guides/penalty-shooters-3-beginner-guide/",
-      "similar": "/guides/games-like-penalty-shooters-3/",
-      "faq": "/guides/penalty-shooters-3-faq/"
-    }
-  },
   "head-ball-hyper-casual-game": {
     "generated_at": "2026-10-14T11:00:10Z",
     "any_fallback": false,
@@ -10257,17 +9982,6 @@
       "faq": "/guides/ultimate-flying-car-faq/"
     }
   },
-  "penalty-kick-wiz": {
-    "generated_at": "2026-10-14T11:06:27Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/penalty-kick-wiz-tips/",
-      "controls": "/guides/penalty-kick-wiz-controls/",
-      "beginner-guide": "/guides/penalty-kick-wiz-beginner-guide/",
-      "similar": "/guides/games-like-penalty-kick-wiz/",
-      "faq": "/guides/penalty-kick-wiz-faq/"
-    }
-  },
   "red-and-green-6-color-rain": {
     "generated_at": "2026-10-14T11:06:38Z",
     "any_fallback": false,
@@ -10510,17 +10224,6 @@
       "faq": "/guides/zombie-village-faq/"
     }
   },
-  "new-noob-mommy-long": {
-    "generated_at": "2026-10-15T10:45:19Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/new-noob-mommy-long-tips/",
-      "controls": "/guides/new-noob-mommy-long-controls/",
-      "beginner-guide": "/guides/new-noob-mommy-long-beginner-guide/",
-      "similar": "/guides/games-like-new-noob-mommy-long/",
-      "faq": "/guides/new-noob-mommy-long-faq/"
-    }
-  },
   "huggy-shortcut-run": {
     "generated_at": "2026-10-15T10:45:36Z",
     "any_fallback": false,
@@ -10530,17 +10233,6 @@
       "beginner-guide": "/guides/huggy-shortcut-run-beginner-guide/",
       "similar": "/guides/games-like-huggy-shortcut-run/",
       "faq": "/guides/huggy-shortcut-run-faq/"
-    }
-  },
-  "grass-land": {
-    "generated_at": "2026-10-15T10:45:49Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/grass-land-tips/",
-      "controls": "/guides/grass-land-controls/",
-      "beginner-guide": "/guides/grass-land-beginner-guide/",
-      "similar": "/guides/games-like-grass-land/",
-      "faq": "/guides/grass-land-faq/"
     }
   },
   "lazy-gto-6": {
@@ -10596,17 +10288,6 @@
       "beginner-guide": "/guides/heart-match-master-beginner-guide/",
       "similar": "/guides/games-like-heart-match-master/",
       "faq": "/guides/heart-match-master-faq/"
-    }
-  },
-  "labubu-geometry-dash": {
-    "generated_at": "2026-10-15T10:47:08Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/labubu-geometry-dash-tips/",
-      "controls": "/guides/labubu-geometry-dash-controls/",
-      "beginner-guide": "/guides/labubu-geometry-dash-beginner-guide/",
-      "similar": "/guides/games-like-labubu-geometry-dash/",
-      "faq": "/guides/labubu-geometry-dash-faq/"
     }
   },
   "hollow-fly": {
@@ -11147,17 +10828,6 @@
       "faq": "/guides/epic-mine-faq/"
     }
   },
-  "rainbow-friends-chapter-2": {
-    "generated_at": "2026-10-16T10:35:26Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/rainbow-friends-chapter-2-tips/",
-      "controls": "/guides/rainbow-friends-chapter-2-controls/",
-      "beginner-guide": "/guides/rainbow-friends-chapter-2-beginner-guide/",
-      "similar": "/guides/games-like-rainbow-friends-chapter-2/",
-      "faq": "/guides/rainbow-friends-chapter-2-faq/"
-    }
-  },
   "stickman-huggy-escape": {
     "generated_at": "2026-10-16T10:35:38Z",
     "any_fallback": false,
@@ -11189,17 +10859,6 @@
       "beginner-guide": "/guides/build-a-queen-2025-beginner-guide/",
       "similar": "/guides/games-like-build-a-queen-2025/",
       "faq": "/guides/build-a-queen-2025-faq/"
-    }
-  },
-  "nooblox-rainbow-friends": {
-    "generated_at": "2026-10-16T10:36:16Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/nooblox-rainbow-friends-tips/",
-      "controls": "/guides/nooblox-rainbow-friends-controls/",
-      "beginner-guide": "/guides/nooblox-rainbow-friends-beginner-guide/",
-      "similar": "/guides/games-like-nooblox-rainbow-friends/",
-      "faq": "/guides/nooblox-rainbow-friends-faq/"
     }
   },
   "zombie-massacre": {
@@ -11337,17 +10996,6 @@
       "beginner-guide": "/guides/woods-of-nevia-forest-survival-beginner-guide/",
       "similar": "/guides/games-like-woods-of-nevia-forest-survival/",
       "faq": "/guides/woods-of-nevia-forest-survival-faq/"
-    }
-  },
-  "tung-tung-sahur-gta-miami": {
-    "generated_at": "2026-10-17T10:00:55Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/tung-tung-sahur-gta-miami-tips/",
-      "controls": "/guides/tung-tung-sahur-gta-miami-controls/",
-      "beginner-guide": "/guides/tung-tung-sahur-gta-miami-beginner-guide/",
-      "similar": "/guides/games-like-tung-tung-sahur-gta-miami/",
-      "faq": "/guides/tung-tung-sahur-gta-miami-faq/"
     }
   },
   "galaxy-warriors": {
@@ -11612,17 +11260,6 @@
       "beginner-guide": "/guides/in-space-beginner-guide/",
       "similar": "/guides/games-like-in-space/",
       "faq": "/guides/in-space-faq/"
-    }
-  },
-  "catch-huggy-wuggy": {
-    "generated_at": "2026-10-17T10:07:35Z",
-    "any_fallback": false,
-    "pages": {
-      "tips": "/guides/catch-huggy-wuggy-tips/",
-      "controls": "/guides/catch-huggy-wuggy-controls/",
-      "beginner-guide": "/guides/catch-huggy-wuggy-beginner-guide/",
-      "similar": "/guides/games-like-catch-huggy-wuggy/",
-      "faq": "/guides/catch-huggy-wuggy-faq/"
     }
   },
   "war-of-tanks-3d": {
@@ -14364,17 +14001,6 @@
       "faq": "/guides/popit-vs-spinner-faq/"
     }
   },
-  "roblox-flip": {
-    "generated_at": "2026-08-03T06:49:56Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/roblox-flip-tips/",
-      "controls": "/guides/roblox-flip-controls/",
-      "beginner-guide": "/guides/roblox-flip-beginner-guide/",
-      "similar": "/guides/games-like-roblox-flip/",
-      "faq": "/guides/roblox-flip-faq/"
-    }
-  },
   "super-watermelon": {
     "generated_at": "2026-08-03T06:49:58Z",
     "any_fallback": true,
@@ -15519,17 +15145,6 @@
       "faq": "/guides/whatquiz-faq/"
     }
   },
-  "quiz-squid-round": {
-    "generated_at": "2026-08-03T06:52:34Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/quiz-squid-round-tips/",
-      "controls": "/guides/quiz-squid-round-controls/",
-      "beginner-guide": "/guides/quiz-squid-round-beginner-guide/",
-      "similar": "/guides/games-like-quiz-squid-round/",
-      "faq": "/guides/quiz-squid-round-faq/"
-    }
-  },
   "tralala-test": {
     "generated_at": "2026-08-03T06:52:36Z",
     "any_fallback": true,
@@ -15990,17 +15605,6 @@
       "beginner-guide": "/guides/mazean-com-beginner-guide/",
       "similar": "/guides/games-like-mazean-com/",
       "faq": "/guides/mazean-com-faq/"
-    }
-  },
-  "labubu-shooter": {
-    "generated_at": "2026-08-03T06:53:39Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/labubu-shooter-tips/",
-      "controls": "/guides/labubu-shooter-controls/",
-      "beginner-guide": "/guides/labubu-shooter-beginner-guide/",
-      "similar": "/guides/games-like-labubu-shooter/",
-      "faq": "/guides/labubu-shooter-faq/"
     }
   },
   "border-battleground": {
@@ -16652,17 +16256,6 @@
       "faq": "/guides/space-tower-defense-faq/"
     }
   },
-  "transformers-battle-for-the-city": {
-    "generated_at": "2026-08-03T06:55:09Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/transformers-battle-for-the-city-tips/",
-      "controls": "/guides/transformers-battle-for-the-city-controls/",
-      "beginner-guide": "/guides/transformers-battle-for-the-city-beginner-guide/",
-      "similar": "/guides/games-like-transformers-battle-for-the-city/",
-      "faq": "/guides/transformers-battle-for-the-city-faq/"
-    }
-  },
   "robo-butcher": {
     "generated_at": "2026-08-03T06:55:10Z",
     "any_fallback": true,
@@ -16685,17 +16278,6 @@
       "faq": "/guides/extreme-driving-faq/"
     }
   },
-  "gta-car-rush": {
-    "generated_at": "2026-08-03T06:55:13Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/gta-car-rush-tips/",
-      "controls": "/guides/gta-car-rush-controls/",
-      "beginner-guide": "/guides/gta-car-rush-beginner-guide/",
-      "similar": "/guides/games-like-gta-car-rush/",
-      "faq": "/guides/gta-car-rush-faq/"
-    }
-  },
   "car-parking-jam": {
     "generated_at": "2026-08-03T06:55:15Z",
     "any_fallback": true,
@@ -16716,17 +16298,6 @@
       "beginner-guide": "/guides/car-dealer-idle-beginner-guide/",
       "similar": "/guides/games-like-car-dealer-idle/",
       "faq": "/guides/car-dealer-idle-faq/"
-    }
-  },
-  "minecraft-sportcar-finder": {
-    "generated_at": "2026-08-03T06:55:18Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-sportcar-finder-tips/",
-      "controls": "/guides/minecraft-sportcar-finder-controls/",
-      "beginner-guide": "/guides/minecraft-sportcar-finder-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-sportcar-finder/",
-      "faq": "/guides/minecraft-sportcar-finder-faq/"
     }
   },
   "car-driving-test": {
@@ -16828,17 +16399,6 @@
       "faq": "/guides/driving-test-faq/"
     }
   },
-  "barry-prison-run-gta": {
-    "generated_at": "2026-08-03T06:55:33Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/barry-prison-run-gta-tips/",
-      "controls": "/guides/barry-prison-run-gta-controls/",
-      "beginner-guide": "/guides/barry-prison-run-gta-beginner-guide/",
-      "similar": "/guides/games-like-barry-prison-run-gta/",
-      "faq": "/guides/barry-prison-run-gta-faq/"
-    }
-  },
   "tung-tung-sahur-cat-dash": {
     "generated_at": "2026-08-03T06:55:35Z",
     "any_fallback": true,
@@ -16903,17 +16463,6 @@
       "beginner-guide": "/guides/circle-drive-beginner-guide/",
       "similar": "/guides/games-like-circle-drive/",
       "faq": "/guides/circle-drive-faq/"
-    }
-  },
-  "minecraft-drift-simulator": {
-    "generated_at": "2026-08-03T06:55:44Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-drift-simulator-tips/",
-      "controls": "/guides/minecraft-drift-simulator-controls/",
-      "beginner-guide": "/guides/minecraft-drift-simulator-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-drift-simulator/",
-      "faq": "/guides/minecraft-drift-simulator-faq/"
     }
   },
   "monster-demolition-giants-3d": {
@@ -17114,17 +16663,6 @@
       "faq": "/guides/refuge-solitaire-faq/"
     }
   },
-  "tic-tac-grid": {
-    "generated_at": "2026-08-03T06:56:12Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/tic-tac-grid-tips/",
-      "controls": "/guides/tic-tac-grid-controls/",
-      "beginner-guide": "/guides/tic-tac-grid-beginner-guide/",
-      "similar": "/guides/games-like-tic-tac-grid/",
-      "faq": "/guides/tic-tac-grid-faq/"
-    }
-  },
   "advent-mahjong": {
     "generated_at": "2026-08-03T06:56:14Z",
     "any_fallback": true,
@@ -17200,17 +16738,6 @@
       "beginner-guide": "/guides/domino-online-multiplayer-beginner-guide/",
       "similar": "/guides/games-like-domino-online-multiplayer/",
       "faq": "/guides/domino-online-multiplayer-faq/"
-    }
-  },
-  "crazy-little-eights": {
-    "generated_at": "2026-08-03T06:56:24Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/crazy-little-eights-tips/",
-      "controls": "/guides/crazy-little-eights-controls/",
-      "beginner-guide": "/guides/crazy-little-eights-beginner-guide/",
-      "similar": "/guides/games-like-crazy-little-eights/",
-      "faq": "/guides/crazy-little-eights-faq/"
     }
   },
   "reversi-mania": {
@@ -18214,17 +17741,6 @@
       "faq": "/guides/super-onion-boy-faq/"
     }
   },
-  "adventure-bot": {
-    "generated_at": "2026-08-03T06:58:42Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/adventure-bot-tips/",
-      "controls": "/guides/adventure-bot-controls/",
-      "beginner-guide": "/guides/adventure-bot-beginner-guide/",
-      "similar": "/guides/games-like-adventure-bot/",
-      "faq": "/guides/adventure-bot-faq/"
-    }
-  },
   "the-black-and-white": {
     "generated_at": "2026-08-03T06:58:44Z",
     "any_fallback": true,
@@ -18366,17 +17882,6 @@
       "beginner-guide": "/guides/deadly-race-droid-beginner-guide/",
       "similar": "/guides/games-like-deadly-race-droid/",
       "faq": "/guides/deadly-race-droid-faq/"
-    }
-  },
-  "steve-and-alex-vs-fnaf": {
-    "generated_at": "2026-08-03T06:59:03Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/steve-and-alex-vs-fnaf-tips/",
-      "controls": "/guides/steve-and-alex-vs-fnaf-controls/",
-      "beginner-guide": "/guides/steve-and-alex-vs-fnaf-beginner-guide/",
-      "similar": "/guides/games-like-steve-and-alex-vs-fnaf/",
-      "faq": "/guides/steve-and-alex-vs-fnaf-faq/"
     }
   },
   "noob-vs-blue-monster": {
@@ -18608,17 +18113,6 @@
       "beginner-guide": "/guides/exploder-io-beginner-guide/",
       "similar": "/guides/games-like-exploder-io/",
       "faq": "/guides/exploder-io-faq/"
-    }
-  },
-  "garten-of-banban-obby": {
-    "generated_at": "2026-08-03T06:59:36Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/garten-of-banban-obby-tips/",
-      "controls": "/guides/garten-of-banban-obby-controls/",
-      "beginner-guide": "/guides/garten-of-banban-obby-beginner-guide/",
-      "similar": "/guides/games-like-garten-of-banban-obby/",
-      "faq": "/guides/garten-of-banban-obby-faq/"
     }
   },
   "ninja-adventure": {
@@ -19223,17 +18717,6 @@
       "faq": "/guides/merge-number-cube-3d-run-game-faq/"
     }
   },
-  "roblox-run-3d": {
-    "generated_at": "2026-08-03T07:00:59Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/roblox-run-3d-tips/",
-      "controls": "/guides/roblox-run-3d-controls/",
-      "beginner-guide": "/guides/roblox-run-3d-beginner-guide/",
-      "similar": "/guides/games-like-roblox-run-3d/",
-      "faq": "/guides/roblox-run-3d-faq/"
-    }
-  },
   "boss-hunter-run": {
     "generated_at": "2026-08-03T07:01:01Z",
     "any_fallback": true,
@@ -19243,17 +18726,6 @@
       "beginner-guide": "/guides/boss-hunter-run-beginner-guide/",
       "similar": "/guides/games-like-boss-hunter-run/",
       "faq": "/guides/boss-hunter-run-faq/"
-    }
-  },
-  "squid-game-craft-runner": {
-    "generated_at": "2026-08-03T07:01:02Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/squid-game-craft-runner-tips/",
-      "controls": "/guides/squid-game-craft-runner-controls/",
-      "beginner-guide": "/guides/squid-game-craft-runner-beginner-guide/",
-      "similar": "/guides/games-like-squid-game-craft-runner/",
-      "faq": "/guides/squid-game-craft-runner-faq/"
     }
   },
   "extreme-way": {
@@ -20048,17 +19520,6 @@
       "faq": "/guides/skibidi-wood-cutter-faq/"
     }
   },
-  "run-rainbow-friends": {
-    "generated_at": "2026-08-03T07:02:52Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/run-rainbow-friends-tips/",
-      "controls": "/guides/run-rainbow-friends-controls/",
-      "beginner-guide": "/guides/run-rainbow-friends-beginner-guide/",
-      "similar": "/guides/games-like-run-rainbow-friends/",
-      "faq": "/guides/run-rainbow-friends-faq/"
-    }
-  },
   "pet-chase": {
     "generated_at": "2026-08-03T07:02:53Z",
     "any_fallback": true,
@@ -20136,17 +19597,6 @@
       "faq": "/guides/pizza-ninja-mania-faq/"
     }
   },
-  "squid-game-3-playground": {
-    "generated_at": "2026-08-03T07:03:04Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/squid-game-3-playground-tips/",
-      "controls": "/guides/squid-game-3-playground-controls/",
-      "beginner-guide": "/guides/squid-game-3-playground-beginner-guide/",
-      "similar": "/guides/games-like-squid-game-3-playground/",
-      "faq": "/guides/squid-game-3-playground-faq/"
-    }
-  },
   "shark-escape": {
     "generated_at": "2026-08-03T07:03:05Z",
     "any_fallback": true,
@@ -20191,17 +19641,6 @@
       "faq": "/guides/mad-joker-faq/"
     }
   },
-  "minecraft-at-squid-game-2": {
-    "generated_at": "2026-08-03T07:03:11Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-at-squid-game-2-tips/",
-      "controls": "/guides/minecraft-at-squid-game-2-controls/",
-      "beginner-guide": "/guides/minecraft-at-squid-game-2-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-at-squid-game-2/",
-      "faq": "/guides/minecraft-at-squid-game-2-faq/"
-    }
-  },
   "control-mob": {
     "generated_at": "2026-08-03T07:03:13Z",
     "any_fallback": true,
@@ -20233,28 +19672,6 @@
       "beginner-guide": "/guides/amazing-cube-adventure-beginner-guide/",
       "similar": "/guides/games-like-amazing-cube-adventure/",
       "faq": "/guides/amazing-cube-adventure-faq/"
-    }
-  },
-  "minecraft-blockman-go": {
-    "generated_at": "2026-08-03T07:03:17Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-blockman-go-tips/",
-      "controls": "/guides/minecraft-blockman-go-controls/",
-      "beginner-guide": "/guides/minecraft-blockman-go-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-blockman-go/",
-      "faq": "/guides/minecraft-blockman-go-faq/"
-    }
-  },
-  "minecraft-chicken-jockey": {
-    "generated_at": "2026-08-03T07:03:19Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-chicken-jockey-tips/",
-      "controls": "/guides/minecraft-chicken-jockey-controls/",
-      "beginner-guide": "/guides/minecraft-chicken-jockey-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-chicken-jockey/",
-      "faq": "/guides/minecraft-chicken-jockey-faq/"
     }
   },
   "knife-ninja": {
@@ -20422,17 +19839,6 @@
       "faq": "/guides/faded-nightmare-game-faq/"
     }
   },
-  "minecraft-thief-auto": {
-    "generated_at": "2026-08-03T07:03:43Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-thief-auto-tips/",
-      "controls": "/guides/minecraft-thief-auto-controls/",
-      "beginner-guide": "/guides/minecraft-thief-auto-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-thief-auto/",
-      "faq": "/guides/minecraft-thief-auto-faq/"
-    }
-  },
   "skibidi-toilet-sliding-puzzle": {
     "generated_at": "2026-08-03T07:03:44Z",
     "any_fallback": true,
@@ -20565,17 +19971,6 @@
       "faq": "/guides/red-and-blue-leader-2-faq/"
     }
   },
-  "mincraft-ballance-challenge": {
-    "generated_at": "2026-08-03T07:04:02Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/mincraft-ballance-challenge-tips/",
-      "controls": "/guides/mincraft-ballance-challenge-controls/",
-      "beginner-guide": "/guides/mincraft-ballance-challenge-beginner-guide/",
-      "similar": "/guides/games-like-mincraft-ballance-challenge/",
-      "faq": "/guides/mincraft-ballance-challenge-faq/"
-    }
-  },
   "the-italian-lawyer-save-the-world": {
     "generated_at": "2026-08-03T07:04:04Z",
     "any_fallback": true,
@@ -20629,17 +20024,6 @@
       "beginner-guide": "/guides/tiny-archer-beginner-guide/",
       "similar": "/guides/games-like-tiny-archer/",
       "faq": "/guides/tiny-archer-faq/"
-    }
-  },
-  "huggy-wuggy-run": {
-    "generated_at": "2026-08-03T07:04:11Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/huggy-wuggy-run-tips/",
-      "controls": "/guides/huggy-wuggy-run-controls/",
-      "beginner-guide": "/guides/huggy-wuggy-run-beginner-guide/",
-      "similar": "/guides/games-like-huggy-wuggy-run/",
-      "faq": "/guides/huggy-wuggy-run-faq/"
     }
   },
   "tax-escape": {
@@ -20972,17 +20356,6 @@
       "faq": "/guides/rocket-action-faq/"
     }
   },
-  "fnaf-freddy-sliding-puzzle": {
-    "generated_at": "2026-08-03T07:04:58Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/fnaf-freddy-sliding-puzzle-tips/",
-      "controls": "/guides/fnaf-freddy-sliding-puzzle-controls/",
-      "beginner-guide": "/guides/fnaf-freddy-sliding-puzzle-beginner-guide/",
-      "similar": "/guides/games-like-fnaf-freddy-sliding-puzzle/",
-      "faq": "/guides/fnaf-freddy-sliding-puzzle-faq/"
-    }
-  },
   "penguin-runner": {
     "generated_at": "2026-08-03T07:04:59Z",
     "any_fallback": true,
@@ -21082,17 +20455,6 @@
       "faq": "/guides/super-robot-chogokin-faq/"
     }
   },
-  "tung-tung-sahur-in-geometry-dash": {
-    "generated_at": "2026-08-03T07:05:13Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/tung-tung-sahur-in-geometry-dash-tips/",
-      "controls": "/guides/tung-tung-sahur-in-geometry-dash-controls/",
-      "beginner-guide": "/guides/tung-tung-sahur-in-geometry-dash-beginner-guide/",
-      "similar": "/guides/games-like-tung-tung-sahur-in-geometry-dash/",
-      "faq": "/guides/tung-tung-sahur-in-geometry-dash-faq/"
-    }
-  },
   "zombie-invasion": {
     "generated_at": "2026-08-03T07:05:14Z",
     "any_fallback": true,
@@ -21135,17 +20497,6 @@
       "beginner-guide": "/guides/bananacat-clicker-beginner-guide/",
       "similar": "/guides/games-like-bananacat-clicker/",
       "faq": "/guides/bananacat-clicker-faq/"
-    }
-  },
-  "squid-game-3d-survival-squad": {
-    "generated_at": "2026-08-03T07:05:20Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/squid-game-3d-survival-squad-tips/",
-      "controls": "/guides/squid-game-3d-survival-squad-controls/",
-      "beginner-guide": "/guides/squid-game-3d-survival-squad-beginner-guide/",
-      "similar": "/guides/games-like-squid-game-3d-survival-squad/",
-      "faq": "/guides/squid-game-3d-survival-squad-faq/"
     }
   },
   "battle-simulator-police-prison": {
@@ -21324,17 +20675,6 @@
       "faq": "/guides/cavern-run-endless-runner-game-faq/"
     }
   },
-  "skibidi-toilet-squid-game-red-light": {
-    "generated_at": "2026-08-03T07:05:46Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/skibidi-toilet-squid-game-red-light-tips/",
-      "controls": "/guides/skibidi-toilet-squid-game-red-light-controls/",
-      "beginner-guide": "/guides/skibidi-toilet-squid-game-red-light-beginner-guide/",
-      "similar": "/guides/games-like-skibidi-toilet-squid-game-red-light/",
-      "faq": "/guides/skibidi-toilet-squid-game-red-light-faq/"
-    }
-  },
   "stickman-party-parkour": {
     "generated_at": "2026-08-03T07:05:47Z",
     "any_fallback": true,
@@ -21489,17 +20829,6 @@
       "faq": "/guides/age-of-tanks-warriors-td-war-faq/"
     }
   },
-  "squidgames-3d": {
-    "generated_at": "2026-08-03T07:06:09Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/squidgames-3d-tips/",
-      "controls": "/guides/squidgames-3d-controls/",
-      "beginner-guide": "/guides/squidgames-3d-beginner-guide/",
-      "similar": "/guides/games-like-squidgames-3d/",
-      "faq": "/guides/squidgames-3d-faq/"
-    }
-  },
   "urban-sniper-multiplayer-2": {
     "generated_at": "2026-08-03T07:06:10Z",
     "any_fallback": true,
@@ -21553,17 +20882,6 @@
       "beginner-guide": "/guides/noob-vs-zombie-beginner-guide/",
       "similar": "/guides/games-like-noob-vs-zombie/",
       "faq": "/guides/noob-vs-zombie-faq/"
-    }
-  },
-  "squid-race": {
-    "generated_at": "2026-08-03T07:06:18Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/squid-race-tips/",
-      "controls": "/guides/squid-race-controls/",
-      "beginner-guide": "/guides/squid-race-beginner-guide/",
-      "similar": "/guides/games-like-squid-race/",
-      "faq": "/guides/squid-race-faq/"
     }
   },
   "zombotron-re-boot": {
@@ -21775,17 +21093,6 @@
       "faq": "/guides/skibidi-toilet-platform-jump-faq/"
     }
   },
-  "hero-tower-wars": {
-    "generated_at": "2026-08-03T07:06:48Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/hero-tower-wars-tips/",
-      "controls": "/guides/hero-tower-wars-controls/",
-      "beginner-guide": "/guides/hero-tower-wars-beginner-guide/",
-      "similar": "/guides/games-like-hero-tower-wars/",
-      "faq": "/guides/hero-tower-wars-faq/"
-    }
-  },
   "run-gun-robots": {
     "generated_at": "2026-08-03T07:06:49Z",
     "any_fallback": true,
@@ -21883,28 +21190,6 @@
       "beginner-guide": "/guides/dta-6-beginner-guide/",
       "similar": "/guides/games-like-dta-6/",
       "faq": "/guides/dta-6-faq/"
-    }
-  },
-  "rescue-hero": {
-    "generated_at": "2026-08-03T07:07:03Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/rescue-hero-tips/",
-      "controls": "/guides/rescue-hero-controls/",
-      "beginner-guide": "/guides/rescue-hero-beginner-guide/",
-      "similar": "/guides/games-like-rescue-hero/",
-      "faq": "/guides/rescue-hero-faq/"
-    }
-  },
-  "home-pin-1": {
-    "generated_at": "2026-08-03T07:07:04Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/home-pin-1-tips/",
-      "controls": "/guides/home-pin-1-controls/",
-      "beginner-guide": "/guides/home-pin-1-beginner-guide/",
-      "similar": "/guides/games-like-home-pin-1/",
-      "faq": "/guides/home-pin-1-faq/"
     }
   },
   "dash-masters": {
@@ -22212,17 +21497,6 @@
       "faq": "/guides/clicktank-faq/"
     }
   },
-  "tank-node-4-vs-4-battle": {
-    "generated_at": "2026-08-03T07:07:46Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/tank-node-4-vs-4-battle-tips/",
-      "controls": "/guides/tank-node-4-vs-4-battle-controls/",
-      "beginner-guide": "/guides/tank-node-4-vs-4-battle-beginner-guide/",
-      "similar": "/guides/games-like-tank-node-4-vs-4-battle/",
-      "faq": "/guides/tank-node-4-vs-4-battle-faq/"
-    }
-  },
   "steel-skirmish": {
     "generated_at": "2026-08-03T07:07:48Z",
     "any_fallback": true,
@@ -22465,17 +21739,6 @@
       "faq": "/guides/dogs-vs-aliens-faq/"
     }
   },
-  "mincraft-cube-puzzle": {
-    "generated_at": "2026-08-03T07:08:21Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/mincraft-cube-puzzle-tips/",
-      "controls": "/guides/mincraft-cube-puzzle-controls/",
-      "beginner-guide": "/guides/mincraft-cube-puzzle-beginner-guide/",
-      "similar": "/guides/games-like-mincraft-cube-puzzle/",
-      "faq": "/guides/mincraft-cube-puzzle-faq/"
-    }
-  },
   "kiko-adventure": {
     "generated_at": "2026-08-03T07:08:22Z",
     "any_fallback": true,
@@ -22485,28 +21748,6 @@
       "beginner-guide": "/guides/kiko-adventure-beginner-guide/",
       "similar": "/guides/games-like-kiko-adventure/",
       "faq": "/guides/kiko-adventure-faq/"
-    }
-  },
-  "eggdog-among-us": {
-    "generated_at": "2026-08-03T07:08:24Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/eggdog-among-us-tips/",
-      "controls": "/guides/eggdog-among-us-controls/",
-      "beginner-guide": "/guides/eggdog-among-us-beginner-guide/",
-      "similar": "/guides/games-like-eggdog-among-us/",
-      "faq": "/guides/eggdog-among-us-faq/"
-    }
-  },
-  "squid-game-in-dalgona-panic": {
-    "generated_at": "2026-08-03T07:08:25Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/squid-game-in-dalgona-panic-tips/",
-      "controls": "/guides/squid-game-in-dalgona-panic-controls/",
-      "beginner-guide": "/guides/squid-game-in-dalgona-panic-beginner-guide/",
-      "similar": "/guides/games-like-squid-game-in-dalgona-panic/",
-      "faq": "/guides/squid-game-in-dalgona-panic-faq/"
     }
   },
   "puzzle-block": {
@@ -23422,17 +22663,6 @@
       "faq": "/guides/drops-faq/"
     }
   },
-  "squid-game-2-tap-sprunki": {
-    "generated_at": "2026-08-03T07:10:31Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/squid-game-2-tap-sprunki-tips/",
-      "controls": "/guides/squid-game-2-tap-sprunki-controls/",
-      "beginner-guide": "/guides/squid-game-2-tap-sprunki-beginner-guide/",
-      "similar": "/guides/games-like-squid-game-2-tap-sprunki/",
-      "faq": "/guides/squid-game-2-tap-sprunki-faq/"
-    }
-  },
   "epicrolla": {
     "generated_at": "2026-08-03T07:10:33Z",
     "any_fallback": true,
@@ -23541,17 +22771,6 @@
       "beginner-guide": "/guides/warping-bat-beginner-guide/",
       "similar": "/guides/games-like-warping-bat/",
       "faq": "/guides/warping-bat-faq/"
-    }
-  },
-  "dop-fun-delete-one-part": {
-    "generated_at": "2026-08-03T07:10:48Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/dop-fun-delete-one-part-tips/",
-      "controls": "/guides/dop-fun-delete-one-part-controls/",
-      "beginner-guide": "/guides/dop-fun-delete-one-part-beginner-guide/",
-      "similar": "/guides/games-like-dop-fun-delete-one-part/",
-      "faq": "/guides/dop-fun-delete-one-part-faq/"
     }
   },
   "punch-the-ape": {
@@ -23728,17 +22947,6 @@
       "beginner-guide": "/guides/truth-runner-beginner-guide/",
       "similar": "/guides/games-like-truth-runner/",
       "faq": "/guides/truth-runner-faq/"
-    }
-  },
-  "minecraft-money-stack": {
-    "generated_at": "2026-08-03T07:11:13Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-money-stack-tips/",
-      "controls": "/guides/minecraft-money-stack-controls/",
-      "beginner-guide": "/guides/minecraft-money-stack-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-money-stack/",
-      "faq": "/guides/minecraft-money-stack-faq/"
     }
   },
   "color-runner": {
@@ -24190,17 +23398,6 @@
       "beginner-guide": "/guides/brainrot-mob-clash-3d-beginner-guide/",
       "similar": "/guides/games-like-brainrot-mob-clash-3d/",
       "faq": "/guides/brainrot-mob-clash-3d-faq/"
-    }
-  },
-  "home-pin-2": {
-    "generated_at": "2026-08-03T07:12:17Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/home-pin-2-tips/",
-      "controls": "/guides/home-pin-2-controls/",
-      "beginner-guide": "/guides/home-pin-2-beginner-guide/",
-      "similar": "/guides/games-like-home-pin-2/",
-      "faq": "/guides/home-pin-2-faq/"
     }
   },
   "juicy-run": {
@@ -24893,17 +24090,6 @@
       "faq": "/guides/candy-slingshot-faq/"
     }
   },
-  "climbing-pomni": {
-    "generated_at": "2026-08-03T07:13:51Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/climbing-pomni-tips/",
-      "controls": "/guides/climbing-pomni-controls/",
-      "beginner-guide": "/guides/climbing-pomni-beginner-guide/",
-      "similar": "/guides/games-like-climbing-pomni/",
-      "faq": "/guides/climbing-pomni-faq/"
-    }
-  },
   "skibidi-toilet-stick": {
     "generated_at": "2026-08-03T07:13:53Z",
     "any_fallback": true,
@@ -24924,17 +24110,6 @@
       "beginner-guide": "/guides/cross-the-bridge-beginner-guide/",
       "similar": "/guides/games-like-cross-the-bridge/",
       "faq": "/guides/cross-the-bridge-faq/"
-    }
-  },
-  "rainbow-friends-among-survival-adventures": {
-    "generated_at": "2026-08-03T07:13:56Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/rainbow-friends-among-survival-adventures-tips/",
-      "controls": "/guides/rainbow-friends-among-survival-adventures-controls/",
-      "beginner-guide": "/guides/rainbow-friends-among-survival-adventures-beginner-guide/",
-      "similar": "/guides/games-like-rainbow-friends-among-survival-adventures/",
-      "faq": "/guides/rainbow-friends-among-survival-adventures-faq/"
     }
   },
   "fall-germ": {
@@ -25971,17 +25146,6 @@
       "faq": "/guides/skibidi-vs-alien-faq/"
     }
   },
-  "huggy-wuggy-squidgame-3d": {
-    "generated_at": "2026-08-03T07:16:18Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/huggy-wuggy-squidgame-3d-tips/",
-      "controls": "/guides/huggy-wuggy-squidgame-3d-controls/",
-      "beginner-guide": "/guides/huggy-wuggy-squidgame-3d-beginner-guide/",
-      "similar": "/guides/games-like-huggy-wuggy-squidgame-3d/",
-      "faq": "/guides/huggy-wuggy-squidgame-3d-faq/"
-    }
-  },
   "ragdoll-physics-push": {
     "generated_at": "2026-08-03T07:16:20Z",
     "any_fallback": true,
@@ -26279,17 +25443,6 @@
       "faq": "/guides/emoji-game-faq/"
     }
   },
-  "garten-of-banban-puzzle-game": {
-    "generated_at": "2026-08-03T07:17:01Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/garten-of-banban-puzzle-game-tips/",
-      "controls": "/guides/garten-of-banban-puzzle-game-controls/",
-      "beginner-guide": "/guides/garten-of-banban-puzzle-game-beginner-guide/",
-      "similar": "/guides/games-like-garten-of-banban-puzzle-game/",
-      "faq": "/guides/garten-of-banban-puzzle-game-faq/"
-    }
-  },
   "candy-cup-boom": {
     "generated_at": "2026-08-03T07:17:02Z",
     "any_fallback": true,
@@ -26365,17 +25518,6 @@
       "beginner-guide": "/guides/save-the-alphabet-lore-beginner-guide/",
       "similar": "/guides/games-like-save-the-alphabet-lore/",
       "faq": "/guides/save-the-alphabet-lore-faq/"
-    }
-  },
-  "2048-fnaf": {
-    "generated_at": "2026-08-03T07:17:13Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/2048-fnaf-tips/",
-      "controls": "/guides/2048-fnaf-controls/",
-      "beginner-guide": "/guides/2048-fnaf-beginner-guide/",
-      "similar": "/guides/games-like-2048-fnaf/",
-      "faq": "/guides/2048-fnaf-faq/"
     }
   },
   "battleship-war-multiplayer": {
@@ -26508,17 +25650,6 @@
       "beginner-guide": "/guides/jigsaw-collections-beginner-guide/",
       "similar": "/guides/games-like-jigsaw-collections/",
       "faq": "/guides/jigsaw-collections-faq/"
-    }
-  },
-  "jigsaw-puzzle": {
-    "generated_at": "2026-08-03T07:17:32Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/jigsaw-puzzle-tips/",
-      "controls": "/guides/jigsaw-puzzle-controls/",
-      "beginner-guide": "/guides/jigsaw-puzzle-beginner-guide/",
-      "similar": "/guides/games-like-jigsaw-puzzle/",
-      "faq": "/guides/jigsaw-puzzle-faq/"
     }
   },
   "jigsaw-sort": {
@@ -26739,17 +25870,6 @@
       "beginner-guide": "/guides/speakerman-vs-skibidi-toilet-beginner-guide/",
       "similar": "/guides/games-like-speakerman-vs-skibidi-toilet/",
       "faq": "/guides/speakerman-vs-skibidi-toilet-faq/"
-    }
-  },
-  "minecraft-skibidi-hidden-toilet": {
-    "generated_at": "2026-08-03T07:18:04Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/minecraft-skibidi-hidden-toilet-tips/",
-      "controls": "/guides/minecraft-skibidi-hidden-toilet-controls/",
-      "beginner-guide": "/guides/minecraft-skibidi-hidden-toilet-beginner-guide/",
-      "similar": "/guides/games-like-minecraft-skibidi-hidden-toilet/",
-      "faq": "/guides/minecraft-skibidi-hidden-toilet-faq/"
     }
   },
   "heads-up-skibidi": {
@@ -27060,17 +26180,6 @@
       "faq": "/guides/horror-sniper-clown-ghost-faq/"
     }
   },
-  "poppy-playtime-chapter-4-safe-haven": {
-    "generated_at": "2026-08-03T07:18:47Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/poppy-playtime-chapter-4-safe-haven-tips/",
-      "controls": "/guides/poppy-playtime-chapter-4-safe-haven-controls/",
-      "beginner-guide": "/guides/poppy-playtime-chapter-4-safe-haven-beginner-guide/",
-      "similar": "/guides/games-like-poppy-playtime-chapter-4-safe-haven/",
-      "faq": "/guides/poppy-playtime-chapter-4-safe-haven-faq/"
-    }
-  },
   "dr-psycho-hospital-escape": {
     "generated_at": "2026-08-03T07:18:49Z",
     "any_fallback": true,
@@ -27080,17 +26189,6 @@
       "beginner-guide": "/guides/dr-psycho-hospital-escape-beginner-guide/",
       "similar": "/guides/games-like-dr-psycho-hospital-escape/",
       "faq": "/guides/dr-psycho-hospital-escape-faq/"
-    }
-  },
-  "freddy-in-five-nights-terrors": {
-    "generated_at": "2026-08-03T07:18:50Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/freddy-in-five-nights-terrors-tips/",
-      "controls": "/guides/freddy-in-five-nights-terrors-controls/",
-      "beginner-guide": "/guides/freddy-in-five-nights-terrors-beginner-guide/",
-      "similar": "/guides/games-like-freddy-in-five-nights-terrors/",
-      "faq": "/guides/freddy-in-five-nights-terrors-faq/"
     }
   },
   "the-malevolent-mansion-of-evil": {
@@ -27157,17 +26255,6 @@
       "beginner-guide": "/guides/italian-brainrot-sprunki-beginner-guide/",
       "similar": "/guides/games-like-italian-brainrot-sprunki/",
       "faq": "/guides/italian-brainrot-sprunki-faq/"
-    }
-  },
-  "kpop-studio-music-beats": {
-    "generated_at": "2026-08-03T07:19:01Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/kpop-studio-music-beats-tips/",
-      "controls": "/guides/kpop-studio-music-beats-controls/",
-      "beginner-guide": "/guides/kpop-studio-music-beats-beginner-guide/",
-      "similar": "/guides/games-like-kpop-studio-music-beats/",
-      "faq": "/guides/kpop-studio-music-beats-faq/"
     }
   },
   "sprunki-tung-sahur": {
@@ -27654,17 +26741,6 @@
       "faq": "/guides/city-of-the-dead-zombie-shooter-faq/"
     }
   },
-  "mincraft-zombie-survival": {
-    "generated_at": "2026-08-03T07:20:08Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/mincraft-zombie-survival-tips/",
-      "controls": "/guides/mincraft-zombie-survival-controls/",
-      "beginner-guide": "/guides/mincraft-zombie-survival-beginner-guide/",
-      "similar": "/guides/games-like-mincraft-zombie-survival/",
-      "faq": "/guides/mincraft-zombie-survival-faq/"
-    }
-  },
   "zombie-drive-drift": {
     "generated_at": "2026-08-03T07:20:10Z",
     "any_fallback": true,
@@ -27918,17 +26994,6 @@
       "faq": "/guides/squid-maze-challenge-faq/"
     }
   },
-  "huggy-wuggy-guess-the-right-door": {
-    "generated_at": "2026-08-03T07:20:44Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/huggy-wuggy-guess-the-right-door-tips/",
-      "controls": "/guides/huggy-wuggy-guess-the-right-door-controls/",
-      "beginner-guide": "/guides/huggy-wuggy-guess-the-right-door-beginner-guide/",
-      "similar": "/guides/games-like-huggy-wuggy-guess-the-right-door/",
-      "faq": "/guides/huggy-wuggy-guess-the-right-door-faq/"
-    }
-  },
   "escape-story": {
     "generated_at": "2026-08-03T07:20:46Z",
     "any_fallback": true,
@@ -27995,17 +27060,6 @@
       "faq": "/guides/prison-jail-escaping-game-faq/"
     }
   },
-  "huggy-wuggy-escape": {
-    "generated_at": "2026-08-03T07:20:55Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/huggy-wuggy-escape-tips/",
-      "controls": "/guides/huggy-wuggy-escape-controls/",
-      "beginner-guide": "/guides/huggy-wuggy-escape-beginner-guide/",
-      "similar": "/guides/games-like-huggy-wuggy-escape/",
-      "faq": "/guides/huggy-wuggy-escape-faq/"
-    }
-  },
   "tralalero-tralala-escape-tung-tung-sahur": {
     "generated_at": "2026-08-03T07:20:56Z",
     "any_fallback": true,
@@ -28037,17 +27091,6 @@
       "beginner-guide": "/guides/cool-escape-obby-man-beginner-guide/",
       "similar": "/guides/games-like-cool-escape-obby-man/",
       "faq": "/guides/cool-escape-obby-man-faq/"
-    }
-  },
-  "tralalero-tralala-red-light-squid-game": {
-    "generated_at": "2026-08-03T07:21:01Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/tralalero-tralala-red-light-squid-game-tips/",
-      "controls": "/guides/tralalero-tralala-red-light-squid-game-controls/",
-      "beginner-guide": "/guides/tralalero-tralala-red-light-squid-game-beginner-guide/",
-      "similar": "/guides/games-like-tralalero-tralala-red-light-squid-game/",
-      "faq": "/guides/tralalero-tralala-red-light-squid-game-faq/"
     }
   },
   "100-doors-escape-from-prison": {
@@ -28435,17 +27478,6 @@
       "faq": "/guides/noob-vs-stickman-zombies-faq/"
     }
   },
-  "dune-2": {
-    "generated_at": "2026-08-03T07:21:55Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/dune-2-tips/",
-      "controls": "/guides/dune-2-controls/",
-      "beginner-guide": "/guides/dune-2-beginner-guide/",
-      "similar": "/guides/games-like-dune-2/",
-      "faq": "/guides/dune-2-faq/"
-    }
-  },
   "tiny-tomb": {
     "generated_at": "2026-08-03T07:21:57Z",
     "any_fallback": true,
@@ -28664,28 +27696,6 @@
       "beginner-guide": "/guides/monsters-maker-beginner-guide/",
       "similar": "/guides/games-like-monsters-maker/",
       "faq": "/guides/monsters-maker-faq/"
-    }
-  },
-  "blackpink-black-friday-fever": {
-    "generated_at": "2026-08-03T07:22:27Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/blackpink-black-friday-fever-tips/",
-      "controls": "/guides/blackpink-black-friday-fever-controls/",
-      "beginner-guide": "/guides/blackpink-black-friday-fever-beginner-guide/",
-      "similar": "/guides/games-like-blackpink-black-friday-fever/",
-      "faq": "/guides/blackpink-black-friday-fever-faq/"
-    }
-  },
-  "roblox-halloween-costume-party": {
-    "generated_at": "2026-08-03T07:22:28Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/roblox-halloween-costume-party-tips/",
-      "controls": "/guides/roblox-halloween-costume-party-controls/",
-      "beginner-guide": "/guides/roblox-halloween-costume-party-beginner-guide/",
-      "similar": "/guides/games-like-roblox-halloween-costume-party/",
-      "faq": "/guides/roblox-halloween-costume-party-faq/"
     }
   },
   "magic-princess-dress-up": {
@@ -29183,17 +28193,6 @@
       "faq": "/guides/craft-and-mine-faq/"
     }
   },
-  "nubik-and-5-nights-with-herobrine": {
-    "generated_at": "2026-08-03T07:23:37Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/nubik-and-5-nights-with-herobrine-tips/",
-      "controls": "/guides/nubik-and-5-nights-with-herobrine-controls/",
-      "beginner-guide": "/guides/nubik-and-5-nights-with-herobrine-beginner-guide/",
-      "similar": "/guides/games-like-nubik-and-5-nights-with-herobrine/",
-      "faq": "/guides/nubik-and-5-nights-with-herobrine-faq/"
-    }
-  },
   "miner-cat": {
     "generated_at": "2026-08-03T07:23:39Z",
     "any_fallback": true,
@@ -29326,17 +28325,6 @@
       "faq": "/guides/baseball-hero-faq/"
     }
   },
-  "hotfoot-baseball": {
-    "generated_at": "2026-08-03T07:23:57Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/hotfoot-baseball-tips/",
-      "controls": "/guides/hotfoot-baseball-controls/",
-      "beginner-guide": "/guides/hotfoot-baseball-beginner-guide/",
-      "similar": "/guides/games-like-hotfoot-baseball/",
-      "faq": "/guides/hotfoot-baseball-faq/"
-    }
-  },
   "ninja-jump": {
     "generated_at": "2026-08-03T07:23:58Z",
     "any_fallback": true,
@@ -29368,17 +28356,6 @@
       "beginner-guide": "/guides/ninja-hero-cats-beginner-guide/",
       "similar": "/guides/games-like-ninja-hero-cats/",
       "faq": "/guides/ninja-hero-cats-faq/"
-    }
-  },
-  "brawl-stars": {
-    "generated_at": "2026-08-03T07:24:03Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/brawl-stars-tips/",
-      "controls": "/guides/brawl-stars-controls/",
-      "beginner-guide": "/guides/brawl-stars-beginner-guide/",
-      "similar": "/guides/games-like-brawl-stars/",
-      "faq": "/guides/brawl-stars-faq/"
     }
   },
   "bunny-boy-online": {
@@ -29500,17 +28477,6 @@
       "beginner-guide": "/guides/k-pop-demon-hunters-nail-studio-beginner-guide/",
       "similar": "/guides/games-like-k-pop-demon-hunters-nail-studio/",
       "faq": "/guides/k-pop-demon-hunters-nail-studio-faq/"
-    }
-  },
-  "kurome-avatar-maker": {
-    "generated_at": "2026-08-03T07:24:21Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/kurome-avatar-maker-tips/",
-      "controls": "/guides/kurome-avatar-maker-controls/",
-      "beginner-guide": "/guides/kurome-avatar-maker-beginner-guide/",
-      "similar": "/guides/games-like-kurome-avatar-maker/",
-      "faq": "/guides/kurome-avatar-maker-faq/"
     }
   },
   "doll-house-design-doll-games": {
@@ -29766,17 +28732,6 @@
       "faq": "/guides/frogtastic-marble-adventure-faq/"
     }
   },
-  "chocolate-tetris-game": {
-    "generated_at": "2026-08-03T07:24:57Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/chocolate-tetris-game-tips/",
-      "controls": "/guides/chocolate-tetris-game-controls/",
-      "beginner-guide": "/guides/chocolate-tetris-game-beginner-guide/",
-      "similar": "/guides/games-like-chocolate-tetris-game/",
-      "faq": "/guides/chocolate-tetris-game-faq/"
-    }
-  },
   "block-puzzle-chuzzle-classic": {
     "generated_at": "2026-08-03T07:24:58Z",
     "any_fallback": true,
@@ -29852,17 +28807,6 @@
       "beginner-guide": "/guides/idle-bank-beginner-guide/",
       "similar": "/guides/games-like-idle-bank/",
       "faq": "/guides/idle-bank-faq/"
-    }
-  },
-  "monkeymarket": {
-    "generated_at": "2026-08-03T07:25:09Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/monkeymarket-tips/",
-      "controls": "/guides/monkeymarket-controls/",
-      "beginner-guide": "/guides/monkeymarket-beginner-guide/",
-      "similar": "/guides/games-like-monkeymarket/",
-      "faq": "/guides/monkeymarket-faq/"
     }
   },
   "airport-master-plane-tycoon": {
@@ -30281,17 +29225,6 @@
       "beginner-guide": "/guides/run-canyon-beginner-guide/",
       "similar": "/guides/games-like-run-canyon/",
       "faq": "/guides/run-canyon-faq/"
-    }
-  },
-  "grand-theft-stunt": {
-    "generated_at": "2026-08-03T07:26:07Z",
-    "any_fallback": true,
-    "pages": {
-      "tips": "/guides/grand-theft-stunt-tips/",
-      "controls": "/guides/grand-theft-stunt-controls/",
-      "beginner-guide": "/guides/grand-theft-stunt-beginner-guide/",
-      "similar": "/guides/games-like-grand-theft-stunt/",
-      "faq": "/guides/grand-theft-stunt-faq/"
     }
   },
   "shinobi-slash": {
