@@ -148,7 +148,9 @@ def run(dry_run=False, forced_noindex=None):
     # Games on excluded-games.json: game page stays live but noindex, and neither it nor any of
     # its guide pages may be in the sitemap.
     excluded = load_excluded_slugs()
-    for slug in sorted(excluded):
+    # brawl-stars / poppy ch.4 stay indexable 'no longer available, play these instead' pages (10 Dec 2026)
+    indexable_override = {"brawl-stars", "poppy-playtime-chapter-4-safe-haven"}
+    for slug in sorted(excluded - indexable_override):
         path = os.path.join(REPO_ROOT, "games", f"{slug}.html")
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
