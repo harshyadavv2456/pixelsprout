@@ -163,8 +163,8 @@ def run(dry_run=False, forced_noindex=None):
                         f.write(new_page)
     # Guides about excluded (dead) games: noindex,follow and out of the sitemap, so they cannot come back
     # (10 Dec 2026). Exact guide names only: <slug>-{tips,controls,faq,beginner-guide} and games-like-<slug>.
-    # Brawl Stars / Poppy Ch.4 guides stay as they are (ChatGPT traffic; see unavailable_pages.py).
-    guide_keep_games = {"brawl-stars", "poppy-playtime-chapter-4-safe-haven", "roblox-obbi-only-up"}
+    # The per-game Brawl Stars / Poppy Ch.4 guides stay noindex; games-like-brawl-stars-browser is not matched and stays indexable.
+    guide_keep_games = {"roblox-obbi-only-up"}
     dead_guide_urls = set()
     for slug in sorted(excluded - guide_keep_games):
         for name in [f"{slug}-{x}" for x in ("tips", "controls", "faq", "beginner-guide")] + [f"games-like-{slug}"]:
@@ -182,7 +182,7 @@ def run(dry_run=False, forced_noindex=None):
                         f.write(new_page)
     real_urls = {u for u in real_urls if u not in dead_guide_urls}
     excluded_locs = re.compile(
-        r"<loc>" + re.escape(SITE) + r"/(?:games/(?:" + "|".join(map(re.escape, excluded)) + r")\.html"
+        r"<loc>" + re.escape(SITE) + r"/(?:games/(?:" + "|".join(map(re.escape, excluded - indexable_override)) + r")\.html"
         r"|guides/(?:" + "|".join(map(re.escape, excluded)) + r")-[^<]*)</loc>") if excluded else None
     real_urls = {u for u in real_urls if not (excluded_locs and excluded_locs.search(f"<loc>{SITE}{u}</loc>"))}
 

@@ -25,7 +25,7 @@ GENRE_INTRO = {
     "Puzzle": intro("Free puzzle games in your browser", [
         "A puzzle game asks you to solve a problem rather than react quickly, and this is the biggest genre on Pixelsprout. "
         f"By title, the shelf includes <strong>merge games</strong> ({g('gravity-merge','Gravity Merge')}, {g('brainrot-merge','Brainrot Merge')}, "
-        f"{g('coin-merge-machine','Coin Merge Machine')}), <strong>falling-block games</strong> ({g('falling-blocks-tetris-game','Falling Blocks - Tetris Game')}, "
+        f"{g('coin-merge-machine','Coin Merge Machine')}), <strong>falling-block games</strong> ("
         f"{g('blocks-puzzle','Blocks Puzzle')}), <strong>line and connect puzzles</strong> ({g('draw-to-home-draw-the-line','Draw to Home - Draw the Line')}, "
         f"{g('dot-link-puzzle-connect-the-dots','Dot Link Puzzle - Connect the Dots')}), <strong>sorting puzzles</strong> ({g('happy-color-sort-puzzle','Happy Color Sort Puzzle')}) "
         f"and logic classics such as {g('explainable-minesweeper','Explainable Minesweeper')} and {g('dungeon-chess','Dungeon Chess')}."]),
@@ -38,7 +38,7 @@ GENRE_INTRO = {
     "Sports": intro("Free sports games in your browser", [
         "The sports shelf covers many games in one place. By title you will find <strong>football and soccer</strong> "
         f"({g('football-tournament','Football Tournament')}, {g('soccer-score','Soccer Score')}, {g('goal-quest','Goal Quest')}), <strong>basketball</strong> "
-        f"({g('basketball-kings-2024','Basketball Kings 2024')}, {g('nifty-hoopers','Nifty Hoopers')}), <strong>bat, racket and cue sports</strong> "
+        f"({g('basketball-kings-2024','Basketball Kings 2024')}), <strong>bat, racket and cue sports</strong> "
         f"({g('gully-cricket','Gully Cricket')}, {g('tennis-open-2022','Tennis Open 2022')}, {g('pool-mania','Pool Mania')}), <strong>target sports</strong> "
         f"({g('golf-challenge','Golf Challenge')}, {g('darts-pro-multiplayer','Darts Pro Multiplayer')}, {g('bowling-challenge','Bowling Challenge')}) and "
         f"<strong>winter and board sports</strong> ({g('ski-king','Ski King')}, {g('snowboard-king-2024','Snowboard King 2024')}, {g('skateboard-challenge','Skateboard Challenge')}). "

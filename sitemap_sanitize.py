@@ -74,7 +74,8 @@ def check_url(url):
     if url in _redirect_sources():
         return "redirect (vercel.json)"
     m = re.match(r"https://www\.playpixelsprout\.com/games/([^/]+)\.html$", url)
-    if m and m.group(1) in load_excluded_slugs():
+    # brawl-stars / poppy ch.4 are kept indexable 'play these instead' pages (unavailable_pages.py)
+    if m and m.group(1) in load_excluded_slugs() and m.group(1) not in {"brawl-stars", "poppy-playtime-chapter-4-safe-haven"}:
         return "excluded game (excluded-games.json)"
     f = url_to_file(url)
     if not f:
