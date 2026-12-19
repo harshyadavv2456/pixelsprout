@@ -38,3 +38,13 @@ jobs:
           git commit -m "SEO daily auto-fix"
           git pull --rebase origin main
           git push origin main
+
+      - name: IndexNow - tell Bing/Yandex about pages changed today
+        run: |
+          git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v -E '^(\.github|\.claude|api|assets)/' | sed -E 's#index\.html$##; s#^#https://www.playpixelsprout.com/#' | head -9000 > changed.txt || true
+          if [ -s changed.txt ]; then
+            python3 .claude/skills/seo/scripts/indexnow_submit.py --host www.playpixelsprout.com \
+              --key 09266bfbb51ba867175e9483e9d5fa6d \
+              --key-location https://www.playpixelsprout.com/09266bfbb51ba867175e9483e9d5fa6d.txt \
+              --urls-file changed.txt || echo "IndexNow failed (non-fatal)"
+          fi
