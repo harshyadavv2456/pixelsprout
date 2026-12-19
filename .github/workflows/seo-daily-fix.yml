@@ -1,0 +1,40 @@
+name: SEO daily auto-fix
+
+# Runs daily on GitHub with its own repo access (no external credentials, no human input).
+# Applies safe SEO fixes, gates on the health check, commits straight to main.
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-daily-fix
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Apply safe SEO fixes
+        run: python3 seo-autofix.py --limit 1500
+
+      - name: Health gate (no CRITICAL failures)
+        run: python3 check-seo-health.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit and push to main
+        run: |
+          git config user.name "seo-autopilot"
+          git config user.email "seo-autopilot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to fix today."; exit 0; fi
+          git commit -m "SEO daily auto-fix"
+          git pull --rebase origin main
+          git push origin main
