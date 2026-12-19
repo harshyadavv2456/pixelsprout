@@ -49,6 +49,11 @@ def fix(s):
                 s = re.sub(r"</head>", tag + "</head>", s, count=1, flags=re.I)
                 n.append("description")
                 break
+    m = re.search(r'(<meta[^>]+name=["\']description["\'][^>]*content=")([^"]*)(")', s, re.I)
+    if m and len(html.unescape(m.group(2))) > 170:
+        d = html.unescape(m.group(2))[:155].rsplit(" ", 1)[0].rstrip(",;:- ") + "\u2026"
+        s = s.replace(m.group(0), m.group(1) + html.escape(d, quote=True) + m.group(3), 1)
+        n.append("desc-trim")
     return s, n
 
 
