@@ -1,0 +1,52 @@
+name: SEO automation
+
+# Weekly health check + IndexNow ping for pages changed in the last 7 days.
+# Also runs on demand (Actions tab -> Run workflow).
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: SEO health check (site-wide)
+        run: |
+          python3 check-seo-health.py --json seo-health.json || echo "CRITICAL issues found"
+          python3 check-seo-health.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: IndexNow - ping Bing/Yandex/etc. for changed pages
+        run: |
+          python3 - <<'PY'
+          import subprocess, re
+          out = subprocess.run(["git","log","--since=7 days ago","--name-only","--pretty=format:"],
+                               capture_output=True, text=True).stdout
+          urls = set()
+          for f in out.splitlines():
+              if not f.endswith(".html") or f.startswith((".github", ".claude", "api/", "assets/")):
+                  continue
+              p = f[:-10] if f.endswith("index.html") else f
+              urls.add("https://www.playpixelsprout.com/" + p)
+          open("changed.txt","w").write("\n".join(sorted(urls)[:9000]))
+          print(len(urls), "changed URLs")
+          PY
+          if [ -s changed.txt ]; then
+            python3 .claude/skills/seo/scripts/indexnow_submit.py \
+              --host www.playpixelsprout.com \
+              --key 09266bfbb51ba867175e9483e9d5fa6d \
+              --key-location https://www.playpixelsprout.com/09266bfbb51ba867175e9483e9d5fa6d.txt \
+              --urls-file changed.txt || echo "IndexNow failed (non-fatal)"
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seo-health
+          path: seo-health.json

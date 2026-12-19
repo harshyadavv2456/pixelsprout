@@ -5,3 +5,6 @@ qa-screenshots/
 qa/
 node_modules/
 .claude/launch.json
+.claude/skills/seo/.venv*
+.claude/skills/seo/ms-playwright/
+.claude/seo-reports/

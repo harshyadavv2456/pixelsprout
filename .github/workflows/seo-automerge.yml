@@ -1,0 +1,36 @@
+name: SEO autopilot auto-merge
+
+# When the SEO autopilot routine pushes to claude/seo-autopilot, verify the SEO
+# health check has no CRITICAL failures, then merge into main (Vercel deploys main).
+on:
+  push:
+    branches: [claude/seo-autopilot]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-automerge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/seo-autopilot
+          fetch-depth: 0
+
+      - name: Health gate (must have no CRITICAL failures)
+        run: python3 check-seo-health.py | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Merge into main
+        run: |
+          git config user.name "seo-autopilot"
+          git config user.email "seo-autopilot@users.noreply.github.com"
+          git fetch origin main
+          git checkout -B main origin/main
+          git merge --no-ff origin/claude/seo-autopilot -m "Merge SEO autopilot updates"
+          git push origin main
