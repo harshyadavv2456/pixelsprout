@@ -4,8 +4,11 @@ name: SEO daily auto-fix
 # Applies safe SEO fixes, gates on the health check, commits straight to main.
 on:
   schedule:
-    - cron: "*/5 * * * *"   # TEMP schedule test
     - cron: "23 11 * * *"
+    - cron: "47 17 * * *"
+    - cron: "11 4 * * *"
+  push:
+    branches: [main]   # backup trigger: fires on your own daily push, no cron needed
   workflow_dispatch:
 
 permissions:
