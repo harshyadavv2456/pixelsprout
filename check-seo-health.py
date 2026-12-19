@@ -13,7 +13,7 @@ import argparse, collections, json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://www.playpixelsprout.com/"
-SKIP_DIRS = {".git", "node_modules", "api", "examples", "assets", ".github"}
+SKIP_DIRS = {".git", "node_modules", "api", "examples", "assets", ".github", ".claude"}
 NON_PAGES = re.compile(r"^(google[0-9a-f]+|yandex_[0-9a-f]+)\.html$")
 
 
