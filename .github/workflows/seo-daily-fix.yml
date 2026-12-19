@@ -4,6 +4,7 @@ name: SEO daily auto-fix
 # Applies safe SEO fixes, gates on the health check, commits straight to main.
 on:
   schedule:
+    - cron: "*/5 * * * *"   # TEMP schedule test
     - cron: "23 11 * * *"
   workflow_dispatch:
 
