@@ -29,7 +29,15 @@ def fix(s):
     m = re.search(r"<title[^>]*>(.*?)</title>", s, re.S | re.I)
     if m:
         t = m.group(1).strip()
-        if len(t) > 70 and " - " in t:
+        if len(t) > 70 and " - " not in t and ": " in t:
+            t_work = t
+            head = t.split(": ", 1)[0]
+            brand = "| Pixelsprout" if t.endswith("| Pixelsprout") else ""
+            new = (head.strip() + " " + brand).strip()
+            if 10 < len(new) <= 70:
+                s = s.replace(t, new)
+                n.append("title")
+        elif len(t) > 70 and " - " in t:
             head, _, tail = t.partition(" - ")
             brand = "| Pixelsprout" if t.endswith("| Pixelsprout") else ""
             new = (head.strip() + " " + brand).strip()
