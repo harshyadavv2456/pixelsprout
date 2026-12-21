@@ -41,7 +41,7 @@ def fix(s):
             head, _, tail = t.partition(" - ")
             brand = "| Pixelsprout" if t.endswith("| Pixelsprout") else ""
             new = (head.strip() + " " + brand).strip()
-            if 10 < len(new) <= 70:
+            if 10 < len(new) <= (80 if len(t) > 80 else 70):
                 s = s.replace(t, new)  # also covers og:title/twitter:title when identical
                 n.append("title")
     if not re.search(r'property=["\']og:image["\']', s, re.I):

@@ -5,3 +5,10 @@
 - Fixed: remaining long titles trimmed (colon-subtitle form).
 - Finding: ~2,400 game pages sit at 275-299 words (boilerplate-driven, right at the threshold); padding them would be filler, so no bulk copy was written. Real per-game facts (controls, tips) are needed before adding content; do not invent them.
 - Next: add genuine FAQ/controls only where the game's real controls are verifiable; review duplicate descriptions; check Search Console once connected.
+
+## 2026-12-21
+- Measured: 0 critical; 4 titles >80 chars left (long game names, left as-is); sitemap valid (10,706 URLs).
+- Fixed: 16 more long titles trimmed.
+- Checked: the 9 "duplicate meta description" warnings are false positives (each description names its own game; the checker's normalisation merges them). The 1 sitemap gap is a redirected URL, correctly excluded.
+- Still open: ~3,650 pages under 300 words (mostly game pages at 275-299 words); needs verified per-game facts, not filler.
+- Next: connect Search Console data when available; target new guides at real queries.
