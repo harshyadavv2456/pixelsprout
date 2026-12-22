@@ -12,3 +12,8 @@
 - Checked: the 9 "duplicate meta description" warnings are false positives (each description names its own game; the checker's normalisation merges them). The 1 sitemap gap is a redirected URL, correctly excluded.
 - Still open: ~3,650 pages under 300 words (mostly game pages at 275-299 words); needs verified per-game facts, not filler.
 - Next: connect Search Console data when available; target new guides at real queries.
+
+## 2026-12-22
+- Measured: 0 critical; only known non-issues remain (4 long game-name titles, 9 false-positive duplicate descriptions, 1 redirected URL outside the sitemap). Autofix found 0 files to change. Sitemap valid, 10,706 URLs; llms.txt matches ("5,000+ free games", 5,212 game pages).
+- Infra: GitHub daily auto-fix fired 4x on its own in the last 36h (all success); weekly job also ran (success). Claude routine fired and pushed 3 days running.
+- Open: ~3,650 thin pages need verified per-game facts; Search Console data not connected.
