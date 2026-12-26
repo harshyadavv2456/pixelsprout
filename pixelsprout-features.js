@@ -6,6 +6,15 @@
 (function () {
   'use strict';
 
+  // Every page registers /service-worker.js inline on load. By default browsers
+  // re-download that file on every page view; let them use the HTTP cache instead.
+  if ('serviceWorker' in navigator) {
+    var swRegister = navigator.serviceWorker.register;
+    navigator.serviceWorker.register = function (url, opts) {
+      return swRegister.call(navigator.serviceWorker, url, Object.assign({ updateViaCache: 'all' }, opts));
+    };
+  }
+
   var RECENT_KEY = 'pixelsprout_recent_v2';
   var FAVORITES_KEY = 'pixelsprout_favorites_v2';
   var MAX_RECENT = 20;

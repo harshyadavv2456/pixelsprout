@@ -49,3 +49,11 @@ pixelsprout/
 ```
 
 All four games are original code written for this project (not copied from any existing repo), using generic public-domain game concepts — safe to host, extend, and reskin however you like since you own them outright.
+
+## Browser caching (keeps the Vercel bill down)
+
+`vercel.json` sets `Cache-Control` so browsers reuse files instead of re-requesting them on every page view (each check counts as a CDN request).
+
+- CSS/JS and SVG: 1 day. To make a change reach everyone at once, bump the `?v=` in the page or loader.
+- JSON data: 1 hour. Images: 30 days, so a changed image needs a new file name. Fonts: 1 year, same rule.
+- HTML pages: not cached by browsers, so content edits show immediately.
