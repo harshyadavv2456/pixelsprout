@@ -1,52 +1,42 @@
-name: SEO daily auto-fix
+name: SEO after-push check
 
-# Runs daily on GitHub with its own repo access (no external credentials, no human input).
-# Applies safe SEO fixes, gates on the health check, commits straight to main.
+# Runs after each push to main: health report, then tells Bing/Yandex (IndexNow) which pages changed.
+# It never commits. Every push to main is a paid Vercel deploy, so the safe auto-fixes (seo-autofix.py)
+# now run inside the one daily push instead of making commits of their own. See seo/PLAYBOOK.md.
 on:
-  schedule:
-    - cron: "23 11 * * *"
-    - cron: "47 17 * * *"
-    - cron: "11 4 * * *"
   push:
-    branches: [main]   # backup trigger: fires on your own daily push, no cron needed
+    branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: seo-daily-fix
+  group: seo-after-push
   cancel-in-progress: false
 
 jobs:
-  fix:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
           fetch-depth: 0
 
-      - name: Apply safe SEO fixes
-        run: python3 seo-autofix.py --limit 1500
-
-      - name: Health gate (no CRITICAL failures)
+      - name: Health report
         run: python3 check-seo-health.py | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - name: Commit and push to main
+      - name: IndexNow - tell Bing/Yandex about the pages in this push
+        env:
+          BEFORE: ${{ github.event.before }}
         run: |
-          git config user.name "seo-autopilot"
-          git config user.email "seo-autopilot@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then echo "Nothing to fix today."; exit 0; fi
-          git commit -m "SEO daily auto-fix"
-          git pull --rebase origin main
-          git push origin main
-
-      - name: IndexNow - tell Bing/Yandex about pages changed today
-        run: |
-          git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v -E '^(\.github|\.claude|api|assets)/' | sed -E 's#index\.html$##; s#^#https://www.playpixelsprout.com/#' | head -9000 > changed.txt || true
+          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=HEAD~1
+          git diff --name-only --diff-filter=AMR "$BEFORE" HEAD -- '*.html' \
+            | grep -v -E '^(\.github|\.claude|api|assets|404\.html)' \
+            | sed -E 's#(^|/)index\.html$#\1#; s#^#https://www.playpixelsprout.com/#' | head -9000 > changed.txt || true
+          wc -l changed.txt
           if [ -s changed.txt ]; then
+            sleep 240   # let the deploy finish first
             python3 .claude/skills/seo/scripts/indexnow_submit.py --host www.playpixelsprout.com \
               --key 09266bfbb51ba867175e9483e9d5fa6d \
               --key-location https://www.playpixelsprout.com/09266bfbb51ba867175e9483e9d5fa6d.txt \

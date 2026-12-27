@@ -1,4 +1,7 @@
 {
+  "git": {
+    "deploymentEnabled": { "main": true, "*": false, "*/**": false }
+  },
   "headers": [
     { "source": "/(.*)\\.(css|js)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] },
     { "source": "/(.*)\\.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] },
@@ -15,7 +18,11 @@
     { "source": "/ice-cream-fever", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
     { "source": "/ice-cream-fever/", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
     { "source": "/games/ice-cream-fever.html", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
-    { "source": "/games/jigsaw-puzzle.html", "destination": "/games/jigsaw-collections.html", "statusCode": 301 }
+    { "source": "/games/jigsaw-puzzle.html", "destination": "/games/jigsaw-collections.html", "statusCode": 301 },
+    { "source": "/games", "destination": "/all-games/", "statusCode": 301 },
+    { "source": "/games/", "destination": "/all-games/", "statusCode": 301 },
+    { "source": "/games/:slug([a-z0-9-]+)", "destination": "/games/:slug.html", "statusCode": 301 },
+    { "source": "/games/:slug([a-z0-9-]+)/", "destination": "/games/:slug.html", "statusCode": 301 }
   ],
   "rewrites": [
     {

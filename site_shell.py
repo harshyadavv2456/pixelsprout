@@ -104,6 +104,7 @@ GENRE_ICONS = {
     "Board": "g-board", "Trivia": "g-brain", "Brain": "g-brain", "Math": "g-brain",
     "Animal": "g-animal", "Dinosaur": "g-animal",
     "Simulation": "layers", "Drawing": "g-default",
+    ".io": "g-multi", "Snake": "g-animal", "Solitaire": "g-board", "Tower Defense": "g-strategy", "Bubble Shooter": "g-puzzle", "Parking": "g-car",
 }
 
 DOT_COLORS = ["#8BD46A", "#E3C46B", "#E58FA8", "#7FB6E6", "#B59CE6", "#6FD0C5", "#E89F6B", "#A7B0BE"]

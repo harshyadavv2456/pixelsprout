@@ -1,10 +1,9 @@
 name: SEO autopilot auto-merge
 
-# When the SEO autopilot routine pushes to claude/seo-autopilot, verify the SEO
-# health check has no CRITICAL failures, then merge into main (Vercel deploys main).
+# Merges claude/seo-autopilot into main after the health check. Manual only since 27 Dec 2026:
+# every push to main is a paid deploy and the limit is one a day, so the daily run (seo/PLAYBOOK.md)
+# picks up anything waiting on claude/seo-autopilot and ships it inside its own single push.
 on:
-  push:
-    branches: [claude/seo-autopilot]
   workflow_dispatch:
 
 permissions:

@@ -151,10 +151,13 @@ def game_jsonld(game):
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{DOMAIN}/"},
-            {"@type": "ListItem", "position": 2, "name": game["category"], "item": f"{DOMAIN}/games/{game['slug']}.html"},
-            {"@type": "ListItem", "position": 3, "name": game["title"], "item": f"{DOMAIN}/games/{game['slug']}.html"},
         ],
     }
+    # Level 2 is the genre page. Games whose genre has no page go straight from Home to the game.
+    trail = [(S.pretty_genre(game["category"]), S.category_url(game["category"])), (game["title"], f"/games/{game['slug']}.html")]
+    crumb["itemListElement"] += [
+        {"@type": "ListItem", "position": i, "name": n, "item": DOMAIN + u}
+        for i, (n, u) in enumerate([t for t in trail if t[1]], 2)]
     return [json.dumps(schema), json.dumps(crumb)]
 
 
@@ -162,11 +165,12 @@ def new_game_fields(game):
     """Fields for a brand-new game coming from a provider feed."""
     title = game["title"]
     desc_text = text(game.get("description", ""))
+    import game_meta
     return {
         "slug": game["slug"],
         "title": title,
-        "title_tag": f"{esc(title)} — Pixelsprout",
-        "meta_desc": esc(f"Play {title} free online, no download needed."),
+        "title_tag": esc(game_meta.title_tag(game["slug"], title)),
+        "meta_desc": esc(game_meta.meta_description(title, desc_text)),
         "category": game["category"],
         "embed_url": EMBED_URL_OVERRIDE.get(game["slug"], game["embed_url"]),
         "thumbnail": game.get("thumbnail", ""),
@@ -1912,6 +1916,10 @@ genre_copy.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
 import hub_copy_20261210 as _hub1210
 _hub1210.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
 
+# 27 Dec 2026: 18 more genre hubs and the theme hubs (theme_hubs.py).
+import genre_copy_20261227 as _hub1227
+_hub1227.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
+
 
 def _category_guide_link(category):
     if category not in CATEGORY_GUIDE_LINK:
@@ -2004,6 +2012,8 @@ def render_category_page(category, games, all_categories, total_games=None, newn
     else:
         title = f"{category} Games - Free Online, No Download | Pixelsprout"
         description = f"Play {count} free {category.lower()} games online at Pixelsprout. No downloads, no accounts - instant browser play."
+    if category in _hub1227.META:
+        description = _hub1227.META[category].replace("{count}", str(count))
     breadcrumb_schema = json.dumps({
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -2023,11 +2033,11 @@ def render_category_page(category, games, all_categories, total_games=None, newn
         f'<meta property="og:image" content="{DOMAIN}/assets/og-banner.jpg">',
     ])
     jsonld_list = [breadcrumb_schema, itemlist_schema, faq_schema]
-    if category == "Horror" or category in genre_copy.GENRE_INTRO or category in _hub1210.LAST_UPDATED:
+    if category == "Horror" or category in genre_copy.GENRE_INTRO or category in _hub1210.LAST_UPDATED or category in _hub1227.INTRO:
         jsonld_list.insert(0, json.dumps({
             "@context": "https://schema.org", "@type": "CollectionPage",
             "name": f"{label} games on Pixelsprout", "url": canonical_url,
-            "dateModified": "2026-12-10" if category in _hub1210.LAST_UPDATED else "2026-12-02" if category == "Horror" else genre_copy.UPDATED, "description": description,
+            "dateModified": _hub1227.UPDATED if category in _hub1227.INTRO else "2026-12-10" if category in _hub1210.LAST_UPDATED else "2026-12-02" if category == "Horror" else genre_copy.UPDATED, "description": description,
         }))
     head = S.head(esc(title), esc(description), canonical=canonical_url, meta_extra=og,
                   jsonld=jsonld_list,
@@ -2053,7 +2063,7 @@ def render_category_page(category, games, all_categories, total_games=None, newn
 <p class="eyebrow"><span class="dot" style="--dot:{S.genre_color(category)}"></span> Genre</p>
 <h1 class="page-title">{esc("Play Horror Games Free Online — No Download" if category == "Horror" else f"{label} games")}</h1>
 <p class="page-lede">{esc("Play free horror games online in your browser on Pixelsprout — no download and no account. Short stealth escapes, creepy point-and-click mysteries and horror shooters load in the tab. Built for mouse and keyboard; touch play has not been tested for every title." if category == "Horror" else category_intro(category, count))}</p>
-{('<p class="last-updated">Last updated: ' + _hub1210.LAST_UPDATED[category] + '</p>' if category in _hub1210.LAST_UPDATED else '<p class="last-updated">Last updated: 2 Dec 2026</p>' if category == "Horror" else '<p class="last-updated">Last updated: 6 Dec 2026</p>' if category in genre_copy.GENRE_INTRO else '')}
+{f'<p class="last-updated">Last updated: {_hub1227.UPDATED_TEXT}</p>' if category in _hub1227.INTRO else ('<p class="last-updated">Last updated: ' + _hub1210.LAST_UPDATED[category] + '</p>' if category in _hub1210.LAST_UPDATED else '<p class="last-updated">Last updated: 2 Dec 2026</p>' if category == "Horror" else '<p class="last-updated">Last updated: 6 Dec 2026</p>' if category in genre_copy.GENRE_INTRO else '')}
 {_category_guide_link(category)}{CATEGORY_PLAY_NOW.get(category, "")}</header>
 {CATEGORY_INTRO_HTML.get(category, "")}<div class="catalog-bar" data-catalog-bar>
 <label class="field"><span class="visually-hidden">Filter {esc(label)} games</span>{S.icon('search')}<input type="search" data-catalog-filter placeholder="Filter {count} {esc(label.lower())} games" autocomplete="off"></label>
@@ -2129,6 +2139,10 @@ def render_home(catalog, featured, popular_ranked, today=None):
         url = S.category_url(cat)
         if url and len(games) >= 3:
             genre_pages.append((cat, len(games), url))
+    import theme_hubs  # theme hubs (.io, snake, solitaire ...) count every game that fits, not one catalog category
+    theme_urls = {f"/{folder}/": name for name, (folder, *_rest) in theme_hubs.HUBS.items() if S.category_url(name)}
+    genre_pages = [x for x in genre_pages if x[2] not in theme_urls]
+    genre_pages += [(name, len(theme_hubs.members(name, catalog)), url) for url, name in theme_urls.items()]
     genre_pages.sort(key=lambda x: -x[1])
 
     pick, hero_game = _featured_pick(featured, by_slug, today)

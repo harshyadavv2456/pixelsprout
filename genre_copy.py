@@ -61,7 +61,8 @@ GENRE_INTRO = {
         f"({g('tower-defense-the-last-realm','Tower Defense - The Last Realm')}, {g('defend-the-castle','Defend the Castle')}, {g('base-defense','Base Defense')}, "
         f"{g('cursed-treasure-2','Cursed Treasure 2')}), <strong>building and management</strong> ({g('city-building','City Building')}, {g('kiddie-farmers','Kiddie Farmers')}, "
         f"{g('my-auto-service','My Auto Service')}), <strong>idle strategy</strong> ({g('idle-robots','Idle Robots')}, {g('idle-destroyer','Idle Destroyer')}) and "
-        f"<strong>army and war games</strong> ({g('knight-wars','Knight Wars')}, {g('star-battles','Star Battles')})."]),
+        f"<strong>army and war games</strong> ({g('knight-wars','Knight Wars')}, {g('star-battles','Star Battles')}).",
+        'Every tower defense title is on one page: <a href="/tower-defense/">tower defense games</a>.']),
     "Shooting": intro("Free shooting games in your browser", [
         "Shooting games on Pixelsprout run from quick target practice to long defense runs. By title you can start with "
         f"<strong>zombie shooters</strong> ({g('kill-the-zombies-game','Kill the Zombies Game')}, {g('zombie-fortress','Zombie Fortress')}, {g('boomer-zombie','Boomer Zombie')}), "
@@ -86,7 +87,7 @@ GENRE_INTRO = {
         f"<strong>mahjong</strong> ({g('mahjong-mania','Mahjong Mania')}), <strong>dice and race games</strong> ({g('ludo-king-dice-club','Ludo King Dice Club')}, {g('ludo','Ludo')}), "
         f"<strong>dominoes</strong> ({g('domino-legend','Domino legend')}, {g('domino-block','Domino Block')}) and <strong>strategy classics</strong> "
         f"({g('chess-challenges','Chess Challenges')}, {g('double-checkers','Double Checkers')}, {g('classic-backgammon','Classic Backgammon')}, {g('noob-reversi','Noob Reversi')}, {g('noob-gomoku','Noob Gomoku')}). "
-        'Want a friend to join? See <a href="/two-player/">two-player games</a>.']),
+        'For card games you play alone, open <a href="/solitaire/">solitaire games</a>. Want a friend to join? See <a href="/two-player/">two-player games</a>.']),
     "Soccer": intro("Free soccer games in your browser", [
         "Soccer here is mostly quick-match and skill-shot games. By title the shelf includes "
         f"<strong>penalties and free kicks</strong> ({g('shoot-up-penalty-kicks','Shoot Up Penalty Kicks')}, {g('penalty-challenge','Penalty Challenge')}, "

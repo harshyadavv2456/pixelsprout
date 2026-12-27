@@ -1,0 +1,11 @@
+# Repo-only files: tools, notes and logs. They are not part of the site, so do not upload or serve them.
+.claude
+.github
+content-engine
+legacy-scripts
+supabase
+seo
+*.py
+*.bat
+*.md
+catalog-quality-report.txt
