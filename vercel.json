@@ -1,38 +1,215 @@
 {
   "git": {
-    "deploymentEnabled": { "main": true, "*": false, "*/**": false }
+    "deploymentEnabled": {
+      "main": true,
+      "*": false,
+      "*/**": false
+    }
   },
   "headers": [
-    { "source": "/(.*)\\.(css|js)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] },
-    { "source": "/(.*)\\.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] },
-    { "source": "/assets/(.*)\\.(webp|png|jpg|ico)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
-    { "source": "/assets/(.*)\\.svg", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] },
-    { "source": "/(favicon.ico|favicon-16x16.png|favicon-32x32.png|apple-touch-icon.png|og-banner.jpg)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
-    { "source": "/assets/fonts/(.*)\\.woff2", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
-    { "source": "/assets/home-below.html", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] }
+    {
+      "source": "/(.*)\\.(css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)\\.(webp|png|jpg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)\\.svg",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(favicon.ico|favicon-16x16.png|favicon-32x32.png|apple-touch-icon.png|og-banner.jpg)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)\\.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/home-below.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/guides/:slug((?!(?:2048-beginner-guide|2048-controls|2048-cube-run-beginner-guide|2048-cube-run-controls|2048-cube-run-faq|2048-cube-run-tips|2048-faq|2048-tips|angry-sharks-beginner-guide|angry-sharks-controls|angry-sharks-faq|angry-sharks-tips|astro-digger-beginner-guide|astro-digger-controls|astro-digger-faq|astro-digger-tips|awesome-duck-beginner-guide|awesome-duck-controls|awesome-duck-faq|awesome-duck-tips|baba-is-you-beginner-guide|baba-is-you-controls|baba-is-you-faq|baba-is-you-tips|battalion-commander-2-beginner-guide|battalion-commander-2-controls|battalion-commander-2-faq|battalion-commander-2-tips|bear-adventure-online-game-beginner-guide|bear-adventure-online-game-controls|bear-adventure-online-game-faq|bear-adventure-online-game-tips|billiards-beginner-guide|billiards-controls|billiards-faq|billiards-tips|bobb-s-world-beginner-guide|bobb-s-world-controls|bobb-s-world-faq|bobb-s-world-tips|books-tower-beginner-guide|books-tower-controls|books-tower-faq|books-tower-tips|bubble-up-endless-beginner-guide|bubble-up-endless-controls|bubble-up-endless-faq|bubble-up-endless-tips|cairnfall-faq|cinderwell-beginner-guide|cinderwell-faq|crazy-pizza-beginner-guide|crazy-pizza-controls|crazy-pizza-faq|crazy-pizza-tips|dewdash-faq|dot-link-puzzle-connect-the-dots-beginner-guide|dot-link-puzzle-connect-the-dots-controls|dot-link-puzzle-connect-the-dots-faq|dot-link-puzzle-connect-the-dots-tips|galehook-faq|games-like-2048|games-like-2048-cube-run|games-like-among-us-online-free|games-like-angry-sharks|games-like-astro-digger|games-like-awesome-duck|games-like-baba-is-you|games-like-battalion-commander-2|games-like-bear-adventure-online-game|games-like-billiards|games-like-bobb-s-world|games-like-books-tower|games-like-brawl-stars-browser|games-like-bubble-up-endless|games-like-crazy-pizza|games-like-dot-link-puzzle-connect-the-dots|games-like-getting-over-it|games-like-getting-over-it-online-free|games-like-lumenstack|games-like-moonbloom|games-like-ninja-adventure|games-like-protect-my-dog|games-like-skateboard-challenge|games-like-slope-online-free|games-like-spellwright|games-like-star-hop-endless-galaxy|games-like-stickman-that-one-level|games-like-test-tubes-water-sort|games-like-the-house-2-online|games-like-toilet-rush-draw-to-pee|getting-over-it-beginner-guide|getting-over-it-controls|getting-over-it-faq|getting-over-it-tips|lanternspire-faq|lumenstack-beginner-guide|lumenstack-controls|lumenstack-faq|lumenstack-tips|moonbloom-beginner-guide|moonbloom-controls|moonbloom-faq|moonbloom-tips|nectarjar-faq|ninja-adventure-beginner-guide|ninja-adventure-controls|ninja-adventure-faq|ninja-adventure-tips|protect-my-dog-beginner-guide|protect-my-dog-controls|protect-my-dog-faq|protect-my-dog-tips|reedline-faq|riverstone-faq|skateboard-challenge-beginner-guide|skateboard-challenge-controls|skateboard-challenge-faq|skateboard-challenge-tips|spellwright-beginner-guide|spellwright-controls|spellwright-faq|spellwright-tips|star-hop-endless-galaxy-beginner-guide|star-hop-endless-galaxy-controls|star-hop-endless-galaxy-faq|star-hop-endless-galaxy-tips|stickman-that-one-level-beginner-guide|stickman-that-one-level-controls|stickman-that-one-level-faq|stickman-that-one-level-tips|test-tubes-water-sort-beginner-guide|test-tubes-water-sort-controls|test-tubes-water-sort-faq|test-tubes-water-sort-tips|toilet-rush-draw-to-pee-beginner-guide|toilet-rush-draw-to-pee-controls|toilet-rush-draw-to-pee-faq|toilet-rush-draw-to-pee-tips|vinehook-faq)/?$)[^/]+-(?:tips|controls|beginner-guide|faq)/?)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/guides/:slug((?!(?:2048-beginner-guide|2048-controls|2048-cube-run-beginner-guide|2048-cube-run-controls|2048-cube-run-faq|2048-cube-run-tips|2048-faq|2048-tips|angry-sharks-beginner-guide|angry-sharks-controls|angry-sharks-faq|angry-sharks-tips|astro-digger-beginner-guide|astro-digger-controls|astro-digger-faq|astro-digger-tips|awesome-duck-beginner-guide|awesome-duck-controls|awesome-duck-faq|awesome-duck-tips|baba-is-you-beginner-guide|baba-is-you-controls|baba-is-you-faq|baba-is-you-tips|battalion-commander-2-beginner-guide|battalion-commander-2-controls|battalion-commander-2-faq|battalion-commander-2-tips|bear-adventure-online-game-beginner-guide|bear-adventure-online-game-controls|bear-adventure-online-game-faq|bear-adventure-online-game-tips|billiards-beginner-guide|billiards-controls|billiards-faq|billiards-tips|bobb-s-world-beginner-guide|bobb-s-world-controls|bobb-s-world-faq|bobb-s-world-tips|books-tower-beginner-guide|books-tower-controls|books-tower-faq|books-tower-tips|bubble-up-endless-beginner-guide|bubble-up-endless-controls|bubble-up-endless-faq|bubble-up-endless-tips|cairnfall-faq|cinderwell-beginner-guide|cinderwell-faq|crazy-pizza-beginner-guide|crazy-pizza-controls|crazy-pizza-faq|crazy-pizza-tips|dewdash-faq|dot-link-puzzle-connect-the-dots-beginner-guide|dot-link-puzzle-connect-the-dots-controls|dot-link-puzzle-connect-the-dots-faq|dot-link-puzzle-connect-the-dots-tips|galehook-faq|games-like-2048|games-like-2048-cube-run|games-like-among-us-online-free|games-like-angry-sharks|games-like-astro-digger|games-like-awesome-duck|games-like-baba-is-you|games-like-battalion-commander-2|games-like-bear-adventure-online-game|games-like-billiards|games-like-bobb-s-world|games-like-books-tower|games-like-brawl-stars-browser|games-like-bubble-up-endless|games-like-crazy-pizza|games-like-dot-link-puzzle-connect-the-dots|games-like-getting-over-it|games-like-getting-over-it-online-free|games-like-lumenstack|games-like-moonbloom|games-like-ninja-adventure|games-like-protect-my-dog|games-like-skateboard-challenge|games-like-slope-online-free|games-like-spellwright|games-like-star-hop-endless-galaxy|games-like-stickman-that-one-level|games-like-test-tubes-water-sort|games-like-the-house-2-online|games-like-toilet-rush-draw-to-pee|getting-over-it-beginner-guide|getting-over-it-controls|getting-over-it-faq|getting-over-it-tips|lanternspire-faq|lumenstack-beginner-guide|lumenstack-controls|lumenstack-faq|lumenstack-tips|moonbloom-beginner-guide|moonbloom-controls|moonbloom-faq|moonbloom-tips|nectarjar-faq|ninja-adventure-beginner-guide|ninja-adventure-controls|ninja-adventure-faq|ninja-adventure-tips|protect-my-dog-beginner-guide|protect-my-dog-controls|protect-my-dog-faq|protect-my-dog-tips|reedline-faq|riverstone-faq|skateboard-challenge-beginner-guide|skateboard-challenge-controls|skateboard-challenge-faq|skateboard-challenge-tips|spellwright-beginner-guide|spellwright-controls|spellwright-faq|spellwright-tips|star-hop-endless-galaxy-beginner-guide|star-hop-endless-galaxy-controls|star-hop-endless-galaxy-faq|star-hop-endless-galaxy-tips|stickman-that-one-level-beginner-guide|stickman-that-one-level-controls|stickman-that-one-level-faq|stickman-that-one-level-tips|test-tubes-water-sort-beginner-guide|test-tubes-water-sort-controls|test-tubes-water-sort-faq|test-tubes-water-sort-tips|toilet-rush-draw-to-pee-beginner-guide|toilet-rush-draw-to-pee-controls|toilet-rush-draw-to-pee-faq|toilet-rush-draw-to-pee-tips|vinehook-faq)/?$)games-like-[^/]+/?)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    }
   ],
   "redirects": [
-    { "source": "/guides/games-like-getting-over-it", "destination": "/guides/games-like-getting-over-it-online-free/", "statusCode": 301 },
-    { "source": "/guides/games-like-getting-over-it/", "destination": "/guides/games-like-getting-over-it-online-free/", "statusCode": 301 },
-    { "source": "/guides/games-like-getting-over-it/index.html", "destination": "/guides/games-like-getting-over-it-online-free/", "statusCode": 301 },
-    { "source": "/ice-cream-fever", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
-    { "source": "/ice-cream-fever/", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
-    { "source": "/games/ice-cream-fever.html", "destination": "/games/ice-cream-fever-cooking-game.html", "statusCode": 301 },
-    { "source": "/games/jigsaw-puzzle.html", "destination": "/games/jigsaw-collections.html", "statusCode": 301 },
-    { "source": "/games", "destination": "/all-games/", "statusCode": 301 },
-    { "source": "/games/", "destination": "/all-games/", "statusCode": 301 },
-    { "source": "/games/:slug([a-z0-9-]+)", "destination": "/games/:slug.html", "statusCode": 301 },
-    { "source": "/games/:slug([a-z0-9-]+)/", "destination": "/games/:slug.html", "statusCode": 301 }
+    {
+      "source": "/guides/games-like-getting-over-it",
+      "destination": "/guides/games-like-getting-over-it-online-free/",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides/games-like-getting-over-it/",
+      "destination": "/guides/games-like-getting-over-it-online-free/",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides/games-like-getting-over-it/index.html",
+      "destination": "/guides/games-like-getting-over-it-online-free/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ice-cream-fever",
+      "destination": "/games/ice-cream-fever-cooking-game.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/ice-cream-fever/",
+      "destination": "/games/ice-cream-fever-cooking-game.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/games/ice-cream-fever.html",
+      "destination": "/games/ice-cream-fever-cooking-game.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/games/jigsaw-puzzle.html",
+      "destination": "/games/jigsaw-collections.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/games",
+      "destination": "/all-games/",
+      "statusCode": 301
+    },
+    {
+      "source": "/games/",
+      "destination": "/all-games/",
+      "statusCode": 301
+    },
+    {
+      "source": "/games/:slug([a-z0-9-]+)",
+      "destination": "/games/:slug.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/games/:slug([a-z0-9-]+)/",
+      "destination": "/games/:slug.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/shooter",
+      "destination": "/shooting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shooter/",
+      "destination": "/shooting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shooter/index.html",
+      "destination": "/shooting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hyper-casual",
+      "destination": "/hypercasual/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hyper-casual/",
+      "destination": "/hypercasual/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hyper-casual/index.html",
+      "destination": "/hypercasual/",
+      "statusCode": 301
+    },
+    {
+      "source": "/games-for-girls",
+      "destination": "/girls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/games-for-girls/",
+      "destination": "/girls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/games-for-girls/index.html",
+      "destination": "/girls/",
+      "statusCode": 301
+    }
   ],
   "rewrites": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "gifts.playpixelsprout.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "gifts.playpixelsprout.com"
+        }
+      ],
       "destination": "/gift-file/"
     },
     {
       "source": "/((?!api/).*)",
-      "has": [{ "type": "host", "value": "gifts.playpixelsprout.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "gifts.playpixelsprout.com"
+        }
+      ],
       "destination": "/gift-file/$1"
     }
   ]

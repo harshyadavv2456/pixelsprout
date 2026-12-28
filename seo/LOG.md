@@ -8,6 +8,12 @@ Older history: `../SEO-AUTOPILOT-LOG.md` and the `growth-memory` branch (EXP-000
   That is about half of everything in the sitemap. Guides for the 25 games rewritten from real play, originals and hand-written guides are not in that count. Recommended: noindex the 5,294, keep them live, and bring a game's guides back when rewritten from play. One command does it: `seo/noindex_template_guides.py`. Not done; waiting for a yes.
 - Merge the three duplicate genre pages (shooter, hyper-casual, games-for-girls).
 
+## 2026-12-28: template guides noindexed, duplicate genres merged (owner-approved 27 Dec)
+| ID | Change | Expected effect | Compare | Review | Result |
+|---|---|---|---|---|---|
+| EXP-104 | X-Robots-Tag noindex,follow header (vercel.json) on 5,294 template guides; 140 locked/hand-written guides exempt by name; URLs added to content-engine/noindex-guides.json and removed from sitemap.xml (10,712 -> 5,415 URLs) | Google stops spending crawl/index on name+category template pages; quality signal of the indexed set rises | Indexed-page count and genre/guide impressions before vs after | 2027-01-25 | |
+| EXP-105 | 301 merges: /shooter/ -> /shooting/, /hyper-casual/ -> /hypercasual/, /games-for-girls/ -> /girls/; duplicate URLs out of sitemap | One canonical genre page per topic instead of two competing | Genre page impressions before vs after | 2027-01-25 | |
+
 ## 2026-12-27: first round
 | ID | Change | Expected effect | Compare | Review | Result |
 |---|---|---|---|---|---|
