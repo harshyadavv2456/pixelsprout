@@ -2,7 +2,7 @@
 (there are 12 "Escape" games by category but many more by theme). Added 27 Dec 2026.
 
 Each hub lists games whose TITLE (or, where noted, provider description) matches the theme, minus a hand-kept
-exclude list. Copy lives in genre_copy_20261227.py. A new hub needs a distinct search intent, 12+ games that
+exclude list. Copy lives in genre_copy_20261227.py and genre_copy_20261229.py. A new hub needs a distinct search intent, 12+ games that
 really fit (read the list!) and its own hand-written copy.
 
   python3 theme_hubs.py            # rebuild every theme hub + make sure it is in sitemap.xml
@@ -29,9 +29,12 @@ HUBS = {
     "Bubble Shooter": ("bubble-shooter", r"bubble shooter|puzzlebubble|alien bubbles|bubble pop|bubbles pop|shooter bubble", r"bubble[- ]shoot", set()),
     "Parking": ("parking", r"\bpark(ing|ings)\b|\bpark the cars|car park|unpark|busparking|drive and park", None,
                 {"spiderlox-theme-park-battle", "adventure-park-master"}),
+    # 29 Dec 2026: /escape/ listed only the 12-game category; 57 titles are escape games.
+    # Excluded: a classic Snake game and one where you play the killer, not the escapee.
+    "Escape": ("escape", r"\bescape\b|escaping", None, {"snake-escape", "killer-escape-huggy"}),
 }
 # Catalog categories that belong to a hub in full.
-CATEGORIES = {".io": {"Io", ".Io"}, "Snake": {"Snake", "Worm"}, "Solitaire": {"Solitaire"}, "Bubble Shooter": {"Bubble-Shooter"}, "Parking": {"Parking"}}
+CATEGORIES = {".io": {"Io", ".Io"}, "Snake": {"Snake", "Worm"}, "Solitaire": {"Solitaire"}, "Bubble Shooter": {"Bubble-Shooter"}, "Parking": {"Parking"}, "Escape": {"Escape"}}
 NAMES = {folder: name for name, (folder, *_ ) in HUBS.items()}
 
 

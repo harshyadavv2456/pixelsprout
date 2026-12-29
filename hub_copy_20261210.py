@@ -19,7 +19,8 @@ INTRO = {
         f"<strong>creepy point-and-click mysteries</strong> ({g('the-house-2','The House 2')}, {g('exhibit-of-sorrows','Exhibit of Sorrows')}) and <strong>horror shooters</strong> "
         f"({g('horror-sniper-clown-ghost','Horror Sniper Clown Ghost')}). Some have jump scares, so they suit teens and adults. Tip: use headphones and full screen.",
         'Looking for something like Poppy Playtime? Poppy Playtime is a separate game and the version we had is no longer available; see <a href="/guides/scary-games-like-poppy-playtime-browser/">scary games like Poppy Playtime you can play in a browser</a>. '
-        f'For yellow-hallway escapes such as {g("boo-scared-escape-from-backrooms","Boo Scared? Escape from Backrooms")}, see <a href="/guides/free-backrooms-games-browser-no-download/">free Backrooms games in your browser</a>.']),
+        f'For yellow-hallway escapes such as {g("boo-scared-escape-from-backrooms","Boo Scared? Escape from Backrooms")}, see <a href="/guides/free-backrooms-games-browser-no-download/">free Backrooms games in your browser</a>. '
+        'All 58 escape games on the site, scary and not, are collected on the <a href="/escape/">escape games page</a>.']),
     "Cooking": _intro("Free cooking games in your browser", [
         "Cooking games on Pixelsprout are free, open in a browser tab and need no download or account. By title, the shelf includes "
         f"<strong>race-the-clock kitchens</strong> ({g('cooking-madness','Cooking Madness')}, {g('kitchen-king-rush','Kitchen King Rush')}, {g('cooking-fast-4-steak','Cooking Fast 4: Steak')}), "

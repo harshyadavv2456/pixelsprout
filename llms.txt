@@ -44,6 +44,7 @@ More than 5,000 free browser games, no download.
 - Animal games (80): https://www.playpixelsprout.com/animal/
 - Strategy games (71): https://www.playpixelsprout.com/strategy/
 - .io games (60): https://www.playpixelsprout.com/io/
+- Escape games (58): https://www.playpixelsprout.com/escape/
 - Ball games (57): https://www.playpixelsprout.com/ball/
 - Fun games (57): https://www.playpixelsprout.com/fun/
 - Board games (52): https://www.playpixelsprout.com/board/
@@ -83,7 +84,6 @@ More than 5,000 free browser games, no download.
 - Music games (14): https://www.playpixelsprout.com/music/
 - Trivia games (14): https://www.playpixelsprout.com/trivia/
 - Addictive games (13): https://www.playpixelsprout.com/addictive/
-- Escape games (12): https://www.playpixelsprout.com/escape/
 - Solitaire games (12): https://www.playpixelsprout.com/solitaire/
 <!-- genres:end -->
 

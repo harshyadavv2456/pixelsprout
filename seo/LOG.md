@@ -4,9 +4,12 @@ Newest first. One entry per push: what changed, why, how we will know, review da
 Older history: `../SEO-AUTOPILOT-LOG.md` and the `growth-memory` branch (EXP-000, EXP-001; both are past their review date and need the private data to judge).
 
 ## Open decisions (owner)
-- **Template guides.** 5,294 indexable guides (tips, controls, beginner guide, FAQ, games like X) for about 1,080 games came from a model that knew only each game's name and category.
-  That is about half of everything in the sitemap. Guides for the 25 games rewritten from real play, originals and hand-written guides are not in that count. Recommended: noindex the 5,294, keep them live, and bring a game's guides back when rewritten from play. One command does it: `seo/noindex_template_guides.py`. Not done; waiting for a yes.
-- Merge the three duplicate genre pages (shooter, hyper-casual, games-for-girls).
+- None. Template-guide noindex and duplicate-genre merges were approved 27 Dec and shipped 28 Dec (EXP-104, EXP-105).
+
+## 2026-12-29: escape theme hub
+| ID | Change | Expected effect | Compare | Review | Result |
+|---|---|---|---|---|---|
+| EXP-106 | /escape/ rebuilt as a theme hub (theme_hubs.py + genre_copy_20261229.py): 12 category games -> 58 escape titles from across the catalog, hand-written intro splitting locked-room, prison, horror and outrun-the-danger, FAQ, meta description; llms.txt count updated; /horror/ now links to it | A page that can answer "escape room games browser free" and "best free escape games online" instead of a 12-game grid with generic copy | /escape/ impressions and visits before vs after; untouched genre pages as control | 2027-01-26 | |
 
 ## 2026-12-28: template guides noindexed, duplicate genres merged (owner-approved 27 Dec)
 | ID | Change | Expected effect | Compare | Review | Result |

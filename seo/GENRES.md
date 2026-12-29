@@ -12,7 +12,7 @@ needs two things: a page that is clearly better than a bare grid, and one or two
 | 1 | /horror/ | free horror games no download browser; point and click horror games free | horror games | Fresh play notes; it is the proven ChatGPT page | 10 Dec |
 | 2 | /two-player/ | 2 player games same keyboard co-op; games like Fireboy and Watergirl | 2 player games | List the keys for each top game, checked in the game | 27 Dec |
 | 3 | /io/ | io games no download not blocked by sign-up; io games against bots | io games | Say which have real opponents, once checked | 27 Dec |
-| 4 | /escape/ | escape room games browser free | escape games | Turn into a theme page: 60+ titles fit, the page lists 12 | - |
+| 4 | /escape/ | escape room games browser free | escape games | Done 29 Dec: theme hub, 58 games, four kinds split in the intro | 29 Dec |
 | 5 | /solitaire/ | is spider solitaire winnable; klondike draw 1 free online | solitaire | Add mahjong solitaire section (11 games) | 27 Dec |
 | 6 | /snake/ | snake game classic no download; worm games like slither | snake game | Say which wrap at the walls, once checked | 27 Dec |
 | 7 | /tower-defense/ | tower defense games browser free no download | tower defense games | Tips block from checked play | 27 Dec |
@@ -38,7 +38,7 @@ needs two things: a page that is clearly better than a bare grid, and one or two
 | 27 | /girls/ /casual/ /hypercasual/ /animal/ | dress up games free; cat games online | hard | Dress-up theme page | 27 Dec |
 | 28 | /strategy/ /basketball/ /dinosaur/ /monster/ /music/ /drawing/ /trivia/ /retro/ /2048/ | one question each | mixed | No hand-written copy yet except strategy | - |
 
-Theme pages worth making later (titles in the catalog, 27 Dec): escape 63, merge 61, idle and tycoon 51, fishing 40, bike and motorbike 25, basketball 21, dress-up 18, pool and billiards 17, mahjong 11.
+Theme pages worth making later (titles in the catalog, 27 Dec): merge 61, idle and tycoon 51, fishing 40, bike and motorbike 25, basketball 21, dress-up 18, pool and billiards 17, mahjong 11.
 Read the matched list before building one; a word in a title is not proof that the game fits.
 
 ## Ten questions to check in AI answers each Sunday
