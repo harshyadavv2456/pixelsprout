@@ -52,6 +52,7 @@ More than 5,000 free browser games, no download.
 - Platformer games (52): https://www.playpixelsprout.com/platformer/
 - Fighting games (51): https://www.playpixelsprout.com/fighting/
 - Simulation games (47): https://www.playpixelsprout.com/simulation/
+- Merge games (46): https://www.playpixelsprout.com/merge/
 - Multiplayer games (46): https://www.playpixelsprout.com/multiplayer/
 - Runner games (43): https://www.playpixelsprout.com/runner/
 - Snake games (42): https://www.playpixelsprout.com/snake/

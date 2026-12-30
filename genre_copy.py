@@ -28,7 +28,8 @@ GENRE_INTRO = {
         f"{g('coin-merge-machine','Coin Merge Machine')}), <strong>falling-block games</strong> ("
         f"{g('blocks-puzzle','Blocks Puzzle')}), <strong>line and connect puzzles</strong> ({g('draw-to-home-draw-the-line','Draw to Home - Draw the Line')}, "
         f"{g('dot-link-puzzle-connect-the-dots','Dot Link Puzzle - Connect the Dots')}), <strong>sorting puzzles</strong> ({g('happy-color-sort-puzzle','Happy Color Sort Puzzle')}) "
-        f"and logic classics such as {g('explainable-minesweeper','Explainable Minesweeper')} and {g('dungeon-chess','Dungeon Chess')}."]),
+        f"and logic classics such as {g('explainable-minesweeper','Explainable Minesweeper')} and {g('dungeon-chess','Dungeon Chess')}. "
+        'All the merge titles from across the catalog are collected on the <a href="/merge/">merge games</a> page.']),
     "Arcade": intro("Free arcade games in your browser", [
         "Arcade games are built for short sessions and quick restarts. Going by their titles, Pixelsprout's arcade shelf mixes "
         f"<strong>one-tap flyers and droppers</strong> ({g('flying-bat','Flying Bat')}, {g('flying-triangle','Flying Triangle')}, {g('cat-drop','Cat Drop')}), "

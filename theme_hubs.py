@@ -32,6 +32,8 @@ HUBS = {
     # 29 Dec 2026: /escape/ listed only the 12-game category; 57 titles are escape games.
     # Excluded: a classic Snake game and one where you play the killer, not the escapee.
     "Escape": ("escape", r"\bescape\b|escaping", None, {"snake-escape", "killer-escape-huggy"}),
+    # 30 Dec 2026: 46 titles are merge games, spread over Puzzle/2048/Arcade/etc.
+    "Merge": ("merge", r"\bmerge\b", None, set()),
 }
 # Catalog categories that belong to a hub in full.
 CATEGORIES = {".io": {"Io", ".Io"}, "Snake": {"Snake", "Worm"}, "Solitaire": {"Solitaire"}, "Bubble Shooter": {"Bubble-Shooter"}, "Parking": {"Parking"}, "Escape": {"Escape"}}

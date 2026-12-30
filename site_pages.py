@@ -1924,6 +1924,10 @@ _hub1227.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
 import genre_copy_20261229 as _hub1229
 _hub1229.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
 
+# 30 Dec 2026: Merge theme hub copy (theme_hubs.py).
+import genre_copy_20261230 as _hub1230
+_hub1230.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
+
 
 def _category_guide_link(category):
     if category not in CATEGORY_GUIDE_LINK:
@@ -2016,7 +2020,9 @@ def render_category_page(category, games, all_categories, total_games=None, newn
     else:
         title = f"{category} Games - Free Online, No Download | Pixelsprout"
         description = f"Play {count} free {category.lower()} games online at Pixelsprout. No downloads, no accounts - instant browser play."
-    if category in _hub1229.META:
+    if category in _hub1230.META:
+        description = _hub1230.META[category].replace("{count}", str(count))
+    elif category in _hub1229.META:
         description = _hub1229.META[category].replace("{count}", str(count))
     elif category in _hub1227.META:
         description = _hub1227.META[category].replace("{count}", str(count))

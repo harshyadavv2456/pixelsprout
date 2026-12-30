@@ -6,6 +6,11 @@ Older history: `../SEO-AUTOPILOT-LOG.md` and the `growth-memory` branch (EXP-000
 ## Open decisions (owner)
 - None. Template-guide noindex and duplicate-genre merges were approved 27 Dec and shipped 28 Dec (EXP-104, EXP-105).
 
+## 2026-12-30: merge theme hub
+| ID | Change | Expected effect | Compare | Review | Result |
+|---|---|---|---|---|---|
+| EXP-107 | New /merge/ theme hub (theme_hubs.py + genre_copy_20261230.py): 46 merge titles from across the catalog, hand-written intro splitting fruit-drop, 2048 number/cube, army/battle and idle merges, FAQ, meta description; added to sitemap + llms.txt; /puzzle/ now links to it | A page that can answer "merge games free online" and "fruit merge game browser" instead of no page at all | /merge/ impressions and visits from zero; untouched genre pages as control | 2027-01-27 | |
+
 ## 2026-12-29: escape theme hub
 | ID | Change | Expected effect | Compare | Review | Result |
 |---|---|---|---|---|---|

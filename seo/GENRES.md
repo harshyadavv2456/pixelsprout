@@ -16,7 +16,7 @@ needs two things: a page that is clearly better than a bare grid, and one or two
 | 5 | /solitaire/ | is spider solitaire winnable; klondike draw 1 free online | solitaire | Add mahjong solitaire section (11 games) | 27 Dec |
 | 6 | /snake/ | snake game classic no download; worm games like slither | snake game | Say which wrap at the walls, once checked | 27 Dec |
 | 7 | /tower-defense/ | tower defense games browser free no download | tower defense games | Tips block from checked play | 27 Dec |
-| 8 | /puzzle/ | merge games free online; water sort puzzle free | puzzle games | Split merge games (60 titles) into a theme page | 6 Dec |
+| 8 | /puzzle/ | water sort puzzle free | puzzle games | Merge split out 30 Dec: /merge/ theme hub, 46 titles, four kinds split in the intro | 30 Dec |
 | 9 | /parking/ | car parking jam online; bus parking game browser | parking games | - | 27 Dec |
 | 10 | /racing/ | drift games browser free; hill climb games online | racing games | Copy refresh with descriptions | 6 Dec |
 | 11 | /shooting/ | zombie shooting games browser | shooting games | Resolve the /shooter/ duplicate | 6 Dec |
@@ -38,7 +38,7 @@ needs two things: a page that is clearly better than a bare grid, and one or two
 | 27 | /girls/ /casual/ /hypercasual/ /animal/ | dress up games free; cat games online | hard | Dress-up theme page | 27 Dec |
 | 28 | /strategy/ /basketball/ /dinosaur/ /monster/ /music/ /drawing/ /trivia/ /retro/ /2048/ | one question each | mixed | No hand-written copy yet except strategy | - |
 
-Theme pages worth making later (titles in the catalog, 27 Dec): merge 61, idle and tycoon 51, fishing 40, bike and motorbike 25, basketball 21, dress-up 18, pool and billiards 17, mahjong 11.
+Theme pages worth making later (titles in the catalog, 27 Dec): idle and tycoon 51, fishing 40, bike and motorbike 25, basketball 21, dress-up 18, pool and billiards 17, mahjong 11. (Merge done 30 Dec: 46 titles.)
 Read the matched list before building one; a word in a title is not proof that the game fits.
 
 ## Ten questions to check in AI answers each Sunday
