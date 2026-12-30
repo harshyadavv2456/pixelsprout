@@ -29,3 +29,9 @@
 ## 2026-12-25
 - Measured: 0 critical, no new issues; autofix found 0 files to change; live sitemap 200.
 - Open: thin pages need verified per-game facts; Search Console data not connected.
+
+## 2026-12-26 .. 2026-12-30 (5 queued runs handled together)
+- Found: a separate "SEO daily" automation on main noindexed 5,294 template guides via X-Robots-Tag in vercel.json and trimmed sitemap.xml to 5,416 URLs, added genre pages and theme hubs. Live sitemap 200, 0 critical.
+- Fixed: check-seo-health.py and seo-autofix.py now understand header-based noindex (vercel.json), removing 5,295 false "missing from sitemap" warnings. True indexable thin pages: 2,225 (was reported 3,656).
+- Remaining: 1 long title, 1 long description, 1 redirected URL outside the sitemap (all intentional/minor).
+- Open: thin game pages need verified per-game facts; Search Console data not connected.

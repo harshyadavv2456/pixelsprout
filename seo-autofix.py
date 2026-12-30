@@ -14,6 +14,38 @@ SKIP = {".git", "node_modules", "api", "examples", "assets", ".github", ".claude
 BANNER = "https://www.playpixelsprout.com/assets/og-banner.jpg"
 
 
+def _header_noindex_rules():
+    """Compile vercel.json X-Robots-Tag noindex header rules into regexes."""
+    try:
+        import json
+        v = json.load(open(os.path.join(ROOT, "vercel.json"), encoding="utf-8"))
+    except Exception:
+        return []
+    out = []
+    for h in v.get("headers", []):
+        if any(x.get("key", "").lower() == "x-robots-tag" and "noindex" in x.get("value", "").lower()
+               for x in h.get("headers", [])):
+            m = re.match(r"^(/[^:]*?):\w+(\(.*\))$", h["source"], re.S)
+            try:
+                pat = (re.escape(m.group(1)) + m.group(2)) if m else h["source"]
+                out.append(re.compile("^" + pat + "$"))
+            except re.error:
+                pass
+    return out
+
+
+_HDR_RULES = None
+
+
+def header_noindex(rel):
+    """True if vercel.json serves this page with X-Robots-Tag: noindex."""
+    global _HDR_RULES
+    if _HDR_RULES is None:
+        _HDR_RULES = _header_noindex_rules()
+    path = "/" + (rel[:-10] if rel.endswith("index.html") else rel)
+    return any(r.match(path) for r in _HDR_RULES)
+
+
 def pages():
     for d, ds, fs in os.walk(ROOT):
         ds[:] = [x for x in ds if x not in SKIP]
@@ -22,9 +54,9 @@ def pages():
                 yield os.path.join(d, f)
 
 
-def fix(s):
+def fix(s, rel=""):
     n = []
-    if re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', s, re.I) or "<head" not in s:
+    if re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', s, re.I) or "<head" not in s or (rel and header_noindex(rel)):
         return s, n
     m = re.search(r"<title[^>]*>(.*?)</title>", s, re.S | re.I)
     if m:
@@ -78,7 +110,7 @@ def main():
             s = open(p, encoding="utf-8").read()
         except Exception:
             continue
-        new, n = fix(s)
+        new, n = fix(s, os.path.relpath(p, ROOT).replace(os.sep, "/"))
         if n:
             open(p, "w", encoding="utf-8").write(new)
             files += 1
