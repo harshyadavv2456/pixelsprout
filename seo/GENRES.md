@@ -22,7 +22,7 @@ needs two things: a page that is clearly better than a bare grid, and one or two
 | 11 | /shooting/ | zombie shooting games browser | shooting games | Resolve the /shooter/ duplicate | 6 Dec |
 | 12 | /first-person-shooter/ | fps games browser no download | fps games | - | 27 Dec |
 | 13 | /multiplayer/ | browser games to play with friends no sign up | multiplayer games | Mark private-room games, once checked | 27 Dec |
-| 14 | /clicker/ | idle tycoon games browser | clicker games | Idle and tycoon theme page (50 titles) | 6 Dec |
+| 14 | /clicker/ | idle tycoon games browser | clicker games | Done 31 Dec: /idle-tycoon/ theme hub, 51 titles, four kinds split in the intro | 31 Dec |
 | 15 | /cooking/ | free cooking games no download | cooking games | - | 10 Dec |
 | 16 | /soccer/ | penalty shootout games online | soccer games | Proven ChatGPT page: refresh | 10 Dec |
 | 17 | /sports/ | cricket, pool, bowling, golf games browser | sports games | One sport a week | 6 Dec |
@@ -38,7 +38,7 @@ needs two things: a page that is clearly better than a bare grid, and one or two
 | 27 | /girls/ /casual/ /hypercasual/ /animal/ | dress up games free; cat games online | hard | Dress-up theme page | 27 Dec |
 | 28 | /strategy/ /basketball/ /dinosaur/ /monster/ /music/ /drawing/ /trivia/ /retro/ /2048/ | one question each | mixed | No hand-written copy yet except strategy | - |
 
-Theme pages worth making later (titles in the catalog, 27 Dec): idle and tycoon 51, fishing 40, bike and motorbike 25, basketball 21, dress-up 18, pool and billiards 17, mahjong 11. (Merge done 30 Dec: 46 titles.)
+Theme pages worth making later (titles in the catalog, 27 Dec): fishing 40, bike and motorbike 25, basketball 21, dress-up 18, pool and billiards 17, mahjong 11. (Merge done 30 Dec: 46 titles. Idle tycoon done 31 Dec: 51 titles.)
 Read the matched list before building one; a word in a title is not proof that the game fits.
 
 ## Ten questions to check in AI answers each Sunday

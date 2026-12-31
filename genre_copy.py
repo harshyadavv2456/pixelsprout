@@ -56,7 +56,8 @@ GENRE_INTRO = {
         f"<strong>idle tycoons</strong> ({g('cash-tycoon','Cash Tycoon')}, {g('idle-space-miner-tycoon','Idle Space Miner Tycoon')}), "
         f"<strong>evolve-and-collect clickers</strong> ({g('evolution-clicker','Evolution Clicker')}, {g('mini-dino-clicker','Mini Dino Clicker')}, {g('fish-clicker','Fish Clicker')}), "
         f"<strong>animal and food clickers</strong> ({g('dog-clicker','Dog Clicker')}, {g('icecream-clicker','IceCream Clicker')}) and "
-        f"<strong>whack and pop games</strong> ({g('sprunki-whack-a-mole','Sprunki Whack A Mole')}, {g('sprunki-pop-it','Sprunki Pop It')}). They suit a spare few minutes."]),
+        f"<strong>whack and pop games</strong> ({g('sprunki-whack-a-mole','Sprunki Whack A Mole')}, {g('sprunki-pop-it','Sprunki Pop It')}). They suit a spare few minutes.",
+        'All the idle and tycoon titles from across the catalog are collected on the <a href="/idle-tycoon/">idle tycoon games</a> page.']),
     "Strategy": intro("Free strategy games in your browser", [
         "Strategy games reward planning over reflexes. By title, this shelf leans toward <strong>tower defense</strong> "
         f"({g('tower-defense-the-last-realm','Tower Defense - The Last Realm')}, {g('defend-the-castle','Defend the Castle')}, {g('base-defense','Base Defense')}, "

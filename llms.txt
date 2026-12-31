@@ -51,6 +51,7 @@ More than 5,000 free browser games, no download.
 - Monster games (52): https://www.playpixelsprout.com/monster/
 - Platformer games (52): https://www.playpixelsprout.com/platformer/
 - Fighting games (51): https://www.playpixelsprout.com/fighting/
+- Idle Tycoon games (51): https://www.playpixelsprout.com/idle-tycoon/
 - Simulation games (47): https://www.playpixelsprout.com/simulation/
 - Merge games (46): https://www.playpixelsprout.com/merge/
 - Multiplayer games (46): https://www.playpixelsprout.com/multiplayer/

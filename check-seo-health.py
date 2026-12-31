@@ -17,6 +17,38 @@ SKIP_DIRS = {".git", "node_modules", "api", "examples", "assets", ".github", ".c
 NON_PAGES = re.compile(r"^(google[0-9a-f]+|yandex_[0-9a-f]+)\.html$")
 
 
+def _header_noindex_rules():
+    """Compile vercel.json X-Robots-Tag noindex header rules into regexes."""
+    try:
+        import json
+        v = json.load(open(os.path.join(ROOT, "vercel.json"), encoding="utf-8"))
+    except Exception:
+        return []
+    out = []
+    for h in v.get("headers", []):
+        if any(x.get("key", "").lower() == "x-robots-tag" and "noindex" in x.get("value", "").lower()
+               for x in h.get("headers", [])):
+            m = re.match(r"^(/[^:]*?):\w+(\(.*\))$", h["source"], re.S)
+            try:
+                pat = (re.escape(m.group(1)) + m.group(2)) if m else h["source"]
+                out.append(re.compile("^" + pat + "$"))
+            except re.error:
+                pass
+    return out
+
+
+_HDR_RULES = None
+
+
+def header_noindex(rel):
+    """True if vercel.json serves this page with X-Robots-Tag: noindex."""
+    global _HDR_RULES
+    if _HDR_RULES is None:
+        _HDR_RULES = _header_noindex_rules()
+    path = "/" + (rel[:-10] if rel.endswith("index.html") else rel)
+    return any(r.match(path) for r in _HDR_RULES)
+
+
 def url_for(rel):
     r = rel[:-10] if rel.endswith("index.html") else rel
     return BASE + r
@@ -66,7 +98,7 @@ def main():
             s = open(p, encoding="utf-8", errors="ignore").read()
             n += 1
             noindex = bool(re.search(
-                r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', s, re.I))
+                r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', s, re.I)) or header_noindex(rel)
             u = url_for(rel)
             in_sm = u in locset
             if noindex and in_sm:

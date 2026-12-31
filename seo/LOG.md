@@ -6,6 +6,12 @@ Older history: `../SEO-AUTOPILOT-LOG.md` and the `growth-memory` branch (EXP-000
 ## Open decisions (owner)
 - None. Template-guide noindex and duplicate-genre merges were approved 27 Dec and shipped 28 Dec (EXP-104, EXP-105).
 
+## 2026-12-31: idle tycoon theme hub, autopilot health-check fix
+| ID | Change | Expected effect | Compare | Review | Result |
+|---|---|---|---|---|---|
+| EXP-108 | New /idle-tycoon/ theme hub (theme_hubs.py + genre_copy_20261231.py): 51 idle/tycoon titles from across the catalog, hand-written intro splitting mining, shop/food/business, transport/place and animal/army idle games, FAQ (away-earnings answered honestly per game description), meta description; added to sitemap + llms.txt; /clicker/ now links to it; CollectionPage schema now also emitted for /merge/ and /idle-tycoon/ | A page that can answer "idle tycoon games online" and "idle games browser free" instead of no page at all | /idle-tycoon/ impressions and visits from zero; untouched genre pages as control | 2027-01-28 | |
+| - | Included claude/seo-autopilot df28efec7: check-seo-health.py and seo-autofix.py understand X-Robots-Tag header noindex (removes false sitemap warnings; autofix no longer touches header-noindexed guides) | Health reports stop crying wolf after EXP-104 | none | - | |
+
 ## 2026-12-30: merge theme hub
 | ID | Change | Expected effect | Compare | Review | Result |
 |---|---|---|---|---|---|

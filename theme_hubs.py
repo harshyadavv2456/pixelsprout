@@ -34,6 +34,8 @@ HUBS = {
     "Escape": ("escape", r"\bescape\b|escaping", None, {"snake-escape", "killer-escape-huggy"}),
     # 30 Dec 2026: 46 titles are merge games, spread over Puzzle/2048/Arcade/etc.
     "Merge": ("merge", r"\bmerge\b", None, set()),
+    # 31 Dec 2026: 51 titles are idle/tycoon games, spread over Clicker/Strategy/Simulation/etc.
+    "Idle Tycoon": ("idle-tycoon", r"\bidle\b|\btycoon\b", None, set()),
 }
 # Catalog categories that belong to a hub in full.
 CATEGORIES = {".io": {"Io", ".Io"}, "Snake": {"Snake", "Worm"}, "Solitaire": {"Solitaire"}, "Bubble Shooter": {"Bubble-Shooter"}, "Parking": {"Parking"}, "Escape": {"Escape"}}
