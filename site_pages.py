@@ -1932,6 +1932,10 @@ _hub1230.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
 import genre_copy_20261231 as _hub1231
 _hub1231.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
 
+# 1 Jan 2027: Drift theme hub copy (theme_hubs.py).
+import genre_copy_20270101 as _hub0101
+_hub0101.apply(CATEGORY_INTRO_HTML, CATEGORY_FAQ, CATEGORY_GUIDE_LINK)
+
 
 def _category_guide_link(category):
     if category not in CATEGORY_GUIDE_LINK:
@@ -2024,7 +2028,9 @@ def render_category_page(category, games, all_categories, total_games=None, newn
     else:
         title = f"{category} Games - Free Online, No Download | Pixelsprout"
         description = f"Play {count} free {category.lower()} games online at Pixelsprout. No downloads, no accounts - instant browser play."
-    if category in _hub1231.META:
+    if category in _hub0101.META:
+        description = _hub0101.META[category].replace("{count}", str(count))
+    elif category in _hub1231.META:
         description = _hub1231.META[category].replace("{count}", str(count))
     elif category in _hub1230.META:
         description = _hub1230.META[category].replace("{count}", str(count))
@@ -2051,11 +2057,11 @@ def render_category_page(category, games, all_categories, total_games=None, newn
         f'<meta property="og:image" content="{DOMAIN}/assets/og-banner.jpg">',
     ])
     jsonld_list = [breadcrumb_schema, itemlist_schema, faq_schema]
-    if category == "Horror" or category in genre_copy.GENRE_INTRO or category in _hub1210.LAST_UPDATED or category in _hub1227.INTRO or category in _hub1229.INTRO or category in _hub1230.INTRO or category in _hub1231.INTRO:
+    if category == "Horror" or category in genre_copy.GENRE_INTRO or category in _hub1210.LAST_UPDATED or category in _hub1227.INTRO or category in _hub1229.INTRO or category in _hub1230.INTRO or category in _hub1231.INTRO or category in _hub0101.INTRO:
         jsonld_list.insert(0, json.dumps({
             "@context": "https://schema.org", "@type": "CollectionPage",
             "name": f"{label} games on Pixelsprout", "url": canonical_url,
-            "dateModified": _hub1231.UPDATED if category in _hub1231.INTRO else _hub1230.UPDATED if category in _hub1230.INTRO else _hub1229.UPDATED if category in _hub1229.INTRO else _hub1227.UPDATED if category in _hub1227.INTRO else "2026-12-10" if category in _hub1210.LAST_UPDATED else "2026-12-02" if category == "Horror" else genre_copy.UPDATED, "description": description,
+            "dateModified": _hub0101.UPDATED if category in _hub0101.INTRO else _hub1231.UPDATED if category in _hub1231.INTRO else _hub1230.UPDATED if category in _hub1230.INTRO else _hub1229.UPDATED if category in _hub1229.INTRO else _hub1227.UPDATED if category in _hub1227.INTRO else "2026-12-10" if category in _hub1210.LAST_UPDATED else "2026-12-02" if category == "Horror" else genre_copy.UPDATED, "description": description,
         }))
     head = S.head(esc(title), esc(description), canonical=canonical_url, meta_extra=og,
                   jsonld=jsonld_list,

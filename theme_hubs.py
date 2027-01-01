@@ -2,7 +2,7 @@
 (there are 12 "Escape" games by category but many more by theme). Added 27 Dec 2026.
 
 Each hub lists games whose TITLE (or, where noted, provider description) matches the theme, minus a hand-kept
-exclude list. Copy lives in genre_copy_20261227.py and genre_copy_20261229.py. A new hub needs a distinct search intent, 12+ games that
+exclude list. Copy lives in the dated genre_copy_*.py files. A new hub needs a distinct search intent, 12+ games that
 really fit (read the list!) and its own hand-written copy.
 
   python3 theme_hubs.py            # rebuild every theme hub + make sure it is in sitemap.xml
@@ -36,6 +36,16 @@ HUBS = {
     "Merge": ("merge", r"\bmerge\b", None, set()),
     # 31 Dec 2026: 51 titles are idle/tycoon games, spread over Clicker/Strategy/Simulation/etc.
     "Idle Tycoon": ("idle-tycoon", r"\bidle\b|\btycoon\b", None, set()),
+    # 1 Jan 2027: 10 titles are drift games by name, spread over Racing/Car/Driving/Sports/Zombie.
+    # Excluded title matches, read from their own descriptions: a Tetris game, a sea glide
+    # puzzle and a truck parking-lot game. EXTRA below adds 4 whose descriptions centre drifting.
+    "Drift": ("drift", r"\bdrift", None,
+              {"pixel-drift-retro-tetris", "driftsea", "grid-drifter"}),
+}
+# Games included by slug because their own published description centres the theme
+# even though the title does not say it. Read the description before adding one.
+EXTRA = {
+    "Drift": {"tracky-tracks", "threejs-punk-drive", "simulator-gt-motorsport", "furious-speed"},
 }
 # Catalog categories that belong to a hub in full.
 CATEGORIES = {".io": {"Io", ".Io"}, "Snake": {"Snake", "Worm"}, "Solitaire": {"Solitaire"}, "Bubble Shooter": {"Bubble-Shooter"}, "Parking": {"Parking"}, "Escape": {"Escape"}}
@@ -57,7 +67,7 @@ def members(name, catalog):
     for g in catalog:
         if g["slug"] in exclude:
             continue
-        if g.get("category") in CATEGORIES.get(name, ()) or re.search(title_re, g["title"], re.I) or (desc_re and re.search(desc_re, _description(g["slug"]), re.I)):
+        if g["slug"] in EXTRA.get(name, ()) or g.get("category") in CATEGORIES.get(name, ()) or re.search(title_re, g["title"], re.I) or (desc_re and re.search(desc_re, _description(g["slug"]), re.I)):
             out.append(g)
     return out
 

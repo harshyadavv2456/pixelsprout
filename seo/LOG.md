@@ -6,6 +6,12 @@ Older history: `../SEO-AUTOPILOT-LOG.md` and the `growth-memory` branch (EXP-000
 ## Open decisions (owner)
 - None. Template-guide noindex and duplicate-genre merges were approved 27 Dec and shipped 28 Dec (EXP-104, EXP-105).
 
+## 2027-01-01: drift theme hub, racing page links
+| ID | Change | Expected effect | Compare | Review | Result |
+|---|---|---|---|---|---|
+| EXP-109 | New /drift/ theme hub (theme_hubs.py + genre_copy_20270101.py): 14 drift titles from across the catalog (10 by title, 4 by their own descriptions via new EXTRA allowlist; Tetris/glide-puzzle/truck-parking title matches excluded), hand-written intro splitting track/corner, city/open-world, mode/tag and odd-one-out drift games, FAQ, meta description; added to sitemap + llms.txt; /racing/ now links to /drift/ and /parking/ | A page that can answer "drift games browser free" instead of no page at all | /drift/ impressions and visits from zero; untouched genre pages as control | 2027-01-29 | |
+| - | /racing/ guide link moved into genre_copy.py GENRE_GUIDE_LINK: it was on the live page from the 30 Dec weekly batch but not in the generator, so rebuilding dropped it | Rebuilds stop silently losing the guide link | none | - | |
+
 ## 2026-12-31: idle tycoon theme hub, autopilot health-check fix
 | ID | Change | Expected effect | Compare | Review | Result |
 |---|---|---|---|---|---|

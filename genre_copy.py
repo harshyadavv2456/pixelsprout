@@ -50,6 +50,8 @@ GENRE_INTRO = {
         f"<strong>highway and traffic runs</strong> ({g('highway-car-traffic-racer','Highway Car Traffic Racer')}, {g('traffic-driving-car-simulation','Traffic Driving Car Simulation')}), "
         f"<strong>parking challenges</strong> ({g('real-car-parking-3d','Real Car Parking 3D')}, {g('handbrake-parking','Handbrake Parking')}) and "
         f"<strong>crash and destruction games</strong> ({g('max-crusher-crazy-destruction-and-car-crashes','Max Crusher Crazy Destruction and Car Crashes')}). "
+        'All the drift titles from across the catalog are collected on the <a href="/drift/">drift games</a> page, '
+        'and the slow end of driving is on the <a href="/parking/">parking games</a> page. '
         'More wheels are on the <a href="/driving/">driving</a> and <a href="/car/">car</a> pages.']),
     "Clicker": intro("Free clicker and idle games in your browser", [
         "Clicker games turn simple taps into a growing number, then let you spend it on upgrades. In the catalog you will find "
@@ -127,7 +129,7 @@ GENRE_QA = {
     ]),
     "Racing": ("racing", [
         ("Are all racing games here about winning races?", "No. By title, some are parking challenges, traffic runs or crash games rather than races."),
-        ("Where can I find more car and driving games?", "The driving and car pages, linked in the intro above, list more vehicle games."),
+        ("Where can I find more car and driving games?", "The driving and car pages, linked in the intro above, list more vehicle games. Drift games and parking games have their own pages too, also linked above."),
     ]),
     "Clicker": ("clicker", [
         ("What is a clicker game?", "A clicker or idle game turns simple taps or clicks into a growing number, then lets you spend it on upgrades so the number grows faster."),
@@ -181,6 +183,9 @@ GENRE_GUIDE_LINK = {
     "Platformer": ("Read our guide to keyboard platformer games online", "/guides/keyboard-platformer-games-online/"),
     "Stickman": ("Read our guide to free stickman games online", "/guides/stickman-games-free-online-no-download/"),
     "Two-Player": ("Read our guide to free games to play with friends", "/guides/free-games-to-play-with-friends-online-no-download/"),
+    # 1 Jan 2027: this link was on the live /racing/ page (30 Dec weekly batch) but not in
+    # the generator, so a rebuild dropped it. It lives here now.
+    "Racing": ("Read our guide to free racing games online, no download", "/guides/free-racing-games-online-no-download/"),
 }
 
 
