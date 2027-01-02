@@ -17,7 +17,7 @@ needs two things: a page that is clearly better than a bare grid, and one or two
 | 6 | /snake/ | snake game classic no download; worm games like slither | snake game | Say which wrap at the walls, once checked | 27 Dec |
 | 7 | /tower-defense/ | tower defense games browser free no download | tower defense games | Tips block from checked play | 27 Dec |
 | 8 | /puzzle/ | water sort puzzle free | puzzle games | Merge split out 30 Dec: /merge/ theme hub, 46 titles, four kinds split in the intro | 30 Dec |
-| 9 | /parking/ | car parking jam online; bus parking game browser | parking games | Linked from /racing/ 1 Jan; copy refresh still due | 1 Jan |
+| 9 | /parking/ | car parking jam online; bus parking game browser | parking games | Done 2 Jan: copy refresh, four kinds split in the intro (29 games) | 2 Jan |
 | 10 | /racing/ | drift games browser free; hill climb games online | racing games | Done 1 Jan: /drift/ theme hub (14 titles) linked from /racing/; hill climb only 2 titles, no hub | 1 Jan |
 | 11 | /shooting/ | zombie shooting games browser | shooting games | Resolve the /shooter/ duplicate | 6 Dec |
 | 12 | /first-person-shooter/ | fps games browser no download | fps games | - | 27 Dec |

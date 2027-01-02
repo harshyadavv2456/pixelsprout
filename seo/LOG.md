@@ -6,6 +6,12 @@ Older history: `../SEO-AUTOPILOT-LOG.md` and the `growth-memory` branch (EXP-000
 ## Open decisions (owner)
 - None. Template-guide noindex and duplicate-genre merges were approved 27 Dec and shipped 28 Dec (EXP-104, EXP-105).
 
+## 2027-01-02: parking hub copy refresh
+| ID | Change | Expected effect | Compare | Review | Result |
+|---|---|---|---|---|---|
+| EXP-110 | /parking/ copy refresh (genre_copy_20270102.py): intro now splits the 29 titles into driving into a space, big vehicles (bus/truck/tanker/limo), car park jam puzzles and odd twists, naming 25 games from their own descriptions; FAQ adds the four kinds and the run-the-lot game; meta description updated | A page that can answer "car parking jam online" and "bus parking game browser" instead of naming only eight games in two kinds | /parking/ impressions and visits before vs after; untouched genre pages as control | 2027-01-30 | |
+| - | site_pages.py last-updated line now covers merge/idle-tycoon/drift/parking copy dates (merge, idle tycoon and drift pages had none) | Hub pages show when their copy was last refreshed | none | - | |
+
 ## 2027-01-01: drift theme hub, racing page links
 | ID | Change | Expected effect | Compare | Review | Result |
 |---|---|---|---|---|---|
